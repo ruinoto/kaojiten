@@ -77,7 +77,7 @@ jobs:
             if changed "tests/test_$SUITE.py"; then python3 tests/shard.py "$SUITE" "$SHARD" "$OF"; else echo "test_$SUITE: inputs unchanged"; fi
             exit 0
           fi
-          for t in continuation pressure_relief convergence ledger ci_checks experiment_lifecycle workstation_receipts transfer shards reference vocabulary; do
+          for t in continuation pressure_relief convergence ledger ci_checks experiment_lifecycle workstation_receipts transfer shards reference vocabulary feelings; do
             if changed "tests/test_$t.py"; then PYTHONPATH=. python3 "tests/test_$t.py"; fi
           done
           if ! git diff --quiet "$BASE_SHA" HEAD -- .github/coordination/ .github/workflows/frontier.yml; then
