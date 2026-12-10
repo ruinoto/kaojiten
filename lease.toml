@@ -7,4 +7,4 @@ expires = "2026-12-11T03:57:57+00:00"
 owned_paths = [".github/ci/plan.py", ".github/ci/test_plan.py", ".github/workflows/frontier.yml"]
 mechanisms = ["build-and-verification"]
 base = "d845e30cc4ef9478bb38ce6d647df4020d234766"
-released = false
+released = true
