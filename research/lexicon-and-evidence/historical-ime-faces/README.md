@@ -11,3 +11,5 @@ Selected 54 rows; 43 ship in this batch and 11 remain verbatim in font-follow-up
 The source trigger with @ is attested. The unprefixed yomi, English label and bilingual feeling gloss are editorial retrieval aids, not attested usage claims. Generic @かおもじ triggers generated upstream are not duplicated here. Origin and population frequency are unknown. Long constructions are not split into invented standalone attestations.
 
 The per-entry source locator uses the unique 12-character commit prefix and source.txt line to keep the rendered citation compact. selection.json supplies its complete immutable GitHub URL and full revision above.
+
+Font-generation repair: FontTools retained BIZ UDGothic mirrored cmap aliases U+003E and U+FF1E while requesting their source-attested opening counterparts. The former became requested after the preceding source batch; U+FF1E remained an extra retained glyph. Requiring requested codepoints to be a subset of the saved cmap admits this harmless closure. The manifest is still derived from the saved font and all required coverage, hashes and reproducibility checks remain. No glyph string is changed.
