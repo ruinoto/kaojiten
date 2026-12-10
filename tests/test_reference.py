@@ -7,6 +7,12 @@ class ReferenceTests(unittest.TestCase):
   for text,lang in [('One face. A change of emphasis.','en'),('Quiet faces. Small differences.','en'),('静かな顔。小さな違い。','ja'),('Enjoy a little win.','en')]:
    with self.assertRaises(AssertionError):copy_lint.check(text,lang)
   with self.assertRaises(AssertionError):copy_lint.check('A'*65,'en',True)
+ def test_copy_rejects_malformed_nested_pairs(self):
+  for pair in ({'en':'A label'}, {'ja':'見出し'}, {'en':'A label','ja':'見出し','fr':'Texte'}, {'en':'A label','ja':' '}, {'en':42,'ja':'見出し'}):
+   with self.subTest(pair=pair),patch.object(copy_lint.tomllib,'loads',return_value={'nested':[{'label':pair}]}):
+    with self.assertRaisesRegex(AssertionError,'translation|bilingual pair'):copy_lint.lint_data()
+  with patch.object(copy_lint.tomllib,'loads',return_value={'id':'machine-only','nested':[{'label':{'en':'A label','ja':'見出し'}}]}):
+   copy_lint.lint_data()
  def test_model(self):
   _,_,families=build.load();entries=[e for f in families for e in f['entry']];examples=build.load_examples()
   reference.validate(entries,examples,build.paired)
