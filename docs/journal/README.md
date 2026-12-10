@@ -36,3 +36,5 @@ the entries.
 - [Scale, discovery and pace](2026-12-10-swarm-followup.md): owner requirements, the failing excited query, font and subpath claims.
 
 - [Paired-copy lint demonstration](2026-12-10-paired-copy-lint.md): frozen scope, failing regression cases, fix and exact-head integration.
+
+- [Exact spellings before new entries](2026-12-10-journal-face-gaps.md): independently read finite inventory of 91 occurrences; exact matches versus containment, combining marks and whole constructions; external usage claims remain unverified.
