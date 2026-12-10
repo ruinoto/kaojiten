@@ -1,0 +1,73 @@
+# These are editorial lookup names and translations, not claims about usage.
+# Existing catalogue labels/readings are grouped without importing relayed personas.
+[[term]]
+id = "gattsu-pose"
+word = "ガッツポーズ"
+kana = "がっつぽーず"
+romanisation = "gattsu poozu"
+gloss = { en = "Fist pump", ja = "ガッツポーズ" }
+entries = ["gattsu-pose-plain", "gattsu-pose-sparkle", "gattsu-pose-impact", "gattsu-pose-quiet", "gattsu-pose-accent", "gattsu-pose-framed", "gattsu-pose-guh", "gattsu-pose-yoshi"]
+standing = "editorial"
+
+[[term]]
+id = "kirakira"
+word = "きらきら"
+kana = "きらきら"
+romanisation = "kirakira"
+gloss = { en = "Sparkling", ja = "きらめき" }
+entries = ["gattsu-pose-sparkle", "gattsu-pose-quiet", "small-pause-sparkle"]
+standing = "editorial"
+
+[[term]]
+id = "gu"
+word = "ぐっ"
+kana = "ぐっ"
+romanisation = "gu"
+gloss = { en = "Clench", ja = "ぐっ" }
+entries = ["gattsu-pose-guh"]
+standing = "editorial"
+
+[[term]]
+id = "yoshi"
+word = "よしっ"
+kana = "よしっ"
+romanisation = "yoshi"
+gloss = { en = "All right!", ja = "よしっ" }
+entries = ["gattsu-pose-yoshi"]
+standing = "editorial"
+
+[[term]]
+id = "yasumi"
+word = "やすみ"
+kana = "やすみ"
+romanisation = "yasumi"
+gloss = { en = "Rest", ja = "休息" }
+entries = ["small-pause-plain", "small-pause-sparkle", "small-pause-framed"]
+standing = "editorial"
+
+[[term]]
+id = "warai"
+word = "わらい"
+kana = "わらい"
+romanisation = "warai"
+gloss = { en = "Smile or laugh", ja = "笑顔" }
+entries = ["caret-smile", "bracketed-caret-smile", "smile-eyes", "sweat-smile"]
+standing = "editorial"
+
+[[term]]
+id = "me-wo-tojiru"
+word = "目を閉じる"
+kana = "めをとじる"
+romanisation = "me o tojiru"
+gloss = { en = "Close the eyes", ja = "目を閉じた顔" }
+entries = ["closed-eyes"]
+standing = "editorial"
+
+[[term]]
+id = "shonbori"
+word = "しょんぼり"
+kana = "しょんぼり"
+romanisation = "shonbori"
+gloss = { en = "Downcast", ja = "しょんぼりした顔" }
+entries = ["downcast"]
+standing = "editorial"

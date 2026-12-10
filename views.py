@@ -1,5 +1,6 @@
 """Single-page dictionary views generated from shared entries and examples."""
 import html,unicodedata
+import vocabulary as japanese_vocabulary
 from collections import defaultdict
 from reference import sense_url
 E=lambda value:html.escape(str(value),quote=True).replace('&#x27;',"'")
@@ -68,7 +69,11 @@ def render(lang,ui,tags,families,examples,performances):
   for (effect,level),group in cells.items():
    out+=f'<div class="matrix-cell" style="--r:{effects.index(effect)+2};--c:{levels.index(level)+2}" data-effect="{effect}" data-intensity="{level}"><span class="cell-label">{E(tags["effect"][effect][lang])} · {E(tags["intensity"][str(level)][lang]) if level>=0 else "—"}</span>'+''.join(row(e) for e in group)+'</div>'
   out+='</div></section>'
- out+='</div><section class="examples"><h2>'+t('examples')+'</h2>'
+ out+='</div>'
+ out+=f'<details class="vocabulary" id="japanese-words"><summary>{pair(ui["vocabulary"])}</summary><p>{pair(ui["vocabulary_note"])}</p><div class="vocabulary-terms">'
+ for term in japanese_vocabulary.load(list(entries.values())):
+  out+=f'<button type="button" class="vocabulary-term" data-term="{term["id"]}" data-entries="{" ".join(term["entries"])}" aria-pressed="false"><strong lang="ja">{E(term["word"])}</strong><span lang="ja">{E(term["kana"])}</span><span lang="en">{E(term["romanisation"])}</span>{pair(term["gloss"])}<span class="term-count">{len(term["entries"])}</span></button>'
+ out+='</div></details><section class="examples"><h2>'+t('examples')+'</h2>'
  for ex in examples:
   out+=f'<section class="example" id="{ex["id"]}"><h3>{pair(ex["name"])}</h3><p class="example-kind">{pair(ui[ex["kind"]])}</p>'
   if ex['kind']=='constructed':out+=pair(ui['constructed_note'],'p')

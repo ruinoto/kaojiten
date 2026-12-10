@@ -53,3 +53,6 @@
 "date" = { "en" = "Published", "ja" = "掲載日" }
 "matrix" = { "en" = "Matrix", "ja" = "マトリクス" }
 "list" = { "en" = "List", "ja" = "一覧" }
+
+"vocabulary" = { "en" = "Japanese words", "ja" = "日本語の語句索引" }
+"vocabulary_note" = { "en" = "Editorial lookup words, not evidence of usage.", "ja" = "検索用の語句。使用を示す資料ではない。" }
