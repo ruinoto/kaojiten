@@ -3,7 +3,7 @@ name: kaojiten-localise
 description: Use when editing any site-facing language. Not when editing English-only agent documentation or Unicode standard names.
 ---
 
-1. Keep en and ja nonempty together in the same TOML field. UI belongs in the UI vocabulary; tag labels belong in the tag vocabulary.
+1. Keep en and ja nonempty together in the same TOML field. The recursive copy lint rejects missing or extra locale keys and blank or non-string translations, including nested records. UI belongs in the UI vocabulary; tag labels belong in the tag vocabulary.
 2. Use concise Japanese: gesture = しぐさ, effect = 効果, intensity = 強さ, copy = コピー, anatomy = 文字の構成.
 3. Keep half-width kana and combining marks as written; normalization is only for search keys.
 4. Preserve strict Japanese line breaking, auto-phrase when supported and palt on headings.
