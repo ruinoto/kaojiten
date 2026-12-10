@@ -80,14 +80,6 @@
     "locator": "tiwanari/emoticon 3df8debd54ea source.txt:130"
   },
   {
-    "line": 181,
-    "trigger": "@わーい",
-    "glyph": "ヾ(๑╹◡╹)ﾉ\"",
-    "codepoints": "30FE 0028 0E51 2579 25E1 2579 0029 FF89 0022",
-    "source": "https://github.com/tiwanari/emoticon/blob/3df8debd54eab6c6510fdd05e0ebc7773b4e3170/source.txt#L181",
-    "locator": "tiwanari/emoticon 3df8debd54ea source.txt:181"
-  },
-  {
     "line": 183,
     "trigger": "@わーい",
     "glyph": "ヾ(＠⌒ー⌒＠)ﾉ",
@@ -118,14 +110,6 @@
     "codepoints": "0028 FF61 00B4 2579 0041 2579 FF40 FF61 0029",
     "source": "https://github.com/tiwanari/emoticon/blob/3df8debd54eab6c6510fdd05e0ebc7773b4e3170/source.txt#L39",
     "locator": "tiwanari/emoticon 3df8debd54ea source.txt:39"
-  },
-  {
-    "line": 45,
-    "trigger": "@がーん",
-    "glyph": "(′꒫‵｡)",
-    "codepoints": "0028 2032 A4AB 2035 FF61 0029",
-    "source": "https://github.com/tiwanari/emoticon/blob/3df8debd54eab6c6510fdd05e0ebc7773b4e3170/source.txt#L45",
-    "locator": "tiwanari/emoticon 3df8debd54ea source.txt:45"
   },
   {
     "line": 75,
@@ -200,30 +184,6 @@
     "locator": "tiwanari/emoticon 3df8debd54ea source.txt:145"
   },
   {
-    "line": 31,
-    "trigger": "@おお",
-    "glyph": "(╹⌓╹ )",
-    "codepoints": "0028 2579 2313 2579 0020 0029",
-    "source": "https://github.com/tiwanari/emoticon/blob/3df8debd54eab6c6510fdd05e0ebc7773b4e3170/source.txt#L31",
-    "locator": "tiwanari/emoticon 3df8debd54ea source.txt:31"
-  },
-  {
-    "line": 79,
-    "trigger": "@しろ",
-    "glyph": "( ꒪⌓꒪)",
-    "codepoints": "0028 0020 A4AA 2313 A4AA 0029",
-    "source": "https://github.com/tiwanari/emoticon/blob/3df8debd54eab6c6510fdd05e0ebc7773b4e3170/source.txt#L79",
-    "locator": "tiwanari/emoticon 3df8debd54ea source.txt:79"
-  },
-  {
-    "line": 132,
-    "trigger": "@ひょ",
-    "glyph": "∩(๑°ㅁ°๑)∩",
-    "codepoints": "2229 0028 0E51 00B0 3141 00B0 0E51 0029 2229",
-    "source": "https://github.com/tiwanari/emoticon/blob/3df8debd54eab6c6510fdd05e0ebc7773b4e3170/source.txt#L132",
-    "locator": "tiwanari/emoticon 3df8debd54ea source.txt:132"
-  },
-  {
     "line": 133,
     "trigger": "@びっくり",
     "glyph": "！(◎_◎;)",
@@ -240,52 +200,12 @@
     "locator": "tiwanari/emoticon 3df8debd54ea source.txt:154"
   },
   {
-    "line": 159,
-    "trigger": "@むー",
-    "glyph": "(•〰•๑)",
-    "codepoints": "0028 2022 3030 2022 0E51 0029",
-    "source": "https://github.com/tiwanari/emoticon/blob/3df8debd54eab6c6510fdd05e0ebc7773b4e3170/source.txt#L159",
-    "locator": "tiwanari/emoticon 3df8debd54ea source.txt:159"
-  },
-  {
     "line": 149,
     "trigger": "@ぷう",
     "glyph": "(・へ・)",
     "codepoints": "0028 30FB 3078 30FB 0029",
     "source": "https://github.com/tiwanari/emoticon/blob/3df8debd54eab6c6510fdd05e0ebc7773b4e3170/source.txt#L149",
     "locator": "tiwanari/emoticon 3df8debd54ea source.txt:149"
-  },
-  {
-    "line": 151,
-    "trigger": "@ぷんぷん",
-    "glyph": "٩(๑`^´๑)۶",
-    "codepoints": "0669 0028 0E51 0060 005E 00B4 0E51 0029 06F6",
-    "source": "https://github.com/tiwanari/emoticon/blob/3df8debd54eab6c6510fdd05e0ebc7773b4e3170/source.txt#L151",
-    "locator": "tiwanari/emoticon 3df8debd54ea source.txt:151"
-  },
-  {
-    "line": 91,
-    "trigger": "@ちぇっ",
-    "glyph": "(๑•́ ₃ •̀๑)",
-    "codepoints": "0028 0E51 2022 0301 0020 2083 0020 2022 0300 0E51 0029",
-    "source": "https://github.com/tiwanari/emoticon/blob/3df8debd54eab6c6510fdd05e0ebc7773b4e3170/source.txt#L91",
-    "locator": "tiwanari/emoticon 3df8debd54ea source.txt:91"
-  },
-  {
-    "line": 43,
-    "trigger": "@がんばる",
-    "glyph": "٩(ˊᗜˋ*)و",
-    "codepoints": "0669 0028 02CA 15DC 02CB 002A 0029 0648",
-    "source": "https://github.com/tiwanari/emoticon/blob/3df8debd54eab6c6510fdd05e0ebc7773b4e3170/source.txt#L43",
-    "locator": "tiwanari/emoticon 3df8debd54ea source.txt:43"
-  },
-  {
-    "line": 44,
-    "trigger": "@がんばる",
-    "glyph": "(੭•̀ᴗ•̀)੭",
-    "codepoints": "0028 0A6D 2022 0300 1D17 2022 0300 0029 0A6D",
-    "source": "https://github.com/tiwanari/emoticon/blob/3df8debd54eab6c6510fdd05e0ebc7773b4e3170/source.txt#L44",
-    "locator": "tiwanari/emoticon 3df8debd54ea source.txt:44"
   },
   {
     "line": 63,
@@ -406,14 +326,6 @@
     "codepoints": "30FE FF89 FF61 00D2 3145 00D3 0029 FF89 FF7C",
     "source": "https://github.com/tiwanari/emoticon/blob/3df8debd54eab6c6510fdd05e0ebc7773b4e3170/source.txt#L128",
     "locator": "tiwanari/emoticon 3df8debd54ea source.txt:128"
-  },
-  {
-    "line": 157,
-    "trigger": "@まゆげ",
-    "glyph": "( ・ิω・)ノิิิ眉毛ﾄﾞｿﾞｰ",
-    "codepoints": "0028 0020 30FB 0E34 03C9 30FB 0029 30CE 0E34 0E34 0E34 7709 6BDB FF84 FF9E FF7F FF9E FF70",
-    "source": "https://github.com/tiwanari/emoticon/blob/3df8debd54eab6c6510fdd05e0ebc7773b4e3170/source.txt#L157",
-    "locator": "tiwanari/emoticon 3df8debd54ea source.txt:157"
   },
   {
     "line": 164,
