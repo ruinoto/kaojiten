@@ -983,9 +983,9 @@
     "item": "* バーボンハウス⁠￼ — the cultural background of the bartender character",
     "id": "J076",
     "claim_status": "open",
-    "status": "missing",
-    "link": "",
-    "evidence": "No rendering of this complete assertion/relationship was found in the built locale pages or the entry/sense/example data. A matching face or vocabulary word alone does not cover its reported meaning. External assertions retain the journal’s standing; missing is not permission to publish."
+    "status": "on site",
+    "link": "/en/#downcast--bar-host",
+    "evidence": "Now rendered as relayed-unverified sense content, with paired explanation and pinned exchange provenance; PR26 integration 2c5de82. This covers the reported association/representation, not primary verification. Ordered A–B–A turns include faceless B where relevant. Historical journal absence is superseded for current representation."
   },
   {
     "source": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
@@ -996,9 +996,9 @@
     "item": "There is another twist. In a 2008 Japanese idol-fandom dictionary, virtually the same face represents a specific member of KAT-TUN, 上田竜也. Changing the eyebrows indicates that particular person becoming assertive.  You&J用語辞典＠あめぞう — 顔文字⁠￼",
     "id": "J077",
     "claim_status": "open",
-    "status": "missing",
-    "link": "",
-    "evidence": "No rendering of this complete assertion/relationship was found in the built locale pages or the entry/sense/example data. A matching face or vocabulary word alone does not cover its reported meaning. External assertions retain the journal’s standing; missing is not permission to publish."
+    "status": "on site",
+    "link": "/en/#downcast--ueda-fandom",
+    "evidence": "Now rendered as relayed-unverified sense content, with paired explanation and pinned exchange provenance; PR26 integration 2c5de82. This covers the reported association/representation, not primary verification. Ordered A–B–A turns include faceless B where relevant. Historical journal absence is superseded for current representation. Ueda association is explicitly provisional because the exchange supplies no exact corresponding glyph."
   },
   {
     "source": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
@@ -1230,9 +1230,9 @@
     "item": "You can then examine a post written the following year⁠￼ and see the conventions in practice. The writer uses (｀・ω・´) in the greeting, the closing thanks and, with an added victory sign, a mischievous aside.",
     "id": "J095",
     "claim_status": "open",
-    "status": "missing",
-    "link": "",
-    "evidence": "No rendering of this complete assertion/relationship was found in the built locale pages or the entry/sense/example data. A matching face or vocabulary word alone does not cover its reported meaning. External assertions retain the journal’s standing; missing is not permission to publish."
+    "status": "on site",
+    "link": "/en/#determined-omega--blogger-greeting-thanks",
+    "evidence": "Now rendered as relayed-unverified sense content, with paired explanation and pinned exchange provenance; PR26 integration 2c5de82. This covers the reported association/representation, not primary verification. Ordered A–B–A turns include faceless B where relevant. Historical journal absence is superseded for current representation."
   },
   {
     "source": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
@@ -1256,9 +1256,9 @@
     "item": "In this 2017 Japanese fan transcription of a 関ジャニ∞ radio conversation⁠￼, the writer supplies a character key.",
     "id": "J097",
     "claim_status": "open",
-    "status": "missing",
-    "link": "",
-    "evidence": "No rendering of this complete assertion/relationship was found in the built locale pages or the entry/sense/example data. A matching face or vocabulary word alone does not cover its reported meaning. External assertions retain the journal’s standing; missing is not permission to publish."
+    "status": "on site",
+    "link": "/en/#re-mouth-face--fandom-speaker",
+    "evidence": "Now rendered as relayed-unverified sense content, with paired explanation and pinned exchange provenance; PR26 integration 2c5de82. This covers the reported association/representation, not primary verification. Ordered A–B–A turns include faceless B where relevant. Historical journal absence is superseded for current representation. All seven speaker mappings are separately represented on their entries."
   },
   {
     "source": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
@@ -1269,9 +1269,9 @@
     "item": "* 鞘師ヲタのお遊びの世界⁠￼ — Morning Musume fans constructing seasonal miniature scenes around ﾉﾘ*´ｰ´ﾘ.",
     "id": "J098",
     "claim_status": "open",
-    "status": "missing",
-    "link": "",
-    "evidence": "No rendering of this complete assertion/relationship was found in the built locale pages or the entry/sense/example data. A matching face or vocabulary word alone does not cover its reported meaning. External assertions retain the journal’s standing; missing is not permission to publish."
+    "status": "on site",
+    "link": "/en/#kana-hair-face--seasonal-fandom-scenes",
+    "evidence": "Now rendered as relayed-unverified sense content, with paired explanation and pinned exchange provenance; PR26 integration 2c5de82. This covers the reported association/representation, not primary verification. Ordered A–B–A turns include faceless B where relevant. Historical journal absence is superseded for current representation. No specific seasonal scene or person is invented; the source only supplies the association."
   },
   {
     "source": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
@@ -1282,9 +1282,9 @@
     "item": "* だーしマーク⁠￼ — a creator explains how (΄◉◞౪◟◉｀) became so associated with him that he eventually adopted it as his handwritten autograph.",
     "id": "J099",
     "claim_status": "open",
-    "status": "missing",
-    "link": "",
-    "evidence": "No rendering of this complete assertion/relationship was found in the built locale pages or the entry/sense/example data. A matching face or vocabulary word alone does not cover its reported meaning. External assertions retain the journal’s standing; missing is not permission to publish."
+    "status": "on site",
+    "link": "/en/#round-eyes-curved-cheeks--autograph",
+    "evidence": "Now rendered as relayed-unverified sense content, with paired explanation and pinned exchange provenance; PR26 integration 2c5de82. This covers the reported association/representation, not primary verification. Ordered A–B–A turns include faceless B where relevant. Historical journal absence is superseded for current representation."
   },
   {
     "source": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
@@ -1295,9 +1295,9 @@
     "item": "* ツイッター司法書士会流行語大賞⁠￼ — Japanese judicial scriveners documenting their professional community’s private collection of reaction faces and in-jokes.  That last one is wonderfully obscure. Search the page for 顔文字部門.  They describe (c\" ತ,_ತ) as a response to discovering that someone has been teasing you indirectly on Twitter, conveying a mildly displeased I can see what you’re doing.",
     "id": "J100",
     "claim_status": "open",
-    "status": "missing",
-    "link": "",
-    "evidence": "No rendering of this complete assertion/relationship was found in the built locale pages or the entry/sense/example data. A matching face or vocabulary word alone does not cover its reported meaning. External assertions retain the journal’s standing; missing is not permission to publish."
+    "status": "on site",
+    "link": "/en/#kannada-eyed-stare--indirect-teasing-response",
+    "evidence": "Now rendered as relayed-unverified sense content, with paired explanation and pinned exchange provenance; PR26 integration 2c5de82. This covers the reported association/representation, not primary verification. Ordered A–B–A turns include faceless B where relevant. Historical journal absence is superseded for current representation."
   },
   {
     "source": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
@@ -1411,10 +1411,10 @@
     "claim": "personas-and-rituals",
     "item": "On 27 April 2014, someone on a Japanese 艦これ gaming discussion board confessed that they couldn’t distinguish between ショボーン and らんらん.  They had been carefully comparing the eyebrows.  The regulars explained that the difference was in the positioning of the face and the language accompanying it.  A month later, someone on the same board explicitly documented the following distinction.",
     "id": "J109",
-    "claim_status": "open",
+    "claim_status": "done",
     "status": "missing",
     "link": "",
-    "evidence": "No rendering of this complete assertion/relationship was found in the built locale pages or the entry/sense/example data. A matching face or vocabulary word alone does not cover its reported meaning. External assertions retain the journal’s standing; missing is not permission to publish."
+    "evidence": "The three construction/persona distinctions now render under downcast. The historical April confusion and eyebrow-comparison conversation are not reproduced or verified."
   },
   {
     "source": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
@@ -1424,10 +1424,10 @@
     "claim": "personas-and-rituals",
     "item": "(´・ω・｀)……\tらんらん\tA recurring pig persona",
     "id": "J110",
-    "claim_status": "open",
-    "status": "missing",
-    "link": "",
-    "evidence": "No rendering of this complete assertion/relationship was found in the built locale pages or the entry/sense/example data. A matching face or vocabulary word alone does not cover its reported meaning. External assertions retain the journal’s standing; missing is not permission to publish."
+    "claim_status": "done",
+    "status": "on site",
+    "link": "/en/#downcast--ranran",
+    "evidence": "Now rendered as relayed-unverified sense content, with paired explanation and pinned exchange provenance; PR26 integration 2c5de82. This covers the reported association/representation, not primary verification. Ordered A–B–A turns include faceless B where relevant. Historical journal absence is superseded for current representation."
   },
   {
     "source": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
@@ -1437,10 +1437,10 @@
     "claim": "personas-and-rituals",
     "item": "やぁ、(´・ω・｀)\tマスター\tThe host of a fictional bar",
     "id": "J111",
-    "claim_status": "open",
-    "status": "missing",
-    "link": "",
-    "evidence": "No rendering of this complete assertion/relationship was found in the built locale pages or the entry/sense/example data. A matching face or vocabulary word alone does not cover its reported meaning. External assertions retain the journal’s standing; missing is not permission to publish."
+    "claim_status": "done",
+    "status": "on site",
+    "link": "/en/#downcast--bar-host",
+    "evidence": "Now rendered as relayed-unverified sense content, with paired explanation and pinned exchange provenance; PR26 integration 2c5de82. This covers the reported association/representation, not primary verification. Ordered A–B–A turns include faceless B where relevant. Historical journal absence is superseded for current representation."
   },
   {
     "source": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
@@ -1450,10 +1450,10 @@
     "claim": "personas-and-rituals",
     "item": "……(´・ω・｀)\tショボーン\tA dejected expression",
     "id": "J112",
-    "claim_status": "open",
-    "status": "missing",
-    "link": "",
-    "evidence": "No rendering of this complete assertion/relationship was found in the built locale pages or the entry/sense/example data. A matching face or vocabulary word alone does not cover its reported meaning. External assertions retain the journal’s standing; missing is not permission to publish."
+    "claim_status": "done",
+    "status": "on site",
+    "link": "/en/#downcast--shobon",
+    "evidence": "Now rendered as relayed-unverified sense content, with paired explanation and pinned exchange provenance; PR26 integration 2c5de82. This covers the reported association/representation, not primary verification. Ordered A–B–A turns include faceless B where relevant. Historical journal absence is superseded for current representation."
   },
   {
     "source": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
@@ -1463,10 +1463,10 @@
     "claim": "personas-and-rituals",
     "item": "The participants even explain that らんらん can be identified through 女性言葉, stylised feminine speech, and that sometimes the character deliberately disguises itself as ショボーン.",
     "id": "J113",
-    "claim_status": "open",
+    "claim_status": "done",
     "status": "missing",
     "link": "",
-    "evidence": "No rendering of this complete assertion/relationship was found in the built locale pages or the entry/sense/example data. A matching face or vocabulary word alone does not cover its reported meaning. External assertions retain the journal’s standing; missing is not permission to publish."
+    "evidence": "Stylised feminine speech now renders at downcast--ranran, but the reported deliberate disguise as Shobon is not represented. Partial coverage, not a wholly absent persona."
   },
   {
     "source": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
@@ -1476,10 +1476,10 @@
     "claim": "personas-and-rituals",
     "item": "There is another twist. In a 2008 Japanese idol-fandom dictionary, virtually the same face represents a specific member of KAT-TUN, 上田竜也. Changing the eyebrows indicates that particular person becoming assertive.",
     "id": "J114",
-    "claim_status": "open",
-    "status": "missing",
-    "link": "",
-    "evidence": "No rendering of this complete assertion/relationship was found in the built locale pages or the entry/sense/example data. A matching face or vocabulary word alone does not cover its reported meaning. External assertions retain the journal’s standing; missing is not permission to publish."
+    "claim_status": "done",
+    "status": "on site",
+    "link": "/en/#downcast--ueda-fandom",
+    "evidence": "Now rendered as relayed-unverified sense content, with paired explanation and pinned exchange provenance; PR26 integration 2c5de82. This covers the reported association/representation, not primary verification. Ordered A–B–A turns include faceless B where relevant. Historical journal absence is superseded for current representation. Ueda association is explicitly provisional because the exchange supplies no exact corresponding glyph."
   },
   {
     "source": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
@@ -1489,10 +1489,10 @@
     "claim": "personas-and-rituals",
     "item": "横山裕\t(ﾟﾚ゜)",
     "id": "J115",
-    "claim_status": "open",
-    "status": "missing",
-    "link": "",
-    "evidence": "No rendering of this complete assertion/relationship was found in the built locale pages or the entry/sense/example data. A matching face or vocabulary word alone does not cover its reported meaning. External assertions retain the journal’s standing; missing is not permission to publish."
+    "claim_status": "done",
+    "status": "on site",
+    "link": "/en/#re-mouth-face--fandom-speaker",
+    "evidence": "Now rendered as relayed-unverified sense content, with paired explanation and pinned exchange provenance; PR26 integration 2c5de82. This covers the reported association/representation, not primary verification. Ordered A–B–A turns include faceless B where relevant. Historical journal absence is superseded for current representation."
   },
   {
     "source": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
@@ -1502,10 +1502,10 @@
     "claim": "personas-and-rituals",
     "item": "渋谷すばる\t(･_･)",
     "id": "J116",
-    "claim_status": "open",
-    "status": "missing",
-    "link": "",
-    "evidence": "No rendering of this complete assertion/relationship was found in the built locale pages or the entry/sense/example data. A matching face or vocabulary word alone does not cover its reported meaning. External assertions retain the journal’s standing; missing is not permission to publish."
+    "claim_status": "done",
+    "status": "on site",
+    "link": "/en/#dot-eyes-line-mouth--fandom-speaker",
+    "evidence": "Now rendered as relayed-unverified sense content, with paired explanation and pinned exchange provenance; PR26 integration 2c5de82. This covers the reported association/representation, not primary verification. Ordered A–B–A turns include faceless B where relevant. Historical journal absence is superseded for current representation."
   },
   {
     "source": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
@@ -1515,10 +1515,10 @@
     "claim": "personas-and-rituals",
     "item": "村上信五\t(´Д｀)",
     "id": "J117",
-    "claim_status": "open",
-    "status": "missing",
-    "link": "",
-    "evidence": "No rendering of this complete assertion/relationship was found in the built locale pages or the entry/sense/example data. A matching face or vocabulary word alone does not cover its reported meaning. External assertions retain the journal’s standing; missing is not permission to publish."
+    "claim_status": "done",
+    "status": "on site",
+    "link": "/en/#open-mouth-soft-eyes--fandom-speaker",
+    "evidence": "Now rendered as relayed-unverified sense content, with paired explanation and pinned exchange provenance; PR26 integration 2c5de82. This covers the reported association/representation, not primary verification. Ordered A–B–A turns include faceless B where relevant. Historical journal absence is superseded for current representation."
   },
   {
     "source": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
@@ -1528,10 +1528,10 @@
     "claim": "personas-and-rituals",
     "item": "丸山隆平\t(´∀｀)",
     "id": "J118",
-    "claim_status": "open",
-    "status": "missing",
-    "link": "",
-    "evidence": "No rendering of this complete assertion/relationship was found in the built locale pages or the entry/sense/example data. A matching face or vocabulary word alone does not cover its reported meaning. External assertions retain the journal’s standing; missing is not permission to publish."
+    "claim_status": "done",
+    "status": "on site",
+    "link": "/en/#soft-eyed-smile--fandom-speaker",
+    "evidence": "Now rendered as relayed-unverified sense content, with paired explanation and pinned exchange provenance; PR26 integration 2c5de82. This covers the reported association/representation, not primary verification. Ordered A–B–A turns include faceless B where relevant. Historical journal absence is superseded for current representation."
   },
   {
     "source": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
@@ -1541,10 +1541,10 @@
     "claim": "personas-and-rituals",
     "item": "安田章大\t(｀д´)",
     "id": "J119",
-    "claim_status": "open",
-    "status": "missing",
-    "link": "",
-    "evidence": "No rendering of this complete assertion/relationship was found in the built locale pages or the entry/sense/example data. A matching face or vocabulary word alone does not cover its reported meaning. External assertions retain the journal’s standing; missing is not permission to publish."
+    "claim_status": "done",
+    "status": "on site",
+    "link": "/en/#sharp-eyed-de-mouth--fandom-speaker",
+    "evidence": "Now rendered as relayed-unverified sense content, with paired explanation and pinned exchange provenance; PR26 integration 2c5de82. This covers the reported association/representation, not primary verification. Ordered A–B–A turns include faceless B where relevant. Historical journal absence is superseded for current representation."
   },
   {
     "source": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
@@ -1554,10 +1554,10 @@
     "claim": "personas-and-rituals",
     "item": "錦戸亮\t(´д｀･)",
     "id": "J120",
-    "claim_status": "open",
-    "status": "missing",
-    "link": "",
-    "evidence": "No rendering of this complete assertion/relationship was found in the built locale pages or the entry/sense/example data. A matching face or vocabulary word alone does not cover its reported meaning. External assertions retain the journal’s standing; missing is not permission to publish."
+    "claim_status": "done",
+    "status": "on site",
+    "link": "/en/#de-mouth-cheek-dot--fandom-speaker",
+    "evidence": "Now rendered as relayed-unverified sense content, with paired explanation and pinned exchange provenance; PR26 integration 2c5de82. This covers the reported association/representation, not primary verification. Ordered A–B–A turns include faceless B where relevant. Historical journal absence is superseded for current representation."
   },
   {
     "source": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
@@ -1567,10 +1567,10 @@
     "claim": "personas-and-rituals",
     "item": "大倉忠義\t(｀ヽ´)",
     "id": "J121",
-    "claim_status": "open",
-    "status": "missing",
-    "link": "",
-    "evidence": "No rendering of this complete assertion/relationship was found in the built locale pages or the entry/sense/example data. A matching face or vocabulary word alone does not cover its reported meaning. External assertions retain the journal’s standing; missing is not permission to publish."
+    "claim_status": "done",
+    "status": "on site",
+    "link": "/en/#sharp-eyed-stroke-mouth--fandom-speaker",
+    "evidence": "Now rendered as relayed-unverified sense content, with paired explanation and pinned exchange provenance; PR26 integration 2c5de82. This covers the reported association/representation, not primary verification. Ordered A–B–A turns include faceless B where relevant. Historical journal absence is superseded for current representation."
   },
   {
     "source": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
@@ -1580,10 +1580,10 @@
     "claim": "personas-and-rituals",
     "item": "At one point in the transcription, three people collectively answer someone.  はい(´Д｀)人(･_･)人(ﾟﾚﾟ )！！！  The writer has visually reconstructed the speakers, their proximity and their collective response inside a transcription of spoken dialogue.",
     "id": "J122",
-    "claim_status": "open",
-    "status": "missing",
-    "link": "",
-    "evidence": "No rendering of this complete assertion/relationship was found in the built locale pages or the entry/sense/example data. A matching face or vocabulary word alone does not cover its reported meaning. External assertions retain the journal’s standing; missing is not permission to publish."
+    "claim_status": "done",
+    "status": "on site",
+    "link": "/en/#three-person-yes--collective-answer",
+    "evidence": "Now rendered as relayed-unverified sense content, with paired explanation and pinned exchange provenance; PR26 integration 2c5de82. This covers the reported association/representation, not primary verification. Ordered A–B–A turns include faceless B where relevant. Historical journal absence is superseded for current representation."
   },
   {
     "source": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
@@ -1593,10 +1593,10 @@
     "claim": "personas-and-rituals",
     "item": "* 鞘師ヲタのお遊びの世界⁠￼ — Morning Musume fans constructing seasonal miniature scenes around ﾉﾘ*´ｰ´ﾘ.",
     "id": "J123",
-    "claim_status": "open",
-    "status": "missing",
-    "link": "",
-    "evidence": "No rendering of this complete assertion/relationship was found in the built locale pages or the entry/sense/example data. A matching face or vocabulary word alone does not cover its reported meaning. External assertions retain the journal’s standing; missing is not permission to publish."
+    "claim_status": "done",
+    "status": "on site",
+    "link": "/en/#kana-hair-face--seasonal-fandom-scenes",
+    "evidence": "Now rendered as relayed-unverified sense content, with paired explanation and pinned exchange provenance; PR26 integration 2c5de82. This covers the reported association/representation, not primary verification. Ordered A–B–A turns include faceless B where relevant. Historical journal absence is superseded for current representation. No specific seasonal scene or person is invented; the source only supplies the association."
   },
   {
     "source": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
@@ -1606,10 +1606,10 @@
     "claim": "personas-and-rituals",
     "item": "* だーしマーク⁠￼ — a creator explains how (΄◉◞౪◟◉｀) became so associated with him that he eventually adopted it as his handwritten autograph.",
     "id": "J124",
-    "claim_status": "open",
-    "status": "missing",
-    "link": "",
-    "evidence": "No rendering of this complete assertion/relationship was found in the built locale pages or the entry/sense/example data. A matching face or vocabulary word alone does not cover its reported meaning. External assertions retain the journal’s standing; missing is not permission to publish."
+    "claim_status": "done",
+    "status": "on site",
+    "link": "/en/#round-eyes-curved-cheeks--autograph",
+    "evidence": "Now rendered as relayed-unverified sense content, with paired explanation and pinned exchange provenance; PR26 integration 2c5de82. This covers the reported association/representation, not primary verification. Ordered A–B–A turns include faceless B where relevant. Historical journal absence is superseded for current representation."
   },
   {
     "source": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
@@ -1619,10 +1619,10 @@
     "claim": "personas-and-rituals",
     "item": "* ツイッター司法書士会流行語大賞⁠￼ — Japanese judicial scriveners documenting their professional community’s private collection of reaction faces and in-jokes.  That last one is wonderfully obscure. Search the page for 顔文字部門.  They describe (c\" ತ,_ತ) as a response to discovering that someone has been teasing you indirectly on Twitter, conveying a mildly displeased I can see what you’re doing.",
     "id": "J125",
-    "claim_status": "open",
-    "status": "missing",
-    "link": "",
-    "evidence": "No rendering of this complete assertion/relationship was found in the built locale pages or the entry/sense/example data. A matching face or vocabulary word alone does not cover its reported meaning. External assertions retain the journal’s standing; missing is not permission to publish."
+    "claim_status": "done",
+    "status": "on site",
+    "link": "/en/#kannada-eyed-stare--indirect-teasing-response",
+    "evidence": "Now rendered as relayed-unverified sense content, with paired explanation and pinned exchange provenance; PR26 integration 2c5de82. This covers the reported association/representation, not primary verification. Ordered A–B–A turns include faceless B where relevant. Historical journal absence is superseded for current representation."
   },
   {
     "source": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
@@ -1632,7 +1632,7 @@
     "claim": "personas-and-rituals",
     "item": "She groups them under the concept of 小顔効果 — creating a flattering small-face effect.",
     "id": "J126",
-    "claim_status": "open",
+    "claim_status": "done",
     "status": "missing",
     "link": "",
     "evidence": "No rendering of this complete assertion/relationship was found in the built locale pages or the entry/sense/example data. A matching face or vocabulary word alone does not cover its reported meaning. External assertions retain the journal’s standing; missing is not permission to publish."
@@ -1645,7 +1645,7 @@
     "claim": "personas-and-rituals",
     "item": "What’s interesting is that she talks about the faces as individual little beings, groups them into families, evaluates their proportions and deploys them next to photographs.",
     "id": "J127",
-    "claim_status": "open",
+    "claim_status": "done",
     "status": "missing",
     "link": "",
     "evidence": "No rendering of this complete assertion/relationship was found in the built locale pages or the entry/sense/example data. A matching face or vocabulary word alone does not cover its reported meaning. External assertions retain the journal’s standing; missing is not permission to publish."
@@ -1658,10 +1658,10 @@
     "claim": "personas-and-rituals",
     "item": "It gets better. The pig character has an established conversational ritual.",
     "id": "J128",
-    "claim_status": "open",
-    "status": "missing",
-    "link": "",
-    "evidence": "No rendering of this complete assertion/relationship was found in the built locale pages or the entry/sense/example data. A matching face or vocabulary word alone does not cover its reported meaning. External assertions retain the journal’s standing; missing is not permission to publish."
+    "claim_status": "done",
+    "status": "on site",
+    "link": "/en/#downcast--ranran",
+    "evidence": "Now rendered as relayed-unverified sense content, with paired explanation and pinned exchange provenance; PR26 integration 2c5de82. This covers the reported association/representation, not primary verification. Ordered A–B–A turns include faceless B where relevant. Historical journal absence is superseded for current representation."
   },
   {
     "source": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
@@ -1671,10 +1671,10 @@
     "claim": "personas-and-rituals",
     "item": "A\t(´・ω・｀)顔は同じなのよねー。\tThe face is the same, you know.",
     "id": "J129",
-    "claim_status": "open",
-    "status": "missing",
-    "link": "",
-    "evidence": "No rendering of this complete assertion/relationship was found in the built locale pages or the entry/sense/example data. A matching face or vocabulary word alone does not cover its reported meaning. External assertions retain the journal’s standing; missing is not permission to publish."
+    "claim_status": "done",
+    "status": "on site",
+    "link": "/en/#downcast--ranran",
+    "evidence": "Now rendered as relayed-unverified sense content, with paired explanation and pinned exchange provenance; PR26 integration 2c5de82. This covers the reported association/representation, not primary verification. Ordered A–B–A turns include faceless B where relevant. Historical journal absence is superseded for current representation."
   },
   {
     "source": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
@@ -1684,10 +1684,10 @@
     "claim": "personas-and-rituals",
     "item": "B\t了解、出荷\tUnderstood. Off to be shipped.",
     "id": "J130",
-    "claim_status": "open",
-    "status": "missing",
-    "link": "",
-    "evidence": "No rendering of this complete assertion/relationship was found in the built locale pages or the entry/sense/example data. A matching face or vocabulary word alone does not cover its reported meaning. External assertions retain the journal’s standing; missing is not permission to publish."
+    "claim_status": "done",
+    "status": "on site",
+    "link": "/en/#downcast--ranran",
+    "evidence": "Now rendered as relayed-unverified sense content, with paired explanation and pinned exchange provenance; PR26 integration 2c5de82. This covers the reported association/representation, not primary verification. Ordered A–B–A turns include faceless B where relevant. Historical journal absence is superseded for current representation."
   },
   {
     "source": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
@@ -1697,10 +1697,10 @@
     "claim": "personas-and-rituals",
     "item": "A\t(´・ω・｀)そんなー。\tNooooo!",
     "id": "J131",
-    "claim_status": "open",
-    "status": "missing",
-    "link": "",
-    "evidence": "No rendering of this complete assertion/relationship was found in the built locale pages or the entry/sense/example data. A matching face or vocabulary word alone does not cover its reported meaning. External assertions retain the journal’s standing; missing is not permission to publish."
+    "claim_status": "done",
+    "status": "on site",
+    "link": "/en/#downcast--ranran",
+    "evidence": "Now rendered as relayed-unverified sense content, with paired explanation and pinned exchange provenance; PR26 integration 2c5de82. This covers the reported association/representation, not primary verification. Ordered A–B–A turns include faceless B where relevant. Historical journal absence is superseded for current representation."
   },
   {
     "source": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
@@ -1710,10 +1710,10 @@
     "claim": "personas-and-rituals",
     "item": "This is an actual exchange from the April archive. In the May discussion, a participant explicitly explains that even the final protest is part of the established template.  The appropriate unit of study here is the entire sequence of turns.",
     "id": "J132",
-    "claim_status": "open",
-    "status": "missing",
-    "link": "",
-    "evidence": "No rendering of this complete assertion/relationship was found in the built locale pages or the entry/sense/example data. A matching face or vocabulary word alone does not cover its reported meaning. External assertions retain the journal’s standing; missing is not permission to publish."
+    "claim_status": "done",
+    "status": "on site",
+    "link": "/en/#downcast--ranran",
+    "evidence": "Now rendered as relayed-unverified sense content, with paired explanation and pinned exchange provenance; PR26 integration 2c5de82. This covers the reported association/representation, not primary verification. Ordered A–B–A turns include faceless B where relevant. Historical journal absence is superseded for current representation."
   },
   {
     "source": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
@@ -1723,10 +1723,10 @@
     "claim": "personas-and-rituals",
     "item": "{ \"form\": \"(´・ω・｀)\", \"base_form\": \"(・ω・)\", \"position\": \"文頭\", \"community\": \"艦これ雑談掲示板\", \"date\": \"2014-04-27\", \"persona\": \"らんらん\", \"linguistic_register\": \"女性言葉\", \"expected_response\": \"出荷\", \"subsequent_response\": \"そんなー\", \"evidence\": \"archived_conversation\" }  This is my proposed representation of the earlier exchange. Keeping those fields independent would allow you to investigate how a face changes its social function while retaining its visual structure.",
     "id": "J133",
-    "claim_status": "open",
+    "claim_status": "done",
     "status": "missing",
     "link": "",
-    "evidence": "No rendering of this complete assertion/relationship was found in the built locale pages or the entry/sense/example data. A matching face or vocabulary word alone does not cover its reported meaning. External assertions retain the journal’s standing; missing is not permission to publish."
+    "evidence": "Persona, construction and expected reply/ordered turns now render. The proposed independent base_form/date/community/register schema is not fully implemented: source dates are in provenance links, and no attributed base-form relation is recorded."
   },
   {
     "source": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
@@ -1736,7 +1736,7 @@
     "claim": "personas-and-rituals",
     "item": "The most culturally interesting question I encountered throughout this research was what happens when somebody sends you a particular face and you are expected to know your next line.  At that point, you’re participating in a shared piece of Japanese internet culture.",
     "id": "J134",
-    "claim_status": "open",
+    "claim_status": "done",
     "status": "missing",
     "link": "",
     "evidence": "No rendering of this complete assertion/relationship was found in the built locale pages or the entry/sense/example data. A matching face or vocabulary word alone does not cover its reported meaning. External assertions retain the journal’s standing; missing is not permission to publish."
@@ -2998,9 +2998,9 @@
     "item": "* Place faces at the end of sentences.",
     "id": "J231",
     "claim_status": "open",
-    "status": "missing",
-    "link": "",
-    "evidence": "No rendering of this complete assertion/relationship was found in the built locale pages or the entry/sense/example data. A matching face or vocabulary word alone does not cover its reported meaning. External assertions retain the journal’s standing; missing is not permission to publish."
+    "status": "on site",
+    "link": "/en/#downcast--topic-deflection",
+    "evidence": "Now rendered as relayed-unverified sense content, with paired explanation and pinned exchange provenance; PR26 integration 2c5de82. This covers the reported association/representation, not primary verification. Ordered A–B–A turns include faceless B where relevant. Historical journal absence is superseded for current representation."
   },
   {
     "source": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
@@ -3024,9 +3024,9 @@
     "item": "* When making a face appear to speak, append half-width katakana.",
     "id": "J233",
     "claim_status": "open",
-    "status": "missing",
-    "link": "",
-    "evidence": "No rendering of this complete assertion/relationship was found in the built locale pages or the entry/sense/example data. A matching face or vocabulary word alone does not cover its reported meaning. External assertions retain the journal’s standing; missing is not permission to publish."
+    "status": "on site",
+    "link": "/en/#downcast--topic-deflection",
+    "evidence": "Now rendered as relayed-unverified sense content, with paired explanation and pinned exchange provenance; PR26 integration 2c5de82. This covers the reported association/representation, not primary verification. Ordered A–B–A turns include faceless B where relevant. Historical journal absence is superseded for current representation."
   },
   {
     "source": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
@@ -3037,9 +3037,9 @@
     "item": "They explain that (´・ω・｀) is useful both for sadness and for 話をはぐらかす, evading or deflecting a subject.",
     "id": "J234",
     "claim_status": "open",
-    "status": "missing",
-    "link": "",
-    "evidence": "No rendering of this complete assertion/relationship was found in the built locale pages or the entry/sense/example data. A matching face or vocabulary word alone does not cover its reported meaning. External assertions retain the journal’s standing; missing is not permission to publish."
+    "status": "on site",
+    "link": "/en/#downcast--topic-deflection",
+    "evidence": "Now rendered as relayed-unverified sense content, with paired explanation and pinned exchange provenance; PR26 integration 2c5de82. This covers the reported association/representation, not primary verification. Ordered A–B–A turns include faceless B where relevant. Historical journal absence is superseded for current representation."
   },
   {
     "source": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
@@ -3050,9 +3050,9 @@
     "item": "You can then examine a post written the following year⁠￼ and see the conventions in practice. The writer uses (｀・ω・´) in the greeting, the closing thanks and, with an added victory sign, a mischievous aside.",
     "id": "J235",
     "claim_status": "open",
-    "status": "missing",
-    "link": "",
-    "evidence": "No rendering of this complete assertion/relationship was found in the built locale pages or the entry/sense/example data. A matching face or vocabulary word alone does not cover its reported meaning. External assertions retain the journal’s standing; missing is not permission to publish."
+    "status": "on site",
+    "link": "/en/#determined-omega--blogger-greeting-thanks",
+    "evidence": "Now rendered as relayed-unverified sense content, with paired explanation and pinned exchange provenance; PR26 integration 2c5de82. This covers the reported association/representation, not primary verification. Ordered A–B–A turns include faceless B where relevant. Historical journal absence is superseded for current representation."
   },
   {
     "source": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
@@ -3076,9 +3076,9 @@
     "item": "A wail, tears, a table being thrown, flying ice cream and a crashing sound.  The writer praises how well the entire performance suits the personality of the brand.",
     "id": "J237",
     "claim_status": "open",
-    "status": "missing",
-    "link": "",
-    "evidence": "No rendering of this complete assertion/relationship was found in the built locale pages or the entry/sense/example data. A matching face or vocabulary word alone does not cover its reported meaning. External assertions retain the journal’s standing; missing is not permission to publish."
+    "status": "on site",
+    "link": "/en/#wailing-table-flip--brand-celebration",
+    "evidence": "Now rendered as relayed-unverified sense content, with paired explanation and pinned exchange provenance; PR26 integration 2c5de82. This covers the reported association/representation, not primary verification. Ordered A–B–A turns include faceless B where relevant. Historical journal absence is superseded for current representation."
   },
   {
     "source": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
@@ -4427,10 +4427,10 @@
     "claim": "personas-and-rituals",
     "item": "1. **Believed:** a sense belongs to a face. **Would change:** a sense can belong to a face *in a construction*. The note reports a 艦これ chat board (27 April and 25 May 2014) distinguishing three identities of one face by position and wording: `(´・ω・｀)……` the pig persona らんらん, `やぁ、(´・ω・｀)` the bar's マスター, `……(´・ω・｀)` plain ショボーン. The same face is also reported as a specific idol in a 2008 fandom dictionary. *Mechanism:* senses gain an optional construction (position, accompanying words) and optional persona.",
     "id": "J341",
-    "claim_status": "open",
-    "status": "missing",
-    "link": "",
-    "evidence": "No rendering of this complete assertion/relationship was found in the built locale pages or the entry/sense/example data. A matching face or vocabulary word alone does not cover its reported meaning. External assertions retain the journal’s standing; missing is not permission to publish."
+    "claim_status": "done",
+    "status": "on site",
+    "link": "/en/#downcast--ranran",
+    "evidence": "Now rendered as relayed-unverified sense content, with paired explanation and pinned exchange provenance; PR26 integration 2c5de82. This covers the reported association/representation, not primary verification. Ordered A–B–A turns include faceless B where relevant. Historical journal absence is superseded for current representation."
   },
   {
     "source": "docs/journal/2026-12-10-kaomoji-in-context.md",
@@ -4440,10 +4440,10 @@
     "claim": "personas-and-rituals",
     "item": "2. **Believed:** the unit of study is the face, or the face in a sentence. **Would change:** sometimes the unit is a **sequence of turns**: a face that expects a reply. The reported らんらん ritual is face → 「出荷」 → 「(´・ω・｀)そんなー」, the protest itself part of the template. *Mechanism:* an example may be a multi-turn exchange with speakers; a sense may name its expected response. *Falsification test:* if the archived logs do not show the ritual as described, the field is not added.",
     "id": "J342",
-    "claim_status": "open",
-    "status": "missing",
-    "link": "",
-    "evidence": "No rendering of this complete assertion/relationship was found in the built locale pages or the entry/sense/example data. A matching face or vocabulary word alone does not cover its reported meaning. External assertions retain the journal’s standing; missing is not permission to publish."
+    "claim_status": "done",
+    "status": "on site",
+    "link": "/en/#downcast--ranran",
+    "evidence": "Now rendered as relayed-unverified sense content, with paired explanation and pinned exchange provenance; PR26 integration 2c5de82. This covers the reported association/representation, not primary verification. Ordered A–B–A turns include faceless B where relevant. Historical journal absence is superseded for current representation."
   },
   {
     "source": "docs/journal/2026-12-10-kaomoji-in-context.md",
@@ -4453,10 +4453,10 @@
     "claim": "personas-and-rituals",
     "item": "The note's closing question is the one to design for: what happens when someone sends a face and you are expected to know your next line.",
     "id": "J343",
-    "claim_status": "open",
-    "status": "missing",
-    "link": "",
-    "evidence": "No rendering of this complete assertion/relationship was found in the built locale pages or the entry/sense/example data. A matching face or vocabulary word alone does not cover its reported meaning. External assertions retain the journal’s standing; missing is not permission to publish."
+    "claim_status": "done",
+    "status": "on site",
+    "link": "/en/#downcast--ranran",
+    "evidence": "Now rendered as relayed-unverified sense content, with paired explanation and pinned exchange provenance; PR26 integration 2c5de82. This covers the reported association/representation, not primary verification. Ordered A–B–A turns include faceless B where relevant. Historical journal absence is superseded for current representation."
   },
   {
     "source": "docs/journal/2026-12-10-kaomoji-in-context.md",
@@ -4584,9 +4584,9 @@
     "item": "We expected the context exchange to reveal a missing face entry. The bounded comparison instead found an existing face with a missing relationship between speakers. In the saved account, A speaks with `(´・ω・｀)`, B replies without a face, and A returns with a protest. The face is already `downcast`; its U+FF40 right accent is preserved exactly. The finite source range contains one transcribed three-turn exchange, repeated in the earlier journal summary.",
     "id": "J353",
     "claim_status": "open",
-    "status": "missing",
-    "link": "",
-    "evidence": "No rendering of this complete assertion/relationship was found in the built locale pages or the entry/sense/example data. A matching face or vocabulary word alone does not cover its reported meaning. External assertions retain the journal’s standing; missing is not permission to publish."
+    "status": "on site",
+    "link": "/en/#downcast--ranran",
+    "evidence": "Now rendered as relayed-unverified sense content, with paired explanation and pinned exchange provenance; PR26 integration 2c5de82. This covers the reported association/representation, not primary verification. Ordered A–B–A turns include faceless B where relevant. Historical journal absence is superseded for current representation."
   },
   {
     "source": "docs/journal/2026-12-10-journal-reply-rituals.md",
@@ -4597,9 +4597,9 @@
     "item": "**Mechanism:** present examples compare a fixed sentence followed by one face. They cannot encode B's faceless reply, A's return as the same speaker, or the face-first utterances. A separately evidenced ordered exchange could preserve those relations while continuing to anchor senses to the existing face. This is a proposal, not an adopted schema.",
     "id": "J354",
     "claim_status": "open",
-    "status": "missing",
-    "link": "",
-    "evidence": "No rendering of this complete assertion/relationship was found in the built locale pages or the entry/sense/example data. A matching face or vocabulary word alone does not cover its reported meaning. External assertions retain the journal’s standing; missing is not permission to publish."
+    "status": "on site",
+    "link": "/en/#downcast--ranran",
+    "evidence": "Now rendered as relayed-unverified sense content, with paired explanation and pinned exchange provenance; PR26 integration 2c5de82. This covers the reported association/representation, not primary verification. Ordered A–B–A turns include faceless B where relevant. Historical journal absence is superseded for current representation."
   },
   {
     "source": "docs/journal/2026-12-10-journal-reply-rituals.md",
@@ -4610,9 +4610,9 @@
     "item": "**Cheap falsification and outcome:** search all pinned TOML for the full turns and shorter markers, then inspect the example validator. The exact face matches `downcast`; no full turn or searched ritual marker occurs. The validator requires each row to refer to a face and fixes its text to sentence + separator + glyph. The bounded representation gap is confirmed; a duplicate glyph entry would not resolve it. No site data changed.",
     "id": "J355",
     "claim_status": "open",
-    "status": "missing",
-    "link": "",
-    "evidence": "No rendering of this complete assertion/relationship was found in the built locale pages or the entry/sense/example data. A matching face or vocabulary word alone does not cover its reported meaning. External assertions retain the journal’s standing; missing is not permission to publish."
+    "status": "on site",
+    "link": "/en/#downcast--ranran",
+    "evidence": "Now rendered as relayed-unverified sense content, with paired explanation and pinned exchange provenance; PR26 integration 2c5de82. This covers the reported association/representation, not primary verification. Ordered A–B–A turns include faceless B where relevant. Historical journal absence is superseded for current representation."
   },
   {
     "source": "docs/journal/2026-12-10-journal-reply-rituals.md",

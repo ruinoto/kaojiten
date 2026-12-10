@@ -1,5 +1,5 @@
 {
-  "source_commit": "d845e30cc4ef9478bb38ce6d647df4020d234766",
+  "source_commit": "2e0cc057f9386d31d77c3c645e906d9922d31e78",
   "journal_manifest": [
     {
       "path": "docs/journal/2026-12-10-exchange/1144-chatgpt-publishing-brief.md",
@@ -89,23 +89,23 @@
   "built_artifacts": [
     {
       "path": "_site/source.json",
-      "sha256": "785216cf76598f128f84bd9aab58f4e5199c993b5c2d55d1155cd2fc3a63bbcd",
+      "sha256": "2fe4e86dedb6df6cae90b2781b2e90967c2b045b9bd845a3bb75d93075db05b0",
       "bytes": 83
     },
     {
       "path": "_site/en/index.html",
-      "sha256": "4a2ad90ca5bae18a9e9cc839120f9570327b96725d5e16006f2182ce481c2073",
-      "bytes": 788311
+      "sha256": "1ee4ccdadac8d1b699fee5523504ccd3e1310717727536dd745f13e2d77d323f",
+      "bytes": 823481
     },
     {
       "path": "_site/ja/index.html",
-      "sha256": "849a75b0e0b3f7f0c50b4c42479b15a4e420787c9b2159f10e35ef136ea8976a",
-      "bytes": 804417
+      "sha256": "f4c899aeea2cab339b198c110875be614bb11af8f5f3992f664e87184fb30652",
+      "bytes": 839750
     },
     {
-      "path": "_site/assets/catalog.33147323daad49df.json",
-      "sha256": "33147323daad49df4b656084a378d42dcb710cc1cc42014355fdd253d8a821bf",
-      "bytes": 284225
+      "path": "_site/assets/catalog.d9afd07e6f6ddbb4.json",
+      "sha256": "d9afd07e6f6ddbb4aab0a8f7aaad2260d10e33fc15a0153798682343d6953a92",
+      "bytes": 317369
     },
     {
       "path": "_site/ime/coverage.json",
@@ -115,10 +115,10 @@
   ],
   "entries": 218,
   "search_counts": {
-    "pig": 0,
-    "ぶた": 0,
-    "らんらん": 0,
-    "出荷": 0,
+    "pig": 1,
+    "ぶた": 1,
+    "らんらん": 1,
+    "出荷": 1,
     "excited": 14,
     "しょぼーん": 6
   },
@@ -134,7 +134,7 @@
     "pairs": 318
   },
   "root_browser_receipt": {
-    "source_commit": "d7c67136838183f49839d6854f6c8b3e6bdfda05",
+    "source_commit": "2e0cc057f9386d31d77c3c645e906d9922d31e78",
     "tool": "Playwright headless system /usr/bin/chromium",
     "viewport": [
       1440,
@@ -149,10 +149,10 @@
     "example_rows": 5,
     "scroll_width": 1440,
     "query_counts": {
-      "pig": 0,
-      "ぶた": 0,
-      "らんらん": 0,
-      "出荷": 0,
+      "pig": 1,
+      "ぶた": 1,
+      "らんらん": 1,
+      "出荷": 1,
       "excited": 14,
       "しょぼーん": 6
     },
@@ -182,6 +182,20 @@
       "clipboard_entry": "gattsu-line-mouth-sparkle",
       "clipboard_exact": "( •̀_•́ )و彡✧"
     },
-    "standing": "independent parent-agent observation; current source differs only in bookkeeping; not live deployment evidence"
+    "standing": "Current query/turn observations independently rechecked by parent at this exact snapshot. Viewport/mobile/columns from earlier d7c6713 retained as historical samples, not rerun after persona integration. Not live deployment evidence",
+    "ordered_turns": [
+      {
+        "speaker": "A",
+        "text": "(´・ω・｀)顔は同じなのよねー。"
+      },
+      {
+        "speaker": "B",
+        "text": "了解、出荷"
+      },
+      {
+        "speaker": "A",
+        "text": "(´・ω・｀)そんなー。"
+      }
+    ]
   }
 }

@@ -1,0 +1,187 @@
+{
+  "source_commit": "d845e30cc4ef9478bb38ce6d647df4020d234766",
+  "journal_manifest": [
+    {
+      "path": "docs/journal/2026-12-10-exchange/1144-chatgpt-publishing-brief.md",
+      "lines": 21,
+      "bytes": 4442,
+      "sha256": "d873827de16fe7f208d8b174fe862080d3d8bb6eea853d23acf26309e39a9524",
+      "read": "full; truncated output segments reread"
+    },
+    {
+      "path": "docs/journal/2026-12-10-exchange/1216-chatgpt-kaomoji-as-vernacular.md",
+      "lines": 336,
+      "bytes": 11760,
+      "sha256": "9313ba35523826f5b207df8d0e52a2efb9e8f21ebe7eae451121df991d63fae2",
+      "read": "full; truncated output segments reread"
+    },
+    {
+      "path": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
+      "lines": 519,
+      "bytes": 23272,
+      "sha256": "3aaa4e5f09a08f5c64d30ba45ee54d77dbc282e3082b06381c3bb5723bc0b049",
+      "read": "full; truncated output segments reread"
+    },
+    {
+      "path": "docs/journal/2026-12-10-exchange/README.md",
+      "lines": 13,
+      "bytes": 1151,
+      "sha256": "dcdd7e130c243d0cc143f995dabf96331489ceb928b9a7f25ef56996c151468f",
+      "read": "full; truncated output segments reread"
+    },
+    {
+      "path": "docs/journal/2026-12-10-hyperdensity.md",
+      "lines": 76,
+      "bytes": 8497,
+      "sha256": "4b91ac4072bdceb275e999db4c32ea9b54fb3622acb38db24b0ea12ade75049b",
+      "read": "full; truncated output segments reread"
+    },
+    {
+      "path": "docs/journal/2026-12-10-journal-face-gaps.md",
+      "lines": 44,
+      "bytes": 2888,
+      "sha256": "408c2f26d9f6c447e15a2c3d5029b4e8939ed53dd97fee06eecf3221330e5224",
+      "read": "full; truncated output segments reread"
+    },
+    {
+      "path": "docs/journal/2026-12-10-journal-reply-rituals.md",
+      "lines": 11,
+      "bytes": 2393,
+      "sha256": "8e314b5b41007f8f3f77931a7fcc46731592db17d20f2a9deca531fde9f63c3c",
+      "read": "full; truncated output segments reread"
+    },
+    {
+      "path": "docs/journal/2026-12-10-kaomoji-as-vernacular.md",
+      "lines": 38,
+      "bytes": 3339,
+      "sha256": "c23aca12fab2d4e0438406fde34db116f55f8723e42c375a10845c5e773b0fc2",
+      "read": "full; truncated output segments reread"
+    },
+    {
+      "path": "docs/journal/2026-12-10-kaomoji-in-context.md",
+      "lines": 87,
+      "bytes": 6208,
+      "sha256": "05c6bb4c78e4e42d3a21d5bd0f63a181e600f7a088ce2a5220dfa8879406ed45",
+      "read": "full; truncated output segments reread"
+    },
+    {
+      "path": "docs/journal/2026-12-10-paired-copy-lint.md",
+      "lines": 13,
+      "bytes": 1876,
+      "sha256": "cad99afe8f6278a77fa8f67ae085ec998a295f90b377fb7d91f682ed345b80c5",
+      "read": "full; truncated output segments reread"
+    },
+    {
+      "path": "docs/journal/2026-12-10-swarm-followup.md",
+      "lines": 13,
+      "bytes": 1586,
+      "sha256": "0b56f8db8667fffb20bb5cd9a7a2e1a89e874c5e018592ee21900ee039c13739",
+      "read": "full; truncated output segments reread"
+    },
+    {
+      "path": "docs/journal/README.md",
+      "lines": 42,
+      "bytes": 3661,
+      "sha256": "3642cac445cbbd55419dbb6cff943741a1afa3481154f605af6c4260ea4e9bc5",
+      "read": "full; truncated output segments reread"
+    }
+  ],
+  "built_artifacts": [
+    {
+      "path": "_site/source.json",
+      "sha256": "785216cf76598f128f84bd9aab58f4e5199c993b5c2d55d1155cd2fc3a63bbcd",
+      "bytes": 83
+    },
+    {
+      "path": "_site/en/index.html",
+      "sha256": "4a2ad90ca5bae18a9e9cc839120f9570327b96725d5e16006f2182ce481c2073",
+      "bytes": 788311
+    },
+    {
+      "path": "_site/ja/index.html",
+      "sha256": "849a75b0e0b3f7f0c50b4c42479b15a4e420787c9b2159f10e35ef136ea8976a",
+      "bytes": 804417
+    },
+    {
+      "path": "_site/assets/catalog.33147323daad49df.json",
+      "sha256": "33147323daad49df4b656084a378d42dcb710cc1cc42014355fdd253d8a821bf",
+      "bytes": 284225
+    },
+    {
+      "path": "_site/ime/coverage.json",
+      "sha256": "89da898317305560281a780293e01e1016be1dc600774a99f0f42389d588d065",
+      "bytes": 211
+    }
+  ],
+  "entries": 218,
+  "search_counts": {
+    "pig": 0,
+    "ぶた": 0,
+    "らんらん": 0,
+    "出荷": 0,
+    "excited": 14,
+    "しょぼーん": 6
+  },
+  "ime": {
+    "entries": 218,
+    "entries_without_yomi": [
+      "bracketed-caret-smile",
+      "small-pause-framed",
+      "small-pause-plain",
+      "small-pause-sparkle"
+    ],
+    "native_import_verified": false,
+    "pairs": 318
+  },
+  "root_browser_receipt": {
+    "source_commit": "d7c67136838183f49839d6854f6c8b3e6bdfda05",
+    "tool": "Playwright headless system /usr/bin/chromium",
+    "viewport": [
+      1440,
+      900
+    ],
+    "locales": [
+      "en",
+      "ja"
+    ],
+    "whole_rows_in_viewport": 19,
+    "entry_rows": 218,
+    "example_rows": 5,
+    "scroll_width": 1440,
+    "query_counts": {
+      "pig": 0,
+      "ぶた": 0,
+      "らんらん": 0,
+      "出荷": 0,
+      "excited": 14,
+      "しょぼーん": 6
+    },
+    "fixed_column_sample": {
+      "locale": "en",
+      "list_base_x": [
+        178,
+        178,
+        178
+      ],
+      "matrix_base_x": [
+        528,
+        797,
+        1066
+      ]
+    },
+    "mobile_sample": {
+      "viewport": [
+        390,
+        844
+      ],
+      "locales": [
+        "en",
+        "ja"
+      ],
+      "scroll_width": 390,
+      "clipboard_entry": "gattsu-line-mouth-sparkle",
+      "clipboard_exact": "( •̀_•́ )و彡✧"
+    },
+    "standing": "independent parent-agent observation; current source differs only in bookkeeping; not live deployment evidence"
+  }
+}
