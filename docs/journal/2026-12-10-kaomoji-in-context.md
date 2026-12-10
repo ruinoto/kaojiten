@@ -2,7 +2,8 @@
 
 Dot's second research note ([verbatim](2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md))
 reports a guide to 43 Japanese-language sources. Its two attachments (`Kaomoji-in-Context.html`,
-`Kaomoji-sources.json`) were **not received** in this repository; only the note is kept. Every claim
+`Kaomoji-sources.json`) **do not exist** for this repository (owner, 2026-12-10 14:54): the note itself is
+the record. Every claim
 below is **relayed, unverified**: none reaches the site until its source is read and the claim is
 recorded with evidence, as the [vernacular entry](2026-12-10-kaomoji-as-vernacular.md) does.
 
@@ -70,3 +71,17 @@ as reported).
 
 The note's closing question is the one to design for: what happens when someone sends a face and you
 are expected to know your next line.
+
+## Glyph-structure leads (owner, 2026-12-10 14:54)
+
+For glyph records rather than bibliography, start from `data/families/` and these references, relayed and
+unverified. Use them to learn structure (parts, arms, effect lines) and to locate attested faces with a
+citation; never copy a collection.
+
+- kaomoji parts: https://kaomoji.omikuji.dev/guide/parts/ (a parts guide: faces decomposed into components)
+- ガッツポーズ faces: https://www.kaomojiya.org/gutts-pose-kaomoji (fist-pump variants, for the gattsu-pose family)
+- 集中線 (emphasis / concentration lines): https://emoji-list.jp/concentration-line/ (effect-line examples, for
+  impact and motion effects)
+
+Read alongside [kaomoji as vernacular](2026-12-10-kaomoji-as-vernacular.md) before reusing its historical
+dates, age bands or dataset licence claims.
