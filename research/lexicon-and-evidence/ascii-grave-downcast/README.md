@@ -3,7 +3,7 @@
 ## Arm 1: source attestation, stopped without a verdict
 
 Frozen rule: `frontier/claims/ascii-grave-downcast.toml` at
-857c7b7. Read the complete Microsoft Japan IME article, admit only its exact
+857c7b7992749e3cc6fc026201f79269a3792bec. Read the complete Microsoft Japan IME article, admit only its exact
 spelling and explicitly described readings; no inferred origin or ritual.
 On 10 December 2026, urllib.request to
 https://blogs.windows.com/japan/2017/03/13/jpimetips5/ failed at the configured
@@ -37,7 +37,7 @@ base, without asserting a morphological classification.
 
 Literal locator replay: the exact new string occurs at lines 192, 194 and 299
 of `docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md` in
-857c7b7. Only the string is reused; the adjacent semantic labels are not.
+857c7b7992749e3cc6fc026201f79269a3792bec. Only the string is reused; the adjacent semantic labels are not.
 The regression checks both exact accents, distinct glyphs and full-face bases,
 unknown source, and absence of senses/readings. Initial build validation caught
 missing font coverage, including U+0060. Font regeneration is required under
