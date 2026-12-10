@@ -1,0 +1,44 @@
+{
+  "source_pin": "d8db0b70cff008b7b9bf779757aa372287f9c0c3",
+  "standing": "reproducible literal observations; community usage unverified",
+  "toml_files": 13,
+  "face": "(´・ω・｀)",
+  "face_codepoints": "0028 00B4 30FB 03C9 30FB FF40 0029",
+  "exact_face_entries": [
+    "downcast"
+  ],
+  "turns": [
+    {
+      "line": 40,
+      "speaker": "A",
+      "text": "(´・ω・｀)顔は同じなのよねー。",
+      "has_face": true,
+      "catalog_literal_hits": []
+    },
+    {
+      "line": 41,
+      "speaker": "B",
+      "text": "了解、出荷",
+      "has_face": false,
+      "catalog_literal_hits": []
+    },
+    {
+      "line": 42,
+      "speaker": "A",
+      "text": "(´・ω・｀)そんなー。",
+      "has_face": true,
+      "catalog_literal_hits": []
+    }
+  ],
+  "term_hits": {
+    "らんらん": [],
+    "マスター": [],
+    "ショボーン": [],
+    "出荷": [],
+    "そんなー": [],
+    "やぁ、": []
+  },
+  "example_ids": [
+    "sounanda"
+  ]
+}
