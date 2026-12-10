@@ -7,4 +7,4 @@ expires = "2026-12-10T22:29:31+00:00"
 owned_paths = ["build.py", "assets/root.js", "test_build.py", "tests/base-path.cjs", "tests/serve.py", "docs/RELEASING.md", ".agents/skills/kaojiten-build-and-handoff/SKILL.md"]
 mechanisms = ["base-path"]
 base = "d8462d3c3cf03d593644900052780160abc96c09"
-released = false
+released = true
