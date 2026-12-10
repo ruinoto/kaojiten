@@ -5,11 +5,11 @@
   "custodian": "9d40b7aaa406751e",
   "custody_deadline": "2026-12-10T21:02:03Z",
   "mode": "swarm",
-  "reason": "Three independent peers started with journal-face-mining preference and owner constraints; isolated first clone verified. Root read every journal and exchange in full. Finite bounded join; no refill; terminal retirement after independent preservation checks.",
+  "reason": "One completed peer independently verified preserved and terminally retired; native archives 0. It narrowed portable-deploy paths but live-hold ceiling prevented implementation. Two peers active; bounded join continues.",
   "requested": 3,
   "started": 3,
   "started_at": "2026-12-10T19:02:03Z",
   "state": "active",
-  "unarchived": 3,
-  "updated_at": "2026-12-10T19:02:59Z"
+  "unarchived": 2,
+  "updated_at": "2026-12-10T19:05:52Z"
 }
