@@ -27,7 +27,8 @@ def generate(destination):
         sub=subset.Subsetter(options=options);sub.populate(unicodes=wanted);sub.subset(font)
         font.flavor='woff2';target=destination/f'{name}.woff2';font.save(target,reorderTables=True)
         # Derive the manifest from the saved output, not the requested inputs.
-        output=TTFont(target);actual=sorted(output.getBestCmap());assert set(actual)==wanted
+        # Layout closure may retain mapped companions (BIZ U+300C retains U+300D).
+        output=TTFont(target);actual=sorted(output.getBestCmap());assert wanted<=set(actual), f'Missing requested cmap entries: {name}'
         manifest[name]={'codepoints':actual,'unicode_range':unicode_range(actual),'sha256':hashlib.sha256(target.read_bytes()).hexdigest()}
     verify(destination,required,manifest)
     (destination/'manifest.json').write_text(json.dumps(manifest,sort_keys=True,indent=2)+'\n')

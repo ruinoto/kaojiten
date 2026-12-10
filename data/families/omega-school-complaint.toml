@@ -1,0 +1,17 @@
+id = "omega-school-complaint"
+name = { en = "Omega smile with complaint", ja = "不満の文とωの笑顔" }
+short = { en = "Omega smile with complaint", ja = "不満の文とωの笑顔" }
+note = { en = "Exact form recorded in the journal.", ja = "日誌に記録された表記。" }
+base = "学校やだ＾ω＾"
+
+[[entry]]
+id = "omega-school-complaint"
+glyph = "学校やだ＾ω＾"
+codepoints = "5B66 6821 3084 3060 FF3E 03C9 FF3E"
+gesture = "response"
+effect = "plain"
+yomi = ["わらい"]
+gloss = { en = "Complaint", ja = "不満" }
+name = { en = "Omega smile with complaint", ja = "不満の文とωの笑顔" }
+usage = { en = "A journal specimen; the reading is an editorial lookup label.", ja = "日誌の標本。読みは編集上の検索語。" }
+provenance = { kind = "sourced", source = "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md:81", note = { en = "Transcribed from the journal; origin and reported community use are unverified.", ja = "日誌から転記。起源および記載された共同体での使用は未検証。" } }

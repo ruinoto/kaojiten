@@ -1,0 +1,17 @@
+id = "rotation-right-profile"
+name = { en = "Rotation, right profile", ja = "回転の右横顔" }
+short = { en = "Rotation, right profile", ja = "回転の右横顔" }
+note = { en = "Exact form recorded in the journal.", ja = "日誌に記録された表記。" }
+base = "（ﾟ　）"
+
+[[entry]]
+id = "rotation-right-profile"
+glyph = "（ﾟ　）"
+codepoints = "FF08 FF9F 3000 FF09"
+gesture = "response"
+effect = "plain"
+yomi = ["きた"]
+gloss = { en = "Excitement", ja = "興奮" }
+name = { en = "Rotation, right profile", ja = "回転の右横顔" }
+usage = { en = "A journal specimen; the reading is an editorial lookup label.", ja = "日誌の標本。読みは編集上の検索語。" }
+provenance = { kind = "sourced", source = "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md:266", note = { en = "Transcribed from the journal; origin and reported community use are unverified.", ja = "日誌から転記。起源および記載された共同体での使用は未検証。" } }

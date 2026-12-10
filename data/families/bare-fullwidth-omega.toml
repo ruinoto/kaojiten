@@ -1,0 +1,17 @@
+id = "bare-fullwidth-omega"
+name = { en = "Bare full-width omega smile", ja = "括弧のない全角ωの笑顔" }
+short = { en = "Bare full-width omega smile", ja = "括弧のない全角ωの笑顔" }
+note = { en = "Exact form recorded in the journal.", ja = "日誌に記録された表記。" }
+base = "＾ω＾"
+
+[[entry]]
+id = "bare-fullwidth-omega"
+glyph = "＾ω＾"
+codepoints = "FF3E 03C9 FF3E"
+gesture = "response"
+effect = "plain"
+yomi = ["わらい"]
+gloss = { en = "Smile", ja = "笑顔" }
+name = { en = "Bare full-width omega smile", ja = "括弧のない全角ωの笑顔" }
+usage = { en = "A journal specimen; the reading is an editorial lookup label.", ja = "日誌の標本。読みは編集上の検索語。" }
+provenance = { kind = "sourced", source = "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md:81", note = { en = "Transcribed from the journal; origin and reported community use are unverified.", ja = "日誌から転記。起源および記載された共同体での使用は未検証。" } }

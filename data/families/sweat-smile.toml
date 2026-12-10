@@ -6,15 +6,29 @@
 
 [[entry]]
 "id" = "sweat-smile"
+yomi = ["あせ"]
+gloss = { en = "Awkwardness", ja = "気まずさ" }
 "glyph" = "(^_^;)"
 "codepoints" = "0028 005E 005F 005E 003B 0029"
 "gesture" = "response"
 "effect" = "plain"
 "name" = { "en" = "Smile with sweat", "ja" = "汗のある笑顔" }
 "usage" = { "en" = "In a reply to a statement.", "ja" = "発言への返答に。" }
-"provenance" = { "kind" = "sourced", "source" = "unknown", "note" = { "en" = "Origin unknown.", "ja" = "起源不明。" } }
+"provenance" = { "kind" = "sourced", "source" = "unknown; journal specimen: docs/journal/2026-12-10-exchange/1216-chatgpt-kaomoji-as-vernacular.md:38", "note" = { "en" = "Origin unknown.", "ja" = "起源不明。" } }
 
 [[entry.sense]]
 "id" = "awkward"
 "gloss" = { "en" = "Slight awkwardness", "ja" = "やや気まずい相づち" }
 "note" = { "en" = "A possible reading of the constructed reply.", "ja" = "作例の返答から読み取れる解釈。" }
+
+[[entry]]
+id = "journal-reply-23"
+glyph = "そうなんだ(^_^;)"
+codepoints = "305D 3046 306A 3093 3060 0028 005E 005F 005E 003B 0029"
+gesture = "response"
+effect = "sound"
+yomi = ["あせ"]
+gloss = { en = "Awkwardness", ja = "気まずさ" }
+name = { en = "Acknowledgement with sweat smile", ja = "相づちと汗を添えた笑顔" }
+usage = { en = "A journal specimen; the reading is an editorial lookup label.", ja = "日誌の標本。読みは編集上の検索語。" }
+provenance = { kind = "sourced", source = "docs/journal/2026-12-10-exchange/1216-chatgpt-kaomoji-as-vernacular.md:109", note = { en = "Transcribed from the journal; origin and reported community use are unverified.", ja = "日誌から転記。起源および記載された共同体での使用は未検証。" } }

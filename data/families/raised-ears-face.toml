@@ -1,0 +1,17 @@
+id = "raised-ears-face"
+name = { en = "Raised ears", ja = "立った耳の顔" }
+short = { en = "Raised ears", ja = "立った耳の顔" }
+note = { en = "Exact form recorded in the journal.", ja = "日誌に記録された表記。" }
+base = "(ᐡ ̫ ᐡ)"
+
+[[entry]]
+id = "raised-ears-face"
+glyph = "(ᐡ ̫ ᐡ)"
+codepoints = "0028 1421 0020 032B 0020 1421 0029"
+gesture = "response"
+effect = "plain"
+yomi = ["かわいい"]
+gloss = { en = "Affection", ja = "親しみ" }
+name = { en = "Raised ears", ja = "立った耳の顔" }
+usage = { en = "A journal specimen; the reading is an editorial lookup label.", ja = "日誌の標本。読みは編集上の検索語。" }
+provenance = { kind = "sourced", source = "docs/journal/2026-12-10-exchange/1216-chatgpt-kaomoji-as-vernacular.md:80", note = { en = "Transcribed from the journal; origin and reported community use are unverified.", ja = "日誌から転記。起源および記載された共同体での使用は未検証。" } }

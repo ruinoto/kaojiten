@@ -1,0 +1,17 @@
+id = "brow-mark-face"
+name = { en = "Face with combining brows", ja = "結合文字の眉の顔" }
+short = { en = "Face with combining brows", ja = "結合文字の眉の顔" }
+note = { en = "Exact form recorded in the journal.", ja = "日誌に記録された表記。" }
+base = "(  ･᷅-･᷄ )"
+
+[[entry]]
+id = "brow-mark-face"
+glyph = "(  ･᷅-･᷄ )"
+codepoints = "0028 0020 0020 FF65 1DC5 002D FF65 1DC4 0020 0029"
+gesture = "response"
+effect = "plain"
+yomi = ["むすっ"]
+gloss = { en = "Pouting", ja = "不機嫌" }
+name = { en = "Face with combining brows", ja = "結合文字の眉の顔" }
+usage = { en = "A journal specimen; the reading is an editorial lookup label.", ja = "日誌の標本。読みは編集上の検索語。" }
+provenance = { kind = "sourced", source = "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md:397", note = { en = "Transcribed from the journal; origin and reported community use are unverified.", ja = "日誌から転記。起源および記載された共同体での使用は未検証。" } }

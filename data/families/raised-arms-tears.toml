@@ -1,0 +1,17 @@
+id = "raised-arms-tears"
+name = { en = "Tears with raised arms", ja = "両腕を上げた泣き顔" }
+short = { en = "Tears with raised arms", ja = "両腕を上げた泣き顔" }
+note = { en = "Exact form recorded in the journal.", ja = "日誌に記録された表記。" }
+base = "(ﾉ;ω;)ﾉ"
+
+[[entry]]
+id = "raised-arms-tears"
+glyph = "(ﾉ;ω;)ﾉ"
+codepoints = "0028 FF89 003B 03C9 003B 0029 FF89"
+gesture = "response"
+effect = "plain"
+yomi = ["うわーん"]
+gloss = { en = "Wailing", ja = "号泣" }
+name = { en = "Tears with raised arms", ja = "両腕を上げた泣き顔" }
+usage = { en = "A journal specimen; the reading is an editorial lookup label.", ja = "日誌の標本。読みは編集上の検索語。" }
+provenance = { kind = "sourced", source = "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md:342", note = { en = "Transcribed from the journal; origin and reported community use are unverified.", ja = "日誌から転記。起源および記載された共同体での使用は未検証。" } }

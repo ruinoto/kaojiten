@@ -1,0 +1,17 @@
+id = "dot-eyed-omega"
+name = { en = "Dot-eyed omega face", ja = "点の目のωの顔" }
+short = { en = "Dot-eyed omega face", ja = "点の目のωの顔" }
+note = { en = "Exact form recorded in the journal.", ja = "日誌に記録された表記。" }
+base = "(・ω・)"
+
+[[entry]]
+id = "dot-eyed-omega"
+glyph = "(・ω・)"
+codepoints = "0028 30FB 03C9 30FB 0029"
+gesture = "response"
+effect = "plain"
+yomi = ["きょとん"]
+gloss = { en = "Bewilderment", ja = "きょとん" }
+name = { en = "Dot-eyed omega face", ja = "点の目のωの顔" }
+usage = { en = "A journal specimen; the reading is an editorial lookup label.", ja = "日誌の標本。読みは編集上の検索語。" }
+provenance = { kind = "sourced", source = "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md:413", note = { en = "Transcribed from the journal; origin and reported community use are unverified.", ja = "日誌から転記。起源および記載された共同体での使用は未検証。" } }

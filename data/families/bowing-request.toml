@@ -1,0 +1,17 @@
+id = "bowing-request"
+name = { en = "Request with a two-frame bow", ja = "二段階のお辞儀を添えた挨拶" }
+short = { en = "Request with a two-frame bow", ja = "二段階のお辞儀を添えた挨拶" }
+note = { en = "Exact form recorded in the journal.", ja = "日誌に記録された表記。" }
+base = "よろしくお願いします(*- -)(*_ _)ペコリ"
+
+[[entry]]
+id = "bowing-request"
+glyph = "よろしくお願いします(*- -)(*_ _)ペコリ"
+codepoints = "3088 308D 3057 304F 304A 9858 3044 3057 307E 3059 0028 002A 002D 0020 002D 0029 0028 002A 005F 0020 005F 0029 30DA 30B3 30EA"
+gesture = "response"
+effect = "plain"
+yomi = ["よろしく"]
+gloss = { en = "Greeting", ja = "挨拶" }
+name = { en = "Request with a two-frame bow", ja = "二段階のお辞儀を添えた挨拶" }
+usage = { en = "A journal specimen; the reading is an editorial lookup label.", ja = "日誌の標本。読みは編集上の検索語。" }
+provenance = { kind = "sourced", source = "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md:248", note = { en = "Transcribed from the journal; origin and reported community use are unverified.", ja = "日誌から転記。起源および記載された共同体での使用は未検証。" } }

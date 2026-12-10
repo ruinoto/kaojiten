@@ -6,15 +6,101 @@
 
 [[entry]]
 "id" = "downcast"
+yomi = ["しょぼーん"]
+gloss = { en = "Dejection", ja = "しょんぼり" }
 "glyph" = "(´・ω・｀)"
 "codepoints" = "0028 00B4 30FB 03C9 30FB FF40 0029"
 "gesture" = "response"
 "effect" = "plain"
 "name" = { "en" = "Downcast face", "ja" = "しょんぼりした顔" }
 "usage" = { "en" = "In a reply to a statement.", "ja" = "発言への返答に。" }
-"provenance" = { "kind" = "sourced", "source" = "unknown", "note" = { "en" = "Origin unknown.", "ja" = "起源不明。" } }
+"provenance" = { "kind" = "sourced", "source" = "unknown; journal specimen: docs/journal/2026-12-10-exchange/1216-chatgpt-kaomoji-as-vernacular.md:252", "note" = { "en" = "Origin unknown.", "ja" = "起源不明。" } }
 
 [[entry.sense]]
 "id" = "sympathy"
 "gloss" = { "en" = "Disappointment or sympathy", "ja" = "落胆・同情" }
 "note" = { "en" = "A possible reading of the constructed reply.", "ja" = "作例の返答から読み取れる解釈。" }
+
+[[entry]]
+id = "journal-reply-24"
+glyph = "そうなんだ(´・ω・｀)"
+codepoints = "305D 3046 306A 3093 3060 0028 00B4 30FB 03C9 30FB FF40 0029"
+gesture = "response"
+effect = "sound"
+yomi = ["しょぼーん"]
+gloss = { en = "Dejection", ja = "しょんぼり" }
+name = { en = "Acknowledgement with downcast face", ja = "相づちとしょんぼりした顔" }
+usage = { en = "A journal specimen; the reading is an editorial lookup label.", ja = "日誌の標本。読みは編集上の検索語。" }
+provenance = { kind = "sourced", source = "docs/journal/2026-12-10-exchange/1216-chatgpt-kaomoji-as-vernacular.md:110", note = { en = "Transcribed from the journal; origin and reported community use are unverified.", ja = "日誌から転記。起源および記載された共同体での使用は未検証。" } }
+
+[[entry]]
+id = "downcast-leading-pause"
+glyph = "(´・ω・｀)……"
+codepoints = "0028 00B4 30FB 03C9 30FB FF40 0029 2026 2026"
+gesture = "response"
+effect = "sound"
+yomi = ["しょぼーん"]
+gloss = { en = "Dejection", ja = "しょんぼり" }
+name = { en = "Downcast face before dots", ja = "点の前のしょんぼり顔" }
+usage = { en = "A journal specimen; the reading is an editorial lookup label.", ja = "日誌の標本。読みは編集上の検索語。" }
+provenance = { kind = "sourced", source = "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md:23", note = { en = "Transcribed from the journal; origin and reported community use are unverified.", ja = "日誌から転記。起源および記載された共同体での使用は未検証。" } }
+
+[[entry]]
+id = "downcast-greeting"
+glyph = "やぁ、(´・ω・｀)"
+codepoints = "3084 3041 3001 0028 00B4 30FB 03C9 30FB FF40 0029"
+gesture = "response"
+effect = "sound"
+yomi = ["やぁ"]
+gloss = { en = "Greeting", ja = "挨拶" }
+name = { en = "Downcast face with greeting", ja = "挨拶を添えたしょんぼり顔" }
+usage = { en = "A journal specimen; the reading is an editorial lookup label.", ja = "日誌の標本。読みは編集上の検索語。" }
+provenance = { kind = "sourced", source = "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md:24", note = { en = "Transcribed from the journal; origin and reported community use are unverified.", ja = "日誌から転記。起源および記載された共同体での使用は未検証。" } }
+
+[[entry]]
+id = "downcast-trailing-pause"
+glyph = "……(´・ω・｀)"
+codepoints = "2026 2026 0028 00B4 30FB 03C9 30FB FF40 0029"
+gesture = "response"
+effect = "sound"
+yomi = ["しょぼーん"]
+gloss = { en = "Dejection", ja = "しょんぼり" }
+name = { en = "Downcast face after dots", ja = "点の後のしょんぼり顔" }
+usage = { en = "A journal specimen; the reading is an editorial lookup label.", ja = "日誌の標本。読みは編集上の検索語。" }
+provenance = { kind = "sourced", source = "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md:25", note = { en = "Transcribed from the journal; origin and reported community use are unverified.", ja = "日誌から転記。起源および記載された共同体での使用は未検証。" } }
+
+[[entry]]
+id = "downcast-same-face"
+glyph = "(´・ω・｀)顔は同じなのよねー。"
+codepoints = "0028 00B4 30FB 03C9 30FB FF40 0029 9854 306F 540C 3058 306A 306E 3088 306D 30FC 3002"
+gesture = "response"
+effect = "sound"
+yomi = ["しょぼーん"]
+gloss = { en = "Response", ja = "応答" }
+name = { en = "Downcast face speaking", ja = "台詞を添えたしょんぼり顔" }
+usage = { en = "A journal specimen; the reading is an editorial lookup label.", ja = "日誌の標本。読みは編集上の検索語。" }
+provenance = { kind = "sourced", source = "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md:40", note = { en = "Transcribed from the journal; origin and reported community use are unverified.", ja = "日誌から転記。起源および記載された共同体での使用は未検証。" } }
+
+[[entry]]
+id = "downcast-protest"
+glyph = "(´・ω・｀)そんなー。"
+codepoints = "0028 00B4 30FB 03C9 30FB FF40 0029 305D 3093 306A 30FC 3002"
+gesture = "response"
+effect = "sound"
+yomi = ["そんなー"]
+gloss = { en = "Disappointment", ja = "落胆" }
+name = { en = "Downcast protest", ja = "しょんぼり顔の抗議" }
+usage = { en = "A journal specimen; the reading is an editorial lookup label.", ja = "日誌の標本。読みは編集上の検索語。" }
+provenance = { kind = "sourced", source = "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md:42", note = { en = "Transcribed from the journal; origin and reported community use are unverified.", ja = "日誌から転記。起源および記載された共同体での使用は未検証。" } }
+
+[[entry]]
+id = "downcast-protest-short"
+glyph = "(´・ω・｀)そんなー"
+codepoints = "0028 00B4 30FB 03C9 30FB FF40 0029 305D 3093 306A 30FC"
+gesture = "response"
+effect = "sound"
+yomi = ["そんなー"]
+gloss = { en = "Disappointment", ja = "落胆" }
+name = { en = "Downcast protest without punctuation", ja = "句点のないしょんぼり顔の抗議" }
+usage = { en = "A journal specimen; the reading is an editorial lookup label.", ja = "日誌の標本。読みは編集上の検索語。" }
+provenance = { kind = "sourced", source = "docs/journal/2026-12-10-kaomoji-in-context.md:20", note = { en = "Transcribed from the journal; origin and reported community use are unverified.", ja = "日誌から転記。起源および記載された共同体での使用は未検証。" } }

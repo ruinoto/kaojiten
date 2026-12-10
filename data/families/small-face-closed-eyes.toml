@@ -1,0 +1,17 @@
+id = "small-face-closed-eyes"
+name = { en = "Small face with closed eyes", ja = "目を閉じた小顔" }
+short = { en = "Small face with closed eyes", ja = "目を閉じた小顔" }
+note = { en = "Exact form recorded in the journal.", ja = "日誌に記録された表記。" }
+base = "(՞- -՞)"
+
+[[entry]]
+id = "small-face-closed-eyes"
+glyph = "(՞- -՞)"
+codepoints = "0028 055E 002D 0020 002D 055E 0029"
+gesture = "response"
+effect = "plain"
+yomi = ["ねむい"]
+gloss = { en = "Sleepiness", ja = "眠気" }
+name = { en = "Small face with closed eyes", ja = "目を閉じた小顔" }
+usage = { en = "A journal specimen; the reading is an editorial lookup label.", ja = "日誌の標本。読みは編集上の検索語。" }
+provenance = { kind = "sourced", source = "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md:402", note = { en = "Transcribed from the journal; origin and reported community use are unverified.", ja = "日誌から転記。起源および記載された共同体での使用は未検証。" } }
