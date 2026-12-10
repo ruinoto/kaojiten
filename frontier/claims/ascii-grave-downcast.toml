@@ -1,12 +1,12 @@
 id = "ascii-grave-downcast"
-title = "Add the ASCII-grave downcast spelling attested by Microsoft IME"
+title = "Preserve the exact ASCII-grave face as an unknown-provenance specimen"
 kind = "build"
 zone = "striated"
 needs = ["shell"]
 priority = 3
 status = "open"
 programme = false
-owned_paths = ["data/families/ascii-grave-downcast.toml", "tests/test_ascii_grave_downcast.py", "research/lexicon-and-evidence/ascii-grave-downcast/"]
+owned_paths = ["data/families/ascii-grave-downcast.toml", "tests/test_ascii_grave_downcast.py", "research/lexicon-and-evidence/ascii-grave-downcast/", "assets/fonts/"]
 mechanisms = ["ascii-grave-downcast-entry"]
 needs_louis = ""
 question = "Does the Microsoft IME article attest the exact ASCII-grave downcast spelling and readings?"
