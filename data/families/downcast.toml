@@ -30,8 +30,8 @@ effect = "sound"
 yomi = ["しょぼーん"]
 gloss = { en = "Dejection", ja = "しょんぼり" }
 name = { en = "Acknowledgement with downcast face", ja = "相づちとしょんぼりした顔" }
-usage = { en = "A journal specimen; the reading is an editorial lookup label.", ja = "日誌の標本。読みは編集上の検索語。" }
-provenance = { kind = "sourced", source = "docs/journal/2026-12-10-exchange/1216-chatgpt-kaomoji-as-vernacular.md:110", note = { en = "Transcribed from the journal; origin and reported community use are unverified.", ja = "日誌から転記。起源および記載された共同体での使用は未検証。" } }
+usage = { en = "A journal specimen; the reading is an editorial lookup label.", ja = "日誌に記録された表記で、読みは編集上の検索語である。" }
+provenance = { kind = "sourced", source = "docs/journal/2026-12-10-exchange/1216-chatgpt-kaomoji-as-vernacular.md:110", note = { en = "Transcribed from the journal; origin and reported community use are unverified.", ja = "日誌から転記した表記で、起源および記載された共同体での使用は未検証である。" } }
 
 [[entry]]
 id = "downcast-leading-pause"
@@ -42,8 +42,8 @@ effect = "sound"
 yomi = ["しょぼーん"]
 gloss = { en = "Dejection", ja = "しょんぼり" }
 name = { en = "Downcast face before dots", ja = "点の前のしょんぼり顔" }
-usage = { en = "A journal specimen; the reading is an editorial lookup label.", ja = "日誌の標本。読みは編集上の検索語。" }
-provenance = { kind = "sourced", source = "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md:23", note = { en = "Transcribed from the journal; origin and reported community use are unverified.", ja = "日誌から転記。起源および記載された共同体での使用は未検証。" } }
+usage = { en = "A journal specimen; the reading is an editorial lookup label.", ja = "日誌に記録された表記で、読みは編集上の検索語である。" }
+provenance = { kind = "sourced", source = "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md:23", note = { en = "Transcribed from the journal; origin and reported community use are unverified.", ja = "日誌から転記した表記で、起源および記載された共同体での使用は未検証である。" } }
 
 [[entry]]
 id = "downcast-greeting"
@@ -54,8 +54,8 @@ effect = "sound"
 yomi = ["やぁ"]
 gloss = { en = "Greeting", ja = "挨拶" }
 name = { en = "Downcast face with greeting", ja = "挨拶を添えたしょんぼり顔" }
-usage = { en = "A journal specimen; the reading is an editorial lookup label.", ja = "日誌の標本。読みは編集上の検索語。" }
-provenance = { kind = "sourced", source = "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md:24", note = { en = "Transcribed from the journal; origin and reported community use are unverified.", ja = "日誌から転記。起源および記載された共同体での使用は未検証。" } }
+usage = { en = "A journal specimen; the reading is an editorial lookup label.", ja = "日誌に記録された表記で、読みは編集上の検索語である。" }
+provenance = { kind = "sourced", source = "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md:24", note = { en = "Transcribed from the journal; origin and reported community use are unverified.", ja = "日誌から転記した表記で、起源および記載された共同体での使用は未検証である。" } }
 
 [[entry]]
 id = "downcast-trailing-pause"
@@ -66,8 +66,8 @@ effect = "sound"
 yomi = ["しょぼーん"]
 gloss = { en = "Dejection", ja = "しょんぼり" }
 name = { en = "Downcast face after dots", ja = "点の後のしょんぼり顔" }
-usage = { en = "A journal specimen; the reading is an editorial lookup label.", ja = "日誌の標本。読みは編集上の検索語。" }
-provenance = { kind = "sourced", source = "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md:25", note = { en = "Transcribed from the journal; origin and reported community use are unverified.", ja = "日誌から転記。起源および記載された共同体での使用は未検証。" } }
+usage = { en = "A journal specimen; the reading is an editorial lookup label.", ja = "日誌に記録された表記で、読みは編集上の検索語である。" }
+provenance = { kind = "sourced", source = "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md:25", note = { en = "Transcribed from the journal; origin and reported community use are unverified.", ja = "日誌から転記した表記で、起源および記載された共同体での使用は未検証である。" } }
 
 [[entry]]
 id = "downcast-same-face"
@@ -78,8 +78,8 @@ effect = "sound"
 yomi = ["しょぼーん"]
 gloss = { en = "Response", ja = "応答" }
 name = { en = "Downcast face speaking", ja = "台詞を添えたしょんぼり顔" }
-usage = { en = "A journal specimen; the reading is an editorial lookup label.", ja = "日誌の標本。読みは編集上の検索語。" }
-provenance = { kind = "sourced", source = "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md:40", note = { en = "Transcribed from the journal; origin and reported community use are unverified.", ja = "日誌から転記。起源および記載された共同体での使用は未検証。" } }
+usage = { en = "A journal specimen; the reading is an editorial lookup label.", ja = "日誌に記録された表記で、読みは編集上の検索語である。" }
+provenance = { kind = "sourced", source = "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md:40", note = { en = "Transcribed from the journal; origin and reported community use are unverified.", ja = "日誌から転記した表記で、起源および記載された共同体での使用は未検証である。" } }
 
 [[entry]]
 id = "downcast-protest"
@@ -90,8 +90,8 @@ effect = "sound"
 yomi = ["そんなー"]
 gloss = { en = "Disappointment", ja = "落胆" }
 name = { en = "Downcast protest", ja = "しょんぼり顔の抗議" }
-usage = { en = "A journal specimen; the reading is an editorial lookup label.", ja = "日誌の標本。読みは編集上の検索語。" }
-provenance = { kind = "sourced", source = "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md:42", note = { en = "Transcribed from the journal; origin and reported community use are unverified.", ja = "日誌から転記。起源および記載された共同体での使用は未検証。" } }
+usage = { en = "A journal specimen; the reading is an editorial lookup label.", ja = "日誌に記録された表記で、読みは編集上の検索語である。" }
+provenance = { kind = "sourced", source = "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md:42", note = { en = "Transcribed from the journal; origin and reported community use are unverified.", ja = "日誌から転記した表記で、起源および記載された共同体での使用は未検証である。" } }
 
 [[entry]]
 id = "downcast-protest-short"
@@ -102,5 +102,5 @@ effect = "sound"
 yomi = ["そんなー"]
 gloss = { en = "Disappointment", ja = "落胆" }
 name = { en = "Downcast protest without punctuation", ja = "句点のないしょんぼり顔の抗議" }
-usage = { en = "A journal specimen; the reading is an editorial lookup label.", ja = "日誌の標本。読みは編集上の検索語。" }
-provenance = { kind = "sourced", source = "docs/journal/2026-12-10-kaomoji-in-context.md:20", note = { en = "Transcribed from the journal; origin and reported community use are unverified.", ja = "日誌から転記。起源および記載された共同体での使用は未検証。" } }
+usage = { en = "A journal specimen; the reading is an editorial lookup label.", ja = "日誌に記録された表記で、読みは編集上の検索語である。" }
+provenance = { kind = "sourced", source = "docs/journal/2026-12-10-kaomoji-in-context.md:20", note = { en = "Transcribed from the journal; origin and reported community use are unverified.", ja = "日誌から転記した表記で、起源および記載された共同体での使用は未検証である。" } }
