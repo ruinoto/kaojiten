@@ -144,3 +144,13 @@ faceless reply 出荷 and bare sentences remain text, not invented face entries.
 | `(´∀｀ )` | `joined-smile-right` | docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md:408 |
 | `( •̀_•́ )و彡✧` | `gattsu-line-mouth-sparkle` | docs/journal/2026-12-10-exchange/1144-chatgpt-publishing-brief.md:21 |
 | `(´・ω・｀)そんなー` | `downcast-protest-short` | docs/journal/2026-12-10-kaomoji-in-context.md:20 |
+
+## Independent reading receipt
+
+A separate peer read all 12 journal files in full and checked data head
+`1fabab53e8a5d9b8d5015425f12085d7f980cbaf`. All 106 journal-sourced additions
+had exact recomputed codepoint locks, literal glyph presence at their cited
+journal file and line, nonempty paired names and usage, and nonempty readings.
+The reader found no omitted distinct face, suffix or action sequence under the
+stated exclusions. This supports transcription and completeness only; the
+relayed cultural claims remain unverified.

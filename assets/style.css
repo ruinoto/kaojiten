@@ -12,3 +12,6 @@
 
 .variant-chips{display:none}.folded .variant-chips{display:flex;flex-wrap:wrap;gap:2px;padding:2px 4px;border-bottom:1px solid var(--rule)}.variant-chips button{min-width:32px;min-height:32px;font-size:11px}.variant-chips [aria-pressed=true]{color:var(--accent);background:var(--hover);outline:1px solid var(--accent);outline-offset:-1px}.folded .variant-hidden{display:none}.folded .codepoints{display:none}
 .folded .family-section{position:relative}.folded .variant-chips:has(button:only-child){position:absolute;right:24px;top:0;padding:0;border:0}.folded .variant-chips:has(button:only-child) button{min-height:18px;min-width:24px;padding:0 3px}.folded .family-section:has(.variant-chips button:only-child) h2{padding-right:54px}.folded .family-section:has(.variant-chips button:only-child) .family-count{position:absolute;right:4px;top:2px}
+
+/* Keep long journal action sequences readable inside their specimen column. */
+.face-cell{overflow-x:auto}.entry-detail{overflow-wrap:anywhere}
