@@ -7,4 +7,4 @@ expires = "2026-12-11T03:04:33+00:00"
 owned_paths = ["tests/browser.cjs", ".agents/skills/kaojiten-design/SKILL.md", "docs/catalogue-scale.md"]
 mechanisms = ["catalogue-scale-verification"]
 base = "d6da406f1346642b21f3fae1645872db3ae8d44d"
-released = false
+released = true
