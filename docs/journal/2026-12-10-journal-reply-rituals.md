@@ -1,0 +1,11 @@
+# A reply ritual needs turns, not another face (10 December 2026)
+
+We expected the context exchange to reveal a missing face entry. The bounded comparison instead found an existing face with a missing relationship between speakers. In the saved account, A speaks with `(´・ω・｀)`, B replies without a face, and A returns with a protest. The face is already `downcast`; its U+FF40 right accent is preserved exactly. The finite source range contains one transcribed three-turn exchange, repeated in the earlier journal summary.
+
+**Provenance:** the community account remains relayed and unverified. Our observation is a reproducible comparison against the 13 TOML files and closed example validator at `d8db0b70cff008b7b9bf779757aa372287f9c0c3`. An independent reader checked the literal observations and code interpretation. Neither reader verified the primary forum logs. The [frozen protocol, map and second-reading receipt](../../research/senses-and-constructions/journal-reply-rituals/README.md) preserve that distinction, with exact locators and a reproducible comparison.
+
+**Mechanism:** present examples compare a fixed sentence followed by one face. They cannot encode B's faceless reply, A's return as the same speaker, or the face-first utterances. A separately evidenced ordered exchange could preserve those relations while continuing to anchor senses to the existing face. This is a proposal, not an adopted schema.
+
+**Cheap falsification and outcome:** search all pinned TOML for the full turns and shorter markers, then inspect the example validator. The exact face matches `downcast`; no full turn or searched ritual marker occurs. The validator requires each row to refer to a face and fixes its text to sentence + separator + glyph. The bounded representation gap is confirmed; a duplicate glyph entry would not resolve it. No site data changed.
+
+**Next decisive evidence:** under the existing `expected-replies` claim, read freely accessible copies of 雑談掲示板ログ926 (27 April 2014, search 眉毛か) and ログ1089 (25 May 2014, search これマスター). Check the April conversation separately from the May assertion that the protest belongs to a template. Preserve contradiction if found. The saved range supplies no primary URL, so none is guessed. The promised source-guide attachments remain unavailable. This is no estimate of wider ritual coverage.
