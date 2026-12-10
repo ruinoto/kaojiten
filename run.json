@@ -5,11 +5,11 @@
   "custodian": "bbe8e023eef07637",
   "custody_deadline": "2026-12-10T15:16:45Z",
   "mode": "swarm",
-  "reason": "Three independent peers launched after first-peer clone/API/atomic-acquisition preflight. Shared journal-mining preference and excluded-repository constraint delivered to all. Native archives=0; verified terminal retirements=0; outstanding custody=3. Bounded join in progress.",
+  "reason": "PR 6 merged and completed peer independently verified preserved with released origin hold and no active process. Native archives=0; verified terminal retirements=1; outstanding custody=2. Bounded join continues.",
   "requested": 3,
   "started": 3,
   "started_at": "2026-12-10T13:16:45Z",
   "state": "active",
   "unarchived": 3,
-  "updated_at": "2026-12-10T13:18:38Z"
+  "updated_at": "2026-12-10T13:35:45Z"
 }
