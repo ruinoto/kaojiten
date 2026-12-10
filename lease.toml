@@ -1,0 +1,10 @@
+id = "kaomojiya-action-faces"
+holder = "codex"
+instance = "beb19b19eb1f81c1"
+session = "3edf037b5739"
+claimed_at = "2026-12-10T19:10:15+00:00"
+expires = "2026-12-11T03:10:15+00:00"
+owned_paths = ["data/families/kaomojiya-apology.toml", "data/families/kaomojiya-cheer.toml", "data/families/kaomojiya-fluster.toml", "data/families/kaomojiya-yawn.toml", "data/families/kaomojiya-farewell.toml", "research/lexicon-and-evidence/kaomojiya-action-faces/"]
+mechanisms = ["kaomojiya-action-faces"]
+base = "8eaba97119b48541898ced12740ee64e8b6573a5"
+released = false
