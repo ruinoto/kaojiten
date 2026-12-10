@@ -1,15 +1,15 @@
 {
   "archived": null,
   "attempts": 0,
-  "blocked": null,
+  "blocked": 0,
   "custodian": "d6919a883b9102f1",
   "custody_deadline": "2026-12-10T17:19:35Z",
   "mode": "swarm",
-  "reason": "started",
+  "reason": "Preference: folded-family-rows and catalogue scale-up with BIZ UDPGothic; land small, land fast; never wait on CI. Native headroom six, configured batch three. First-peer independent-clone preflight; finite bounded join with verified terminal retirement, no native archive.",
   "requested": 3,
-  "started": null,
+  "started": 1,
   "started_at": "2026-12-10T15:19:35Z",
   "state": "launching",
-  "unarchived": null,
-  "updated_at": "2026-12-10T15:19:35Z"
+  "unarchived": 1,
+  "updated_at": "2026-12-10T15:19:53Z"
 }
