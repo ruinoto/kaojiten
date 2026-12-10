@@ -24,7 +24,7 @@ permissions:
   pull-requests: write
 
 concurrency:
-  group: no-ai-attribution-${{ github.event.pull_request.number || github.sha }}
+  group: ${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:

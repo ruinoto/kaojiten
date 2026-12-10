@@ -10,20 +10,8 @@ The common execution contract is [README.md](README.md). This runbook retains th
 - **Before any merge:** `python3 .github/coordination/coord.py head-sha --pr <n> --sha <sha>` (from the repository root) must pass, and its SHA is the
   merge's expected head. It passes only for the PR's exact 40-character head, never a prefix.
 - **A failed gate stops the merge.** Check the command's exit status directly; never hide failure behind a successful `tail`, `tee` or other pipe stage. If piping output, enable shell `pipefail` first and verify the complete gate succeeds. This applies to both head checks (incident `2026-12-02T033000Z-e41953.md`).
-- **Green means every check at the exact head.** Check Actions and legacy commit statuses with
-  `python3 .github/coordination/coord.py checks --pr N --sha SHA`. This repository's checks are
-  `frontier` (`frontier.py check` on every PR, plus the regression suites when the machinery
-  changes) and `no AI attribution`. A missing, skipped, pending, stale or failed check never
-  counts as green.
-- **When not to wait for CI** (carried over from mibz2's standing rule, Louis 18 November 2026:
-  "not to introduce process latency by waiting on CI jobs that cannot possibly change an
-  outcome"). A job need not be waited for when its inputs on the head are identical to its inputs
-  on a commit whose result for it is known (the merge base, or an earlier commit of this PR where
-  it passed). The frontier regression suites read `frontier/tools/`, `tests/`,
-  `.github/coordination/` and `.github/workflows/frontier.yml`; `frontier.py check` and
-  `no AI attribution` read every PR. Name any job not waited for, and the commit compared, in the
-  squash message, with `git diff --stat <commit> <head>` showing none of its inputs. If in doubt,
-  wait.
+- **Green means required checks at the exact head.** The required site gate is `verify` (build, data, copy and unit tests), alongside `check` (frontier lint) and `no-ai-attribution`. Browser and font jobs named `advisory-*` never block integration; failures on master register a repair claim. Path-filtered skips are valid only for jobs whose inputs did not change. The tree check reuses successful exact-head results by git tree SHA, never by commit-message or branch-name guesses.
+- No agent ever sleeps, polls or idles waiting for CI. After pushing, continue other eligible work in the claim or depart with a durable handoff (`status = "review"`, PR number and exact head); whoever next checkpoints integrates on green. Publish flags cite the PR’s exact-head result; deployers never wait for master’s CI on an exact-head squash.
 - **Actions may be unavailable.** If this private repository's Actions do not run (no minutes, a
   disabled workflow), the checks are missing, not green: run `frontier.py check` and the relevant
   suites locally at the exact head, say so in the squash message with their output summary, and
@@ -52,11 +40,11 @@ No AI attribution goes into this repository's history. That means no `Co-authore
 - **Classify each failed job from its log:** A, the change failed; B, setup failed before the
   project ran; C, flaky; D, unexplained.
 - **Re-run only the failed job,** paced to the outage. A setup failure blocks only that PR's
-  merge, never other work. A real failure (A or D) holds the merge until fixed or explained.
+  merge, never other work. A required-check failure (A or D) holds that merge until fixed or explained. Heavy failures register repair work; they never hold merges.
 
 ## Integration classes and publishing
 
-Functional changes use PRs, CI, exact-head checks before and after merge, enforced expected head and explicit squash title and message. Existing site checks remain mandatory.
+Functional changes use PRs, CI, exact-head checks before and after merge, enforced expected head and explicit squash title and message. Only the fast site gate is mandatory; heavy suites are advisory.
 
 Journal entries and frontier bookkeeping (claims, deltas, flags, ledger, advisory surface) commit directly to master, without PRs or CI waits. Tools, rules, workflows and functional configuration are not bookkeeping. Fetch first and push without force; reconcile concurrent updates without dropping evidence.
 

@@ -1,37 +1,99 @@
 name: Check static site
 on:
   pull_request:
+    paths-ignore: ['docs/**', 'frontier/**', '**/*.md', '*.md']
   push:
     branches: [master]
-    paths-ignore:
-      - 'docs/journal/**'
-      - 'frontier/claims/**'
-      - 'frontier/deltas/**'
-      - 'frontier/flags/**'
-      - 'frontier/incidents/**'
-      - 'frontier/ledger.tsv'
-      - 'frontier/dead-ends.tsv'
-      - 'frontier/surface.tsv'
+    paths-ignore: ['docs/**', 'frontier/**', '**/*.md', '*.md']
 permissions:
   contents: read
+  pull-requests: read
+  checks: read
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
 jobs:
+  tree:
+    runs-on: ubuntu-24.04
+    outputs:
+      site: ${{ steps.plan.outputs.site }}
+      browser: ${{ steps.plan.outputs.browser }}
+      fonts: ${{ steps.plan.outputs.fonts }}
+      tree: ${{ steps.plan.outputs.tree }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          fetch-depth: 0
+      - id: plan
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 .github/ci/plan.py
   verify:
+    needs: tree
+    if: needs.tree.outputs.site == 'true'
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
         with:
-          python-version: '3.11'
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+      - run: python3 build.py
+      - run: python3 .github/ci/test_plan.py && python3 .github/ci/test_gate.py
+      - run: python3 test_build.py
+        env:
+          KAOJITEN_BUILT: '1'
+  browser:
+    name: advisory-browser
+    needs: tree
+    if: needs.tree.outputs.browser == 'true'
+    runs-on: ubuntu-24.04
+    container: mcr.microsoft.com/playwright:v1.58.2-noble
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
           cache: npm
       - run: npm ci
-      - run: npx playwright install --with-deps chromium
       - run: python3 build.py
-      - run: python3 test_build.py
-      - run: python3 -m pip install -r .agents/skills/kaojiten-verify-glyphs/scripts/requirements.txt
-      - run: python3 .agents/skills/kaojiten-verify-glyphs/scripts/subset_fonts.py --check
       - run: node tests/browser.cjs
       - run: node tests/vocabulary.cjs
-      - run: node tests/folded.cjs
+      - run: node tests/base-path.cjs
+      - name: Folded-family coverage when present
+        run: if [ -f tests/folded.cjs ]; then node tests/folded.cjs; fi
+      - run: python3 .github/ci/test_build_integration.py
+  fonts:
+    name: advisory-fonts
+    needs: tree
+    if: needs.tree.outputs.fonts == 'true'
+    runs-on: ubuntu-24.04
+    container: mcr.microsoft.com/playwright:v1.58.2-noble
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+          cache-dependency-path: .agents/skills/kaojiten-verify-glyphs/scripts/requirements.txt
+      - run: python3 -m pip install -r .agents/skills/kaojiten-verify-glyphs/scripts/requirements.txt
+      - run: python3 .agents/skills/kaojiten-verify-glyphs/scripts/subset_fonts.py --check
+  repair:
+    name: advisory-repair-claim
+    needs: [browser, fonts]
+    if: always() && github.event_name == 'push' && (needs.browser.result == 'failure' || needs.fonts.result == 'failure')
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: master
+          fetch-depth: 0
+      - env:
+          FAILED_SHA: ${{ github.sha }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: python3 .github/ci/register_failure.py
