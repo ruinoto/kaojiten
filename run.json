@@ -5,11 +5,11 @@
   "custodian": "b580a021703d8257",
   "custody_deadline": "2026-12-10T17:20:17Z",
   "mode": "swarm",
-  "reason": "Preference: catalogue scale-up and finding, composition and families, yomi candidate strip and IME export. One peer started for independent-clone preflight; native archives=0; verified terminal retirements=0; outstanding custody=1. Owner excludes held areas and CI work, and says never wait on CI.",
+  "reason": "Three independent own-clone peers launched after first-peer preflight. Shared preference: catalogue scale-up and finding, composition and new families, yomi candidate strip, IME export. Owner exclusions retained; no CI waits. Finite bounded join for custody; native archives=0; verified terminal retirements=0; outstanding custody=3.",
   "requested": 3,
-  "started": 1,
+  "started": 3,
   "started_at": "2026-12-10T15:20:17Z",
-  "state": "launching",
-  "unarchived": 1,
-  "updated_at": "2026-12-10T15:20:33Z"
+  "state": "active",
+  "unarchived": 3,
+  "updated_at": "2026-12-10T15:21:42Z"
 }
