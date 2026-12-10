@@ -1,0 +1,17 @@
+id = "japanese-vocabulary-view"
+title = "Teach the Japanese names for faces: a navigable vocabulary view in both locales"
+kind = "build"
+zone = "smooth"
+needs = ["shell"]
+priority = 1
+status = "open"
+programme = false
+owned_paths = ["data/", "build.py", "assets/", "tests/", "test_build.py", ".agents/skills/"]
+mechanisms = ["bilingual-search", "readings-and-ime"]
+needs_louis = ""
+question = "Can the site mould the reader's vocabulary rather than offer a universal interface: mine the Japanese words people use for faces (呼び方 such as しょぼーん, キリッ, ほっこり, スヤァ, ぺこり, ちらっ) and expose them as a navigable view keyed by the Japanese word, with kana, romanisation and a translated gloss, in /en/ as well as /ja/?"
+why = "Owner, 2026-12-10 13:59: a good site should mould the user's vocabulary, not merely provide a universal interface; mine the Japanese words used for the faces and expose them as a navigable translated view, alongside the ja localisation. Japanese users reach kaomoji through these words: the Windows IME converts readings such as しょぼん, しょぼーん, ちらっ, ふふふ, しくしく, びっくり, ういんく and ぺこり into faces (Microsoft Japan blog, 13 Mar 2017, cited in docs/journal/2026-12-10-hyperdensity.md). Further names appear in docs/journal (ショボーン, らんらん, キリッ, ほっこり, うるうる, スヤァ; relayed, attribute as such until read). Complements feeling-vocabulary: concepts group feelings; this view teaches the names."
+stop_test = "Every entry with a Japanese name appears under it; each name shows kana, romanisation and a paired gloss; choosing a name lists its faces in place on the single page (no new page sprawl); /en/ shows the Japanese terms as the primary key with English as gloss, /ja/ shows the same terms with Japanese glosses; tests derive from the data (every name reaches a face, every face with a name is reachable). Names drawn from relayed material carry their provenance and stay unpublished as claims about usage until verified; the name itself may be shown."
+done_when = "Integrate at the exact PR head; raise a publish flag; leave a delta and depart."
+premises = ["docs/journal/2026-12-10-hyperdensity.md", "docs/journal/2026-12-10-kaomoji-in-context.md", "docs/journal/2026-12-10-kaomoji-as-vernacular.md"]
+links = ["frontier/claims/feeling-vocabulary.toml", "frontier/claims/yomi-candidate-strip.toml"]
