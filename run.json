@@ -5,11 +5,11 @@
   "custodian": "f1396dfb930bedc5",
   "custody_deadline": "2026-12-10T16:28:04Z",
   "mode": "swarm",
-  "reason": "Three independent peers started with shared landing-over-recording preference. Own-clone preflight verified. Native archives=0; verified terminal retirements=0; outstanding custody=3. Bounded join in progress.",
+  "reason": "Base-path PR12 merged at b372276; first peer completed, independently checked preserved checkout and released lease. Two peers continue landing vocabulary features. Native archives=0; verified terminal retirements=1; outstanding custody=2. Bounded join continues.",
   "requested": 3,
   "started": 3,
   "started_at": "2026-12-10T14:28:04Z",
   "state": "active",
   "unarchived": 3,
-  "updated_at": "2026-12-10T14:29:15Z"
+  "updated_at": "2026-12-10T14:45:29Z"
 }
