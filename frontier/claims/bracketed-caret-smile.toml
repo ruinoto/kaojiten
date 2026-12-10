@@ -1,0 +1,17 @@
+id = "bracketed-caret-smile"
+title = "Add the exact bracketed caret smile from Wakabayashi’s account"
+kind = "build"
+zone = "striated"
+needs = ["shell"]
+priority = 3
+status = "open"
+programme = false
+owned_paths = ["data/families/bracketed-caret-smile.toml", "tests/test_bracketed_caret.py", "research/lexicon-and-evidence/bracketed-caret-smile/"]
+mechanisms = ["bracketed-caret-smile-entry"]
+needs_louis = ""
+question = "Can the exact (^_^) spelling be admitted with a directly verified primary account?"
+why = "Turn a recorded journal spelling gap into one useful catalogue family without importing the unverified inventory as usage evidence."
+stop_test = "Read the complete primary FaceMark.html page at deafcomic.jp once, preserve its digest and located paraphrases, and spend at most 45 minutes on one entry. Admit only exact observed spelling and source-attributed historical claims; no unsupported origin or universal usage. Run the existing offline and browser checks. If primary access fails, preserve that obstruction without promoting the relayed account."
+done_when = "One exact-head merged entry and family, a delta and publish flag, or a bounded evidenced obstruction."
+premises = ["research/lexicon-and-evidence/journal-face-gaps/README.md", "docs/journal/2026-12-10-kaomoji-as-vernacular.md"]
+links = ["https://deafcomic.jp/Others/FaceMark.html"]
