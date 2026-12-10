@@ -5,11 +5,11 @@
   "custodian": "9d40b7aaa406751e",
   "custody_deadline": "2026-12-10T21:02:03Z",
   "mode": "swarm",
-  "reason": "Two completed peers independently verified preserved and terminally retired; native archives 0. PR19 merged with local checks and no CI wait; peer2 journal completeness receipt preserved. Journal-mining peer remains active; bounded join continues.",
+  "reason": "All three peers completed and independently passed preservation checks; three verified terminal retirements, zero native archives, zero outstanding custody. PR19 growth checks and PR22 106 journal entries merged without CI waits; publish handoff persisted. No refill or deployment.",
   "requested": 3,
   "started": 3,
   "started_at": "2026-12-10T19:02:03Z",
-  "state": "active",
-  "unarchived": 1,
-  "updated_at": "2026-12-10T19:12:21Z"
+  "state": "stopped",
+  "unarchived": 0,
+  "updated_at": "2026-12-10T19:32:51Z"
 }
