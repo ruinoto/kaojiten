@@ -14,4 +14,4 @@ gesture = "response"
 effect = "plain"
 name = { en = "Hands on head", ja = "顔文字「なんてこった」" }
 usage = { en = "Listed under @なんてこった in the source dictionary.", ja = "出典辞書では「@なんてこった」の候補。" }
-provenance = { kind = "sourced", source = "https://github.com/tiwanari/emoticon/blob/3df8debd54eab6c6510fdd05e0ebc7773b4e3170/source.txt#L110", note = { en = "Exact IME candidate; feeling gloss and unprefixed reading are editorial aids. Origin unknown.", ja = "IMEの候補を原文どおり掲載。感情語と接頭辞なしの読みは検索用の編集情報。起源不明。" } }
+provenance = { kind = "sourced", source = "tiwanari/emoticon 3df8debd54ea source.txt:110", note = { en = "Exact IME candidate; feeling gloss and unprefixed reading are editorial aids. Origin unknown.", ja = "IMEの候補を原文どおり掲載。感情語と接頭辞なしの読みは検索用の編集情報。起源不明。" } }
