@@ -1,0 +1,11 @@
+action = "acquire-after-copy"
+by = "codex"
+claim = "bilingual-search"
+critical = false
+declared_at = 1796908759
+dep = "hold-free:reference-copy"
+independent = false
+key = "bilingual-search--acquire-after-copy"
+next = "Acquire bilingual-search, adapt preserved finding-prototype stash to current master, index readings/mimetic/gloss and land query corpus"
+priority = 3
+state = "waiting"
