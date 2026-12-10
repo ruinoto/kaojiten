@@ -1,0 +1,15 @@
+id = "bracketed-caret-smile"
+name = { en = "Bracketed caret smile", ja = "括弧のある笑顔" }
+short = { en = "Bracketed smile", ja = "括弧のある笑顔" }
+note = { en = "Parentheses around a caret smile.", ja = "括弧で囲んだ笑顔。" }
+base = "(^_^)"
+
+[[entry]]
+id = "bracketed-caret-smile"
+glyph = "(^_^)"
+codepoints = "0028 005E 005F 005E 0029"
+gesture = "response"
+effect = "plain"
+name = { en = "Bracketed caret smile", ja = "括弧のある笑顔" }
+usage = { en = "A smile enclosed in parentheses.", ja = "括弧で囲んだ笑顔。" }
+provenance = { kind = "sourced", source = "unknown", note = { en = "Origin unknown.", ja = "起源不明。" } }
