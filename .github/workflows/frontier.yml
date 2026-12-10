@@ -50,8 +50,7 @@ jobs:
           python3 - <<'PYTHON'
           import os, subprocess
           paths = subprocess.check_output(['git', 'diff', '--name-only', os.environ['BASE'], 'HEAD'], text=True).splitlines()
-          relevant = [p for p in paths if not p.startswith(('docs/', 'frontier/')) and not p.endswith('.md')]
-          changed = any(p.startswith(('.github/', 'tests/')) for p in relevant)
+          changed = any(p.startswith(('frontier/tools/', 'frontier/config.toml', 'frontier/flux/', 'frontier/convergence/', '.github/', 'tests/')) for p in paths)
           with open(os.environ['GITHUB_OUTPUT'], 'a') as out: print('regressions='+str(changed).lower(), file=out)
           PYTHON
 

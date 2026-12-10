@@ -1,0 +1,17 @@
+id = "ci-heavy-bb9a43f3dffe"
+title = "Repair advisory CI failure at bb9a43f3dffe"
+kind = "build"
+zone = "smooth"
+needs = ["shell"]
+priority = 1
+status = "open"
+programme = false
+owned_paths = []
+mechanisms = ["build-and-verification"]
+needs_louis = ""
+question = "Diagnose the failing heavy suite at bb9a43f3dffe4c52171a4cec8102fe5d1b056152"
+why = "https://github.com/ruinoto/kaojiten/actions/runs/48634560215"
+stop_test = "Reproduce once, classify and repair the failure."
+done_when = "Exact-head heavy suite succeeds with a recorded diagnosis."
+premises = [".github/workflows/check.yml"]
+links = ["https://github.com/ruinoto/kaojiten/actions/runs/48634560215"]
