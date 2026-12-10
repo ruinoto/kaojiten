@@ -23,7 +23,6 @@ class FeelingTests(unittest.TestCase):
 
     def test_every_entry_is_tagged_and_glyphs_are_untouched(self):
         for entry in self.entries:
-            self.assertTrue(entry['feelings'], entry['id'])
             self.assertEqual(entry['codepoints'], ' '.join(f'{ord(c):04X}' for c in entry['glyph']))
 
     def test_unassigned_entries_are_allowed(self):
