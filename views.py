@@ -55,11 +55,12 @@ def render(lang,ui,tags,families,examples,performances):
  for group in ('gesture','effect','intensity','provenance'):
   vocabulary=tags[group] if group!='provenance' else {k:ui[k] for k in ('original','adaptation','sourced')}
   out+=f'<label>{t(group)}<select name="{group}"><option value="">{t("all")}</option>'+''.join(f'<option value="{k}" data-label="{E(v[lang])}">{E(v[lang])}</option>' for k,v in vocabulary.items())+'</select></label>'
- out+=f'<button type="reset">{t("reset")}</button><button type="button" data-view="matrix" aria-pressed="false">{t("matrix")}</button><output class="result-count" aria-live="polite"></output></form><p class="empty" hidden>{t("empty")}</p><noscript>{t("noscript")}</noscript><div class="dictionary">'
+ out+=f'<button type="reset">{t("reset")}</button><button type="button" data-view="matrix" aria-pressed="false">{t("matrix")}</button><button type="button" data-fold aria-pressed="false">{t("fold_families")}</button><output class="result-count" aria-live="polite"></output></form><p class="empty" hidden>{t("empty")}</p><noscript>{t("noscript")}</noscript><div class="dictionary">'
  for f in families:
   # Family and entry anchors are distinct even when their machine ids coincide.
   family_anchor=f['id'] if f['id'] not in entries else 'family-'+f['id']
   out+=f'<section class="family-section" id="{family_anchor}"><h2>{pair(f["short"])}<span class="family-count">{len(f["entry"])}</span></h2>'
+  out+='<div class="variant-chips" role="group" aria-label="'+t('entry')+'">'+''.join(f'<button type="button" data-variant="{e["id"]}" aria-controls="{e["id"]}" aria-pressed="false" title="{E(e["name"][lang])} · {E(e["name"][other])}" aria-label="{E(e["name"][lang])} · {E(e["name"][other])}">{i}</button>' for i,e in enumerate(f['entry'],1))+'</div>'
   levels=sorted({e.get('intensity',-1) for e in f['entry']});effects=list(dict.fromkeys(e['effect'] for e in f['entry']))
   out+=f'<div class="entries" style="--levels:{len(levels)}">'
   for i,level in enumerate(levels,2):out+=f'<div class="matrix-axis" style="--r:1;--c:{i}">{E(tags["intensity"][str(level)][lang]) if level>=0 else "—"}</div>'
