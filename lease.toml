@@ -1,0 +1,10 @@
+id = "ascii-grave-downcast"
+holder = "codex"
+instance = "7be1b17a2d8ccd92"
+session = "654e65a95d5c"
+claimed_at = "2026-12-10T14:01:22+00:00"
+expires = "2026-12-10T22:01:22+00:00"
+owned_paths = ["data/families/ascii-grave-downcast.toml", "tests/test_ascii_grave_downcast.py", "research/lexicon-and-evidence/ascii-grave-downcast/"]
+mechanisms = ["ascii-grave-downcast-entry"]
+base = "857c7b7992749e3cc6fc026201f79269a3792bec"
+released = false
