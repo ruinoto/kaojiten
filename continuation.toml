@@ -9,3 +9,6 @@ key = "bilingual-search--merge-search"
 next = "Verify exact PR head and CI, squash PR 8, record publish flag and release search claim"
 priority = 3
 state = "waiting"
+waiter_holder = "codex"
+waiter_session = "a95ad9c96996"
+waiter_until = 1796910136
