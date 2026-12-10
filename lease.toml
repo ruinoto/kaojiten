@@ -7,4 +7,4 @@ expires = "2026-12-10T22:01:22+00:00"
 owned_paths = ["data/families/ascii-grave-downcast.toml", "tests/test_ascii_grave_downcast.py", "research/lexicon-and-evidence/ascii-grave-downcast/"]
 mechanisms = ["ascii-grave-downcast-entry"]
 base = "857c7b7992749e3cc6fc026201f79269a3792bec"
-released = false
+released = true
