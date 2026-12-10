@@ -1,4 +1,4 @@
-id = "idea-10"
+id = "bilingual-search"
 title = "Shared bilingual search keys and code point n-grams"
 kind = "build"
 zone = "smooth"
@@ -7,7 +7,7 @@ priority = 3
 status = "open"
 programme = false
 owned_paths = ["reference.py", "copy_lint.py", "font_assets.py", ".agents/skills/", "build.py", "data/", "assets/", "tests/", "test_build.py"]
-mechanisms = ["idea-10"]
+mechanisms = ["bilingual-search"]
 needs_louis = ""
 question = "Shared bilingual search keys and code point n-grams"
 why = "Advance the evidence-first bilingual specimen; verify existing shipped claims as well as proposals."
