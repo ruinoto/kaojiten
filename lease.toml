@@ -7,4 +7,4 @@ expires = "2026-12-10T21:24:42+00:00"
 owned_paths = ["reference.py", "copy_lint.py", "font_assets.py", ".agents/skills/", "build.py", "data/", "assets/", "tests/", "test_build.py"]
 mechanisms = ["bilingual-search"]
 base = "dc3322d898c68f64e35a8e81340fa81a15fbbc0a"
-released = false
+released = true
