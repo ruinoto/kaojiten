@@ -9,3 +9,6 @@ key = "bilingual-search--acquire-after-copy"
 next = "Acquire bilingual-search, adapt preserved finding-prototype stash to current master, index readings/mimetic/gloss and land query corpus"
 priority = 3
 state = "waiting"
+waiter_holder = "codex"
+waiter_session = "3b2837f9fd85"
+waiter_until = 1796909661
