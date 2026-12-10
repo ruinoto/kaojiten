@@ -5,11 +5,11 @@
   "custodian": "a2cbe5e367355722",
   "custody_deadline": "2026-12-10T17:11:31Z",
   "mode": "swarm",
-  "reason": "Preference: folded-family-rows and catalogue scale-up with BIZ UDPGothic; small fast contributions; no CI waiting. First independent clone preflight underway; six available peer slots, target three. Bounded join custody; native archives=0; verified terminal retirements=0; outstanding custody=1.",
+  "reason": "All three independent peers admitted with identical owner preference and no CI waiting. First clone isolation independently verified, live GitHub push access and atomic frontier path confirmed; existing holds constrain selections. Finite bounded join, no refill. native archives=0; verified terminal retirements=0; outstanding custody=3.",
   "requested": 3,
-  "started": 1,
+  "started": 3,
   "started_at": "2026-12-10T15:11:31Z",
-  "state": "launching",
-  "unarchived": 1,
-  "updated_at": "2026-12-10T15:11:55Z"
+  "state": "active",
+  "unarchived": 3,
+  "updated_at": "2026-12-10T15:13:27Z"
 }
