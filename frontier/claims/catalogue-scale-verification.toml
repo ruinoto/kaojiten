@@ -1,0 +1,17 @@
+id = "catalogue-scale-verification"
+title = "Keep growing catalogues dense, scrollable and fully copyable"
+kind = "build"
+zone = "striated"
+needs = ["shell"]
+priority = 1
+status = "open"
+programme = false
+owned_paths = ["tests/browser.cjs", ".agents/skills/kaojiten-design/SKILL.md", "docs/catalogue-scale.md"]
+mechanisms = ["catalogue-scale-verification"]
+needs_louis = ""
+question = "Can the catalogue grow beyond the viewport while keeping its demonstrated desktop density and every entry readable, reachable and copyable?"
+why = "PR 10 at 102215f82d6fd9229af2c721e6f5bc0e788d9e19 fails because 18 of 19 rows fit above the desktop fold. Its preserved continuation identifies a narrow independent recovery without touching the held entry or font data."
+stop_test = "Within one session, preserve historical journal evidence and existing 32px rows, 15-16px specimens, 11px minimum text and 14-row phone checks. Require at least min(18, catalogue count) desktop rows initially; prove every catalogue ID occurs once in the document, the final row is reachable by scrolling, and all rows retain exact clipboard checks. Obtain an independent read of the changed acceptance rule, run browser checks and exact-head CI, and integrate."
+done_when = "Merge the bounded scale verification repair with independent scrutiny, leave a delta and release ownership."
+premises = ["docs/journal/2026-12-10-hyperdensity.md"]
+links = ["https://github.com/ruinoto/kaojiten/pull/10", "https://github.com/ruinoto/kaojiten/issues/11"]

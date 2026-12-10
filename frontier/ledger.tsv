@@ -1,3 +1,3 @@
 pr	merged	effect	state	measured	evidence
 4	2026-12-10	Malformed bilingual copy records are rejected during verification.	default	not measured	docs/journal/2026-12-10-paired-copy-lint.md; 9ded86014f0ee58925a21d9f4047bf3edebe9a2b
-9	2026-12-10	The bracketed caret smile has its own exact-copy catalogue entry.	default	17 entries build locally; font bytes unchanged at 275092	frontier/deltas/2026-12-10-bracketed-caret-smile.md
+9	2026-12-10	The bracketed caret smile has its own exact-copy catalogue entry.	default	local: 17 entries built; font bytes unchanged at 275092	frontier/deltas/2026-12-10-bracketed-caret-smile.md
