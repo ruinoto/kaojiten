@@ -1,0 +1,6 @@
+---
+name: kaojiten-journal
+description: Use when asked to journal in the independent claim loop. Not when launching peers or deploying.
+---
+
+Follow docs/journal/README.md: one dated entry per line of inquiry. Record prior belief, changed evidence, provenance, mechanism, cheap falsification and outcome. Preserve rejected ideas and exact source locators. Unverified assertions never reach the site. Update the index and relevant advisory row without claiming invented coverage. Commit journal-only work directly to current master, without a PR or CI wait.

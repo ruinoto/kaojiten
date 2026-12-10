@@ -1,5 +1,17 @@
 name: Check static site
-on: [push, pull_request]
+on:
+  pull_request:
+  push:
+    branches: [master]
+    paths-ignore:
+      - 'docs/journal/**'
+      - 'frontier/claims/**'
+      - 'frontier/deltas/**'
+      - 'frontier/flags/**'
+      - 'frontier/incidents/**'
+      - 'frontier/ledger.tsv'
+      - 'frontier/dead-ends.tsv'
+      - 'frontier/surface.tsv'
 permissions:
   contents: read
 jobs:
