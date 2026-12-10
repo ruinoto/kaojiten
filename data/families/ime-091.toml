@@ -1,0 +1,17 @@
+id = "ime-091"
+name = { en = "Pursed lips", ja = "顔文字「ちぇっ」" }
+short = { en = "Pursed lips", ja = "顔文字「ちぇっ」" }
+note = { en = "A candidate from tiwanari’s Japanese IME dictionary.", ja = "tiwanariの日本語IME辞書にある候補。" }
+base = "(๑•́ ₃ •̀๑)"
+
+[[entry]]
+id = "ime-091"
+glyph = "(๑•́ ₃ •̀๑)"
+codepoints = "0028 0E51 2022 0301 0020 2083 0020 2022 0300 0E51 0029"
+yomi = ["@ちぇっ", "ちぇっ"]
+gloss = { en = "disappointed", ja = "がっかり" }
+gesture = "response"
+effect = "plain"
+name = { en = "Pursed lips", ja = "顔文字「ちぇっ」" }
+usage = { en = "Listed under @ちぇっ in the source dictionary.", ja = "出典辞書では「@ちぇっ」の候補。" }
+provenance = { kind = "sourced", source = "https://github.com/tiwanari/emoticon/blob/3df8debd54eab6c6510fdd05e0ebc7773b4e3170/source.txt#L91", note = { en = "Exact IME candidate; feeling gloss and unprefixed reading are editorial aids. Origin unknown.", ja = "IMEの候補を原文どおり掲載。感情語と接頭辞なしの読みは検索用の編集情報。起源不明。" } }

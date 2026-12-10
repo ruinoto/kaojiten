@@ -1,0 +1,17 @@
+id = "ime-100"
+name = { en = "Waving denial", ja = "顔文字「ないない」" }
+short = { en = "Waving denial", ja = "顔文字「ないない」" }
+note = { en = "A candidate from tiwanari’s Japanese IME dictionary.", ja = "tiwanariの日本語IME辞書にある候補。" }
+base = "(ヾﾉ･∀･`)ﾅｲﾅｲ"
+
+[[entry]]
+id = "ime-100"
+glyph = "(ヾﾉ･∀･`)ﾅｲﾅｲ"
+codepoints = "0028 30FE FF89 FF65 2200 FF65 0060 0029 FF85 FF72 FF85 FF72"
+yomi = ["@ないない", "ないない"]
+gloss = { en = "dismissive", ja = "ちがう" }
+gesture = "response"
+effect = "plain"
+name = { en = "Waving denial", ja = "顔文字「ないない」" }
+usage = { en = "Listed under @ないない in the source dictionary.", ja = "出典辞書では「@ないない」の候補。" }
+provenance = { kind = "sourced", source = "https://github.com/tiwanari/emoticon/blob/3df8debd54eab6c6510fdd05e0ebc7773b4e3170/source.txt#L100", note = { en = "Exact IME candidate; feeling gloss and unprefixed reading are editorial aids. Origin unknown.", ja = "IMEの候補を原文どおり掲載。感情語と接頭辞なしの読みは検索用の編集情報。起源不明。" } }

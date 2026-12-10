@@ -1,0 +1,17 @@
+id = "ime-157"
+name = { en = "Eyebrow offering", ja = "顔文字「まゆげ」" }
+short = { en = "Eyebrow offering", ja = "顔文字「まゆげ」" }
+note = { en = "A candidate from tiwanari’s Japanese IME dictionary.", ja = "tiwanariの日本語IME辞書にある候補。" }
+base = "( ・ิω・)ノิิิ眉毛ﾄﾞｿﾞｰ"
+
+[[entry]]
+id = "ime-157"
+glyph = "( ・ิω・)ノิิิ眉毛ﾄﾞｿﾞｰ"
+codepoints = "0028 0020 30FB 0E34 03C9 30FB 0029 30CE 0E34 0E34 0E34 7709 6BDB FF84 FF9E FF7F FF9E FF70"
+yomi = ["@まゆげ", "まゆげ"]
+gloss = { en = "playful", ja = "おちゃめ" }
+gesture = "response"
+effect = "plain"
+name = { en = "Eyebrow offering", ja = "顔文字「まゆげ」" }
+usage = { en = "Listed under @まゆげ in the source dictionary.", ja = "出典辞書では「@まゆげ」の候補。" }
+provenance = { kind = "sourced", source = "https://github.com/tiwanari/emoticon/blob/3df8debd54eab6c6510fdd05e0ebc7773b4e3170/source.txt#L157", note = { en = "Exact IME candidate; feeling gloss and unprefixed reading are editorial aids. Origin unknown.", ja = "IMEの候補を原文どおり掲載。感情語と接頭辞なしの読みは検索用の編集情報。起源不明。" } }

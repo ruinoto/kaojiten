@@ -1,0 +1,17 @@
+id = "ime-019"
+name = { en = "Chuckling omega", ja = "顔文字「うはうは」" }
+short = { en = "Chuckling omega", ja = "顔文字「うはうは」" }
+note = { en = "A candidate from tiwanari’s Japanese IME dictionary.", ja = "tiwanariの日本語IME辞書にある候補。" }
+base = "((´^ω^))ｩ,､ｩ,､"
+
+[[entry]]
+id = "ime-019"
+glyph = "((´^ω^))ｩ,､ｩ,､"
+codepoints = "0028 0028 00B4 005E 03C9 005E 0029 0029 FF69 002C FF64 FF69 002C FF64"
+yomi = ["@うはうは", "うはうは"]
+gloss = { en = "amused", ja = "たのしい" }
+gesture = "response"
+effect = "plain"
+name = { en = "Chuckling omega", ja = "顔文字「うはうは」" }
+usage = { en = "Listed under @うはうは in the source dictionary.", ja = "出典辞書では「@うはうは」の候補。" }
+provenance = { kind = "sourced", source = "https://github.com/tiwanari/emoticon/blob/3df8debd54eab6c6510fdd05e0ebc7773b4e3170/source.txt#L19", note = { en = "Exact IME candidate; feeling gloss and unprefixed reading are editorial aids. Origin unknown.", ja = "IMEの候補を原文どおり掲載。感情語と接頭辞なしの読みは検索用の編集情報。起源不明。" } }

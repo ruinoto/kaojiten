@@ -1,0 +1,17 @@
+id = "ime-095"
+name = { en = "Tongue-out wink", ja = "顔文字「てへぺろ」" }
+short = { en = "Tongue-out wink", ja = "顔文字「てへぺろ」" }
+note = { en = "A candidate from tiwanari’s Japanese IME dictionary.", ja = "tiwanariの日本語IME辞書にある候補。" }
+base = "(・ω<) てへぺろ"
+
+[[entry]]
+id = "ime-095"
+glyph = "(・ω<) てへぺろ"
+codepoints = "0028 30FB 03C9 003C 0029 0020 3066 3078 307A 308D"
+yomi = ["@てへぺろ", "てへぺろ"]
+gloss = { en = "playful", ja = "おちゃめ" }
+gesture = "response"
+effect = "plain"
+name = { en = "Tongue-out wink", ja = "顔文字「てへぺろ」" }
+usage = { en = "Listed under @てへぺろ in the source dictionary.", ja = "出典辞書では「@てへぺろ」の候補。" }
+provenance = { kind = "sourced", source = "https://github.com/tiwanari/emoticon/blob/3df8debd54eab6c6510fdd05e0ebc7773b4e3170/source.txt#L95", note = { en = "Exact IME candidate; feeling gloss and unprefixed reading are editorial aids. Origin unknown.", ja = "IMEの候補を原文どおり掲載。感情語と接頭辞なしの読みは検索用の編集情報。起源不明。" } }

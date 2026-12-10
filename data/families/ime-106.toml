@@ -1,0 +1,17 @@
+id = "ime-106"
+name = { en = "Rubbing tearful eyes", ja = "顔文字「なく」" }
+short = { en = "Rubbing tearful eyes", ja = "顔文字「なく」" }
+note = { en = "A candidate from tiwanari’s Japanese IME dictionary.", ja = "tiwanariの日本語IME辞書にある候補。" }
+base = "(´ぅω ;｀)"
+
+[[entry]]
+id = "ime-106"
+glyph = "(´ぅω ;｀)"
+codepoints = "0028 00B4 3045 03C9 0020 003B FF40 0029"
+yomi = ["@なく", "なく"]
+gloss = { en = "tearful", ja = "かなしい" }
+gesture = "response"
+effect = "plain"
+name = { en = "Rubbing tearful eyes", ja = "顔文字「なく」" }
+usage = { en = "Listed under @なく in the source dictionary.", ja = "出典辞書では「@なく」の候補。" }
+provenance = { kind = "sourced", source = "https://github.com/tiwanari/emoticon/blob/3df8debd54eab6c6510fdd05e0ebc7773b4e3170/source.txt#L106", note = { en = "Exact IME candidate; feeling gloss and unprefixed reading are editorial aids. Origin unknown.", ja = "IMEの候補を原文どおり掲載。感情語と接頭辞なしの読みは検索用の編集情報。起源不明。" } }

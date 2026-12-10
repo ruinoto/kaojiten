@@ -1,0 +1,17 @@
+id = "ime-149"
+name = { en = "Pouting face", ja = "顔文字「ぷう」" }
+short = { en = "Pouting face", ja = "顔文字「ぷう」" }
+note = { en = "A candidate from tiwanari’s Japanese IME dictionary.", ja = "tiwanariの日本語IME辞書にある候補。" }
+base = "(・へ・)"
+
+[[entry]]
+id = "ime-149"
+glyph = "(・へ・)"
+codepoints = "0028 30FB 3078 30FB 0029"
+yomi = ["@ぷう", "ぷう"]
+gloss = { en = "displeased", ja = "ふまん" }
+gesture = "response"
+effect = "plain"
+name = { en = "Pouting face", ja = "顔文字「ぷう」" }
+usage = { en = "Listed under @ぷう in the source dictionary.", ja = "出典辞書では「@ぷう」の候補。" }
+provenance = { kind = "sourced", source = "https://github.com/tiwanari/emoticon/blob/3df8debd54eab6c6510fdd05e0ebc7773b4e3170/source.txt#L149", note = { en = "Exact IME candidate; feeling gloss and unprefixed reading are editorial aids. Origin unknown.", ja = "IMEの候補を原文どおり掲載。感情語と接頭辞なしの読みは検索用の編集情報。起源不明。" } }

@@ -1,0 +1,17 @@
+id = "ime-097"
+name = { en = "Blushing omega", ja = "顔文字「てれ」" }
+short = { en = "Blushing omega", ja = "顔文字「てれ」" }
+note = { en = "A candidate from tiwanari’s Japanese IME dictionary.", ja = "tiwanariの日本語IME辞書にある候補。" }
+base = "(灬ºωº灬)"
+
+[[entry]]
+id = "ime-097"
+glyph = "(灬ºωº灬)"
+codepoints = "0028 706C 00BA 03C9 00BA 706C 0029"
+yomi = ["@てれ", "てれ"]
+gloss = { en = "embarrassed", ja = "てれる" }
+gesture = "response"
+effect = "plain"
+name = { en = "Blushing omega", ja = "顔文字「てれ」" }
+usage = { en = "Listed under @てれ in the source dictionary.", ja = "出典辞書では「@てれ」の候補。" }
+provenance = { kind = "sourced", source = "https://github.com/tiwanari/emoticon/blob/3df8debd54eab6c6510fdd05e0ebc7773b4e3170/source.txt#L97", note = { en = "Exact IME candidate; feeling gloss and unprefixed reading are editorial aids. Origin unknown.", ja = "IMEの候補を原文どおり掲載。感情語と接頭辞なしの読みは検索用の編集情報。起源不明。" } }

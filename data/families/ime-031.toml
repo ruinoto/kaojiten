@@ -1,0 +1,17 @@
+id = "ime-031"
+name = { en = "Wide-eyed face", ja = "顔文字「おお」" }
+short = { en = "Wide-eyed face", ja = "顔文字「おお」" }
+note = { en = "A candidate from tiwanari’s Japanese IME dictionary.", ja = "tiwanariの日本語IME辞書にある候補。" }
+base = "(╹⌓╹ )"
+
+[[entry]]
+id = "ime-031"
+glyph = "(╹⌓╹ )"
+codepoints = "0028 2579 2313 2579 0020 0029"
+yomi = ["@おお", "おお"]
+gloss = { en = "surprised", ja = "びっくり" }
+gesture = "response"
+effect = "plain"
+name = { en = "Wide-eyed face", ja = "顔文字「おお」" }
+usage = { en = "Listed under @おお in the source dictionary.", ja = "出典辞書では「@おお」の候補。" }
+provenance = { kind = "sourced", source = "https://github.com/tiwanari/emoticon/blob/3df8debd54eab6c6510fdd05e0ebc7773b4e3170/source.txt#L31", note = { en = "Exact IME candidate; feeling gloss and unprefixed reading are editorial aids. Origin unknown.", ja = "IMEの候補を原文どおり掲載。感情語と接頭辞なしの読みは検索用の編集情報。起源不明。" } }

@@ -1,0 +1,17 @@
+id = "ime-129"
+name = { en = "Brightening face", ja = "顔文字「ぱぁぁ」" }
+short = { en = "Brightening face", ja = "顔文字「ぱぁぁ」" }
+note = { en = "A candidate from tiwanari’s Japanese IME dictionary.", ja = "tiwanariの日本語IME辞書にある候補。" }
+base = "･:*+.\\(( °∀° ))ﾉ.:+ﾊﾟｧｧ"
+
+[[entry]]
+id = "ime-129"
+glyph = "･:*+.\\(( °∀° ))ﾉ.:+ﾊﾟｧｧ"
+codepoints = "FF65 003A 002A 002B 002E 005C 0028 0028 0020 00B0 2200 00B0 0020 0029 0029 FF89 002E 003A 002B FF8A FF9F FF67 FF67"
+yomi = ["@ぱぁぁ", "ぱぁぁ"]
+gloss = { en = "delighted", ja = "うれしい" }
+gesture = "response"
+effect = "plain"
+name = { en = "Brightening face", ja = "顔文字「ぱぁぁ」" }
+usage = { en = "Listed under @ぱぁぁ in the source dictionary.", ja = "出典辞書では「@ぱぁぁ」の候補。" }
+provenance = { kind = "sourced", source = "https://github.com/tiwanari/emoticon/blob/3df8debd54eab6c6510fdd05e0ebc7773b4e3170/source.txt#L129", note = { en = "Exact IME candidate; feeling gloss and unprefixed reading are editorial aids. Origin unknown.", ja = "IMEの候補を原文どおり掲載。感情語と接頭辞なしの読みは検索用の編集情報。起源不明。" } }

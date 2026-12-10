@@ -1,0 +1,17 @@
+id = "ime-151"
+name = { en = "Angry raised arms", ja = "顔文字「ぷんぷん」" }
+short = { en = "Angry raised arms", ja = "顔文字「ぷんぷん」" }
+note = { en = "A candidate from tiwanari’s Japanese IME dictionary.", ja = "tiwanariの日本語IME辞書にある候補。" }
+base = "٩(๑`^´๑)۶"
+
+[[entry]]
+id = "ime-151"
+glyph = "٩(๑`^´๑)۶"
+codepoints = "0669 0028 0E51 0060 005E 00B4 0E51 0029 06F6"
+yomi = ["@ぷんぷん", "ぷんぷん"]
+gloss = { en = "angry", ja = "おこる" }
+gesture = "response"
+effect = "plain"
+name = { en = "Angry raised arms", ja = "顔文字「ぷんぷん」" }
+usage = { en = "Listed under @ぷんぷん in the source dictionary.", ja = "出典辞書では「@ぷんぷん」の候補。" }
+provenance = { kind = "sourced", source = "https://github.com/tiwanari/emoticon/blob/3df8debd54eab6c6510fdd05e0ebc7773b4e3170/source.txt#L151", note = { en = "Exact IME candidate; feeling gloss and unprefixed reading are editorial aids. Origin unknown.", ja = "IMEの候補を原文どおり掲載。感情語と接頭辞なしの読みは検索用の編集情報。起源不明。" } }

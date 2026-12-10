@@ -1,0 +1,17 @@
+id = "ime-180"
+name = { en = "Open-arm cheer", ja = "顔文字「わー」" }
+short = { en = "Open-arm cheer", ja = "顔文字「わー」" }
+note = { en = "A candidate from tiwanari’s Japanese IME dictionary.", ja = "tiwanariの日本語IME辞書にある候補。" }
+base = "ヽ(*･ω･)ﾉ "
+
+[[entry]]
+id = "ime-180"
+glyph = "ヽ(*･ω･)ﾉ "
+codepoints = "30FD 0028 002A FF65 03C9 FF65 0029 FF89 0020"
+yomi = ["@わー", "わー"]
+gloss = { en = "happy", ja = "うれしい" }
+gesture = "response"
+effect = "plain"
+name = { en = "Open-arm cheer", ja = "顔文字「わー」" }
+usage = { en = "Listed under @わー in the source dictionary.", ja = "出典辞書では「@わー」の候補。" }
+provenance = { kind = "sourced", source = "https://github.com/tiwanari/emoticon/blob/3df8debd54eab6c6510fdd05e0ebc7773b4e3170/source.txt#L180", note = { en = "Exact IME candidate; feeling gloss and unprefixed reading are editorial aids. Origin unknown.", ja = "IMEの候補を原文どおり掲載。感情語と接頭辞なしの読みは検索用の編集情報。起源不明。" } }
