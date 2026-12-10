@@ -34,3 +34,11 @@ The prior independently checked transcription is at
 spelling only, not external usage. Relevant distinction: U+0060 and U+FF40 are
 not the same character. The new family deliberately uses its entire glyph as
 base, without asserting a morphological classification.
+
+Literal locator replay: the exact new string occurs at lines 192, 194 and 299
+of `docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md` in
+857c7b7. Only the string is reused; the adjacent semantic labels are not.
+The regression checks both exact accents, distinct glyphs and full-face bases,
+unknown source, and absence of senses/readings. Initial build validation caught
+missing font coverage, including U+0060. Font regeneration is required under
+the existing glyph-verification skill; the font files must first be reserved.
