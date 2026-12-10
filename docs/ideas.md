@@ -44,5 +44,5 @@ entry and sense anchors select it in place. Unfold restores the complete list.
 No automatic motion is introduced. Default folding, cycling and intensity
 scrubbing remain separate follow-on work under `folded-family-rows`.
 
-Skill: [Fold families](../.agents/skills/kaojiten-fold-families/SKILL.md).
+Skill: [Fold families](../.agents/skills/kaojiten-design/SKILL.md).
 Test: [Every variant in both locales](../tests/folded.cjs).
