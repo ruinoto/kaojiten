@@ -1,0 +1,11 @@
+action = "independent-read-and-integrate"
+by = "codex"
+claim = "typography-and-glyphs--biz-udpgothic-audit"
+critical = false
+declared_at = 1796915791
+dep = "pr:17@754df377066b78871ae21cb74e5e1ad757c9bbe6"
+independent = true
+key = "typography-and-glyphs--biz-udpgothic-audit--independent-read-and-integrate"
+next = "Reproduce research/typography-and-glyphs/biz-udpgothic-audit/measure.py against metrics.json; record an independent reading, then integrate PR 17 with exact-head gates. Preserve provisional standing until reproduced; specimen-aa-alignment retains production migration."
+priority = 3
+state = "waiting"
