@@ -14,4 +14,4 @@ name = { en = "Dog face", ja = "犬の顔" }
 usage = { en = "Listed as a dog specimen by Kaomojiya.", ja = "顔文字屋の dog 分類の見本。" }
 yomi = ["いぬ", "わん"]
 gloss = { en = "affection, playfulness", ja = "親しみ・遊び心" }
-provenance = { kind = "sourced", source = "GitHub kaomojiya-collection / kaomoji-collection; revision 2ca1b394345a437bbec9e9b9445d1dd75ae3f7d4; README.md line 57", note = { en = "Attested in the publisher repository under dog. Readings and feeling words are editorial search aids; origin unknown.", ja = "配布元の資料の dog 分類に掲載。読みと気持ちの語は検索用の編集語。起源不明。" } }
+provenance = { kind = "sourced", source = "GitHub kaomojiya-collection / kaomoji-collection; revision 2ca1b394345a437bbec9e9b9445d1dd75ae3f7d4; README.md line 57", note = { en = "This face is attested in the publisher repository under dog. Readings and feeling words are editorial search aids; origin unknown.", ja = "配布元の資料の dog 分類に掲載される。読みと気持ちの語は検索用の編集語です。起源不明。" } }
