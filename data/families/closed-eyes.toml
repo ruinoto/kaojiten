@@ -6,15 +6,65 @@
 
 [[entry]]
 "id" = "closed-eyes"
+yomi = ["すやぁ"]
+gloss = { en = "Sleep", ja = "眠り" }
 "glyph" = "( ˘ω˘ )"
 "codepoints" = "0028 0020 02D8 03C9 02D8 0020 0029"
 "gesture" = "response"
 "effect" = "plain"
 "name" = { "en" = "Closed eyes", "ja" = "目を閉じた顔" }
 "usage" = { "en" = "In a reply to a statement.", "ja" = "発言への返答に。" }
-"provenance" = { "kind" = "sourced", "source" = "unknown", "note" = { "en" = "Origin unknown.", "ja" = "起源不明。" } }
+"provenance" = { "kind" = "sourced", "source" = "unknown; journal specimen: docs/journal/2026-12-10-exchange/1216-chatgpt-kaomoji-as-vernacular.md:68", "note" = { "en" = "Origin unknown.", "ja" = "起源不明。" } }
 
 [[entry.sense]]
 "id" = "deadpan"
 "gloss" = { "en" = "Resigned or deadpan acknowledgement", "ja" = "諦め・淡々とした相づち" }
 "note" = { "en" = "A possible reading of the constructed reply.", "ja" = "作例の返答から読み取れる解釈。" }
+
+[[entry]]
+id = "journal-reply-26"
+glyph = "そうなんだ( ˘ω˘ )"
+codepoints = "305D 3046 306A 3093 3060 0028 0020 02D8 03C9 02D8 0020 0029"
+gesture = "response"
+effect = "sound"
+yomi = ["すやぁ"]
+gloss = { en = "Sleep", ja = "眠り" }
+name = { en = "Acknowledgement with closed eyes", ja = "相づちと目を閉じた顔" }
+usage = { en = "A journal specimen; the reading is an editorial lookup label.", ja = "日誌に記録された表記で、読みは編集上の検索語である。" }
+provenance = { kind = "sourced", source = "docs/journal/2026-12-10-exchange/1216-chatgpt-kaomoji-as-vernacular.md:112", note = { en = "Transcribed from the journal; origin and reported community use are unverified.", ja = "日誌から転記した表記で、起源および記載された共同体での使用は未検証である。" } }
+
+[[entry]]
+id = "tomorrow-closed-eyes"
+glyph = "明日のことは明日考えよう ( ˘ω˘ )"
+codepoints = "660E 65E5 306E 3053 3068 306F 660E 65E5 8003 3048 3088 3046 0020 0028 0020 02D8 03C9 02D8 0020 0029"
+gesture = "response"
+effect = "sound"
+yomi = ["すやぁ"]
+gloss = { en = "Resignation", ja = "諦め" }
+name = { en = "Tomorrow with closed eyes", ja = "明日を語る目を閉じた顔" }
+usage = { en = "A journal specimen; the reading is an editorial lookup label.", ja = "日誌に記録された表記で、読みは編集上の検索語である。" }
+provenance = { kind = "sourced", source = "docs/journal/2026-12-10-exchange/1216-chatgpt-kaomoji-as-vernacular.md:316", note = { en = "Transcribed from the journal; origin and reported community use are unverified.", ja = "日誌から転記した表記で、起源および記載された共同体での使用は未検証である。" } }
+
+[[entry]]
+id = "closed-eyes-suyaa"
+glyph = "( ˘ω˘ )ｽﾔｧ"
+codepoints = "0028 0020 02D8 03C9 02D8 0020 0029 FF7D FF94 FF67"
+gesture = "response"
+effect = "sound"
+yomi = ["すやぁ"]
+gloss = { en = "Sleep", ja = "眠り" }
+name = { en = "Closed eyes, ｽﾔｧ", ja = "目を閉じた顔（ｽﾔｧ）" }
+usage = { en = "A journal specimen; the reading is an editorial lookup label.", ja = "日誌に記録された表記で、読みは編集上の検索語である。" }
+provenance = { kind = "sourced", source = "docs/journal/2026-12-10-exchange/1216-chatgpt-kaomoji-as-vernacular.md:322", note = { en = "Transcribed from the journal; origin and reported community use are unverified.", ja = "日誌から転記した表記で、起源および記載された共同体での使用は未検証である。" } }
+
+[[entry]]
+id = "closed-eyes-sun"
+glyph = "( ˘ω˘ )ｽﾝ…"
+codepoints = "0028 0020 02D8 03C9 02D8 0020 0029 FF7D FF9D 2026"
+gesture = "response"
+effect = "sound"
+yomi = ["すん"]
+gloss = { en = "Deadpan", ja = "無表情" }
+name = { en = "Closed eyes, ｽﾝ…", ja = "目を閉じた顔（ｽﾝ…）" }
+usage = { en = "A journal specimen; the reading is an editorial lookup label.", ja = "日誌に記録された表記で、読みは編集上の検索語である。" }
+provenance = { kind = "sourced", source = "docs/journal/2026-12-10-exchange/1216-chatgpt-kaomoji-as-vernacular.md:324", note = { en = "Transcribed from the journal; origin and reported community use are unverified.", ja = "日誌から転記した表記で、起源および記載された共同体での使用は未検証である。" } }

@@ -5,87 +5,601 @@ id = "gattsu-pose"
 word = "ガッツポーズ"
 kana = "がっつぽーず"
 romanisation = "gattsu poozu"
-gloss = { en = "Fist pump", ja = "ガッツポーズ" }
-entries = ["gattsu-pose-plain", "gattsu-pose-sparkle", "gattsu-pose-impact", "gattsu-pose-quiet", "gattsu-pose-accent", "gattsu-pose-framed", "gattsu-pose-guh", "gattsu-pose-yoshi"]
+entries = ["gattsu-pose-plain", "gattsu-pose-sparkle", "gattsu-pose-impact", "gattsu-pose-quiet", "gattsu-pose-accent", "gattsu-pose-framed", "gattsu-pose-guh", "gattsu-pose-yoshi", "gattsu-line-mouth-sparkle"]
 standing = "editorial"
+gloss = { en = "Fist pump", ja = "ガッツポーズ" }
 
 [[term]]
 id = "kirakira"
 word = "きらきら"
 kana = "きらきら"
 romanisation = "kirakira"
-gloss = { en = "Sparkling", ja = "きらめき" }
 entries = ["gattsu-pose-sparkle", "gattsu-pose-quiet", "small-pause-sparkle"]
 standing = "editorial"
+gloss = { en = "Sparkling", ja = "きらめき" }
 
 [[term]]
 id = "gu"
 word = "ぐっ"
 kana = "ぐっ"
 romanisation = "gu"
-gloss = { en = "Clench", ja = "ぐっ" }
 entries = ["gattsu-pose-guh"]
 standing = "editorial"
+gloss = { en = "Clench", ja = "ぐっ" }
 
 [[term]]
 id = "yoshi"
 word = "よしっ"
 kana = "よしっ"
 romanisation = "yoshi"
-gloss = { en = "All right!", ja = "よしっ" }
 entries = ["gattsu-pose-yoshi"]
 standing = "editorial"
+gloss = { en = "All right!", ja = "よしっ" }
 
 [[term]]
 id = "yasumi"
 word = "やすみ"
 kana = "やすみ"
 romanisation = "yasumi"
-gloss = { en = "Rest", ja = "休息" }
 entries = ["small-pause-plain", "small-pause-sparkle", "small-pause-framed"]
 standing = "editorial"
+gloss = { en = "Rest", ja = "休息" }
 
 [[term]]
 id = "warai"
 word = "わらい"
 kana = "わらい"
 romanisation = "warai"
-gloss = { en = "Smile or laugh", ja = "笑顔" }
-entries = ["caret-smile", "bracketed-caret-smile", "smile-eyes", "sweat-smile"]
+entries = ["caret-smile", "bracketed-caret-smile", "smile-eyes", "sweat-smile", "fullwidth-omega-smile", "squeezed-eyes-laugh", "bare-fullwidth-omega", "omega-school-complaint", "journal-reply-25"]
 standing = "editorial"
+gloss = { en = "Smile or laugh", ja = "笑顔" }
 
 [[term]]
 id = "me-wo-tojiru"
 word = "目を閉じる"
 kana = "めをとじる"
 romanisation = "me o tojiru"
-gloss = { en = "Close the eyes", ja = "目を閉じた顔" }
 entries = ["closed-eyes"]
 standing = "editorial"
+gloss = { en = "Close the eyes", ja = "目を閉じた顔" }
 
 [[term]]
 id = "shonbori"
 word = "しょんぼり"
 kana = "しょんぼり"
 romanisation = "shonbori"
-gloss = { en = "Downcast", ja = "しょんぼりした顔" }
 entries = ["downcast"]
 standing = "editorial"
+gloss = { en = "Downcast", ja = "しょんぼりした顔" }
 
 [[term]]
 id = "mattari"
 word = "まったり"
 kana = "まったり"
 romanisation = "mattari"
-gloss = { en = "Mellow, unhurried", ja = "まったりした顔" }
 entries = ["omega-face"]
 standing = "editorial"
+gloss = { en = "Mellow, unhurried", ja = "まったりした顔" }
 
 [[term]]
 id = "tere"
 word = "てれ"
 kana = "てれ"
 romanisation = "tere"
+entries = ["slashed-omega-face", "head-scratch"]
+standing = "editorial"
 gloss = { en = "Bashful, flattered", ja = "てれた顔" }
+
+[[term]]
+id = "journal-bowing-hands"
+word = "ぺこり"
+kana = "ぺこり"
+romanisation = "pekori"
+entries = ["bowing-hands", "bow-lowered", "bow-raised", "two-frame-bow"]
+standing = "editorial"
+gloss = { en = "Apology", ja = "謝罪" }
+
+[[term]]
+id = "journal-head-scratch"
+word = "てれ"
+kana = "てれ"
+romanisation = "tere"
+entries = ["head-scratch"]
+standing = "editorial"
+gloss = { en = "Embarrassment", ja = "照れ" }
+
+[[term]]
+id = "journal-open-mouth-surprise"
+word = "びっくり"
+kana = "びっくり"
+romanisation = "bikkuri"
+entries = ["open-mouth-surprise"]
+standing = "editorial"
+gloss = { en = "Surprise", ja = "驚き" }
+
+[[term]]
+id = "journal-universal-smile"
+word = "にこにこ"
+kana = "にこにこ"
+romanisation = "nikoniko"
+entries = ["universal-smile", "bare-caret-eyes", "soft-eyed-smile", "fullwidth-caret-eyes", "smile-eyes", "journal-reply-22", "fullwidth-eyes-question", "hyphen-smile", "arched-eyes-smile"]
+standing = "editorial"
+gloss = { en = "Smiling", ja = "笑顔" }
+
+[[term]]
+id = "journal-fullwidth-omega-smile"
+word = "わらい"
+kana = "わらい"
+romanisation = "warai"
+entries = ["fullwidth-omega-smile"]
+standing = "editorial"
+gloss = { en = "Smiling", ja = "笑顔" }
+
+[[term]]
+id = "journal-covered-mouth-laugh"
+word = "くすくす"
+kana = "くすくす"
+romanisation = "kusukusu"
+entries = ["covered-mouth-laugh"]
+standing = "editorial"
+gloss = { en = "Laughter", ja = "笑い" }
+
+[[term]]
+id = "journal-squeezed-eyes-laugh"
+word = "わらい"
+kana = "わらい"
+romanisation = "warai"
+entries = ["squeezed-eyes-laugh"]
+standing = "editorial"
+gloss = { en = "Joy", ja = "喜び" }
+
+[[term]]
+id = "journal-sideways-slump"
+word = "ぐでーん"
+kana = "ぐでーん"
+romanisation = "gudeen"
+entries = ["sideways-slump"]
+standing = "editorial"
+gloss = { en = "Weariness", ja = "脱力" }
+
+[[term]]
+id = "journal-long-recline"
+word = "ごろごろ"
+kana = "ごろごろ"
+romanisation = "gorogoro"
+entries = ["long-recline"]
+standing = "editorial"
+gloss = { en = "Rest", ja = "休息" }
+
+[[term]]
+id = "journal-rounded-ears-face"
+word = "かわいい"
+kana = "かわいい"
+romanisation = "kawaii"
+entries = ["rounded-ears-face", "raised-ears-face"]
+standing = "editorial"
+gloss = { en = "Affection", ja = "親しみ" }
+
+[[term]]
+id = "journal-streaming-tears"
+word = "うるうる"
+kana = "うるうる"
+romanisation = "uruuru"
+entries = ["streaming-tears", "omega-tears"]
+standing = "editorial"
+gloss = { en = "Tearfulness", ja = "涙" }
+
+[[term]]
+id = "journal-bare-caret-eyes"
+word = "にこにこ"
+kana = "にこにこ"
+romanisation = "nikoniko"
+entries = ["bare-caret-eyes", "hyphen-smile", "journal-reply-22", "soft-eyed-smile", "arched-eyes-smile", "fullwidth-caret-eyes"]
+standing = "editorial"
+gloss = { en = "Smile", ja = "笑顔" }
+
+[[term]]
+id = "journal-determined-omega"
+word = "きりっ"
+kana = "きりっ"
+romanisation = "kiri"
+entries = ["determined-omega", "sharp-eyed-de-mouth", "fullwidth-determined-omega"]
+standing = "editorial"
+gloss = { en = "Determination", ja = "決意" }
+
+[[term]]
+id = "journal-journal-reply-23"
+word = "あせ"
+kana = "あせ"
+romanisation = "ase"
+entries = ["journal-reply-23", "sweat-smile"]
+standing = "editorial"
+gloss = { en = "Awkwardness", ja = "気まずさ" }
+
+[[term]]
+id = "journal-journal-reply-24"
+word = "しょぼーん"
+kana = "しょぼーん"
+romanisation = "shoboon"
+entries = ["journal-reply-24", "downcast-leading-pause", "downcast-trailing-pause", "ascii-grave-downcast", "downcast", "downcast-same-face"]
+standing = "editorial"
+gloss = { en = "Dejection", ja = "しょんぼり" }
+
+[[term]]
+id = "journal-journal-reply-25"
+word = "わらい"
+kana = "わらい"
+romanisation = "warai"
+entries = ["journal-reply-25", "bare-fullwidth-omega"]
+standing = "editorial"
+gloss = { en = "Smile", ja = "笑顔" }
+
+[[term]]
+id = "journal-journal-reply-26"
+word = "すやぁ"
+kana = "すやぁ"
+romanisation = "suyaa"
+entries = ["journal-reply-26", "closed-eyes-suyaa", "closed-eyes", "tomorrow-closed-eyes"]
+standing = "editorial"
+gloss = { en = "Sleep", ja = "眠り" }
+
+[[term]]
+id = "journal-tomorrow-closed-eyes"
+word = "すやぁ"
+kana = "すやぁ"
+romanisation = "suyaa"
+entries = ["tomorrow-closed-eyes"]
+standing = "editorial"
+gloss = { en = "Resignation", ja = "諦め" }
+
+[[term]]
+id = "journal-closed-eyes-sun"
+word = "すん"
+kana = "すん"
+romanisation = "sun"
+entries = ["closed-eyes-sun"]
+standing = "editorial"
+gloss = { en = "Deadpan", ja = "無表情" }
+
+[[term]]
+id = "journal-downcast-greeting"
+word = "やぁ"
+kana = "やぁ"
+romanisation = "yaa"
+entries = ["downcast-greeting"]
+standing = "editorial"
+gloss = { en = "Greeting", ja = "挨拶" }
+
+[[term]]
+id = "journal-downcast-same-face"
+word = "しょぼーん"
+kana = "しょぼーん"
+romanisation = "shoboon"
+entries = ["downcast-same-face"]
+standing = "editorial"
+gloss = { en = "Response", ja = "応答" }
+
+[[term]]
+id = "journal-downcast-protest"
+word = "そんなー"
+kana = "そんなー"
+romanisation = "sonnaa"
+entries = ["downcast-protest", "downcast-protest-short"]
+standing = "editorial"
+gloss = { en = "Disappointment", ja = "落胆" }
+
+[[term]]
+id = "journal-omega-school-complaint"
+word = "わらい"
+kana = "わらい"
+romanisation = "warai"
+entries = ["omega-school-complaint"]
+standing = "editorial"
+gloss = { en = "Complaint", ja = "不満" }
+
+[[term]]
+id = "journal-determined-encouragement"
+word = "ふぁいと"
+kana = "ふぁいと"
+romanisation = "faito"
+entries = ["determined-encouragement"]
+standing = "editorial"
+gloss = { en = "Encouragement", ja = "励まし" }
+
+[[term]]
+id = "journal-fullwidth-eyes-question"
+word = "にこにこ"
+kana = "にこにこ"
+romanisation = "nikoniko"
+entries = ["fullwidth-eyes-question"]
+standing = "editorial"
+gloss = { en = "Response", ja = "応答" }
+
+[[term]]
+id = "journal-caret-tears"
+word = "なく"
+kana = "なく"
+romanisation = "naku"
+entries = ["caret-tears", "cyrillic-tears", "line-mouth-tears"]
+standing = "editorial"
+gloss = { en = "Tears", ja = "涙" }
+
+[[term]]
+id = "journal-caret-tears-shikushiku"
+word = "しくしく"
+kana = "しくしく"
+romanisation = "shikushiku"
+entries = ["caret-tears-shikushiku"]
+standing = "editorial"
+gloss = { en = "Sobbing", ja = "泣く" }
+
+[[term]]
+id = "journal-caret-tears-afraid"
+word = "こわい"
+kana = "こわい"
+romanisation = "kowai"
+entries = ["caret-tears-afraid"]
+standing = "editorial"
+gloss = { en = "Fear", ja = "恐れ" }
+
+[[term]]
+id = "journal-ascii-grave-heartbeat"
+word = "どきどき"
+kana = "どきどき"
+romanisation = "dokidoki"
+entries = ["ascii-grave-heartbeat"]
+standing = "editorial"
+gloss = { en = "Apprehension", ja = "不安" }
+
+[[term]]
+id = "journal-four-frame-nod"
+word = "うんうん"
+kana = "うんうん"
+romanisation = "unun"
+entries = ["four-frame-nod", "nod-raised", "nod-lowered"]
+standing = "editorial"
+gloss = { en = "Agreement", ja = "同意" }
+
+[[term]]
+id = "journal-bashful-ehehe"
+word = "えへへ"
+kana = "えへへ"
+romanisation = "ehehe"
+entries = ["bashful-ehehe", "bashful-laugh"]
+standing = "editorial"
+gloss = { en = "Bashfulness", ja = "照れ" }
+
+[[term]]
+id = "journal-omega-gufufu"
+word = "ぐふふ"
+kana = "ぐふふ"
+romanisation = "gufufu"
+entries = ["omega-gufufu", "sharp-omega-laugh"]
+standing = "editorial"
+gloss = { en = "Laughter", ja = "笑い" }
+
+[[term]]
+id = "journal-flat-eyed-grin"
+word = "にやり"
+kana = "にやり"
+romanisation = "niyari"
+entries = ["flat-eyed-grin", "flat-eyed-smile"]
+standing = "editorial"
+gloss = { en = "Grinning", ja = "にやにや" }
+
+[[term]]
+id = "journal-sleepy-goodnight"
+word = "おやすみ"
+kana = "おやすみ"
+romanisation = "oyasumi"
+entries = ["sleepy-goodnight", "sleepy-eye-rub"]
+standing = "editorial"
+gloss = { en = "Sleep", ja = "眠り" }
+
+[[term]]
+id = "journal-waving-goodmorning"
+word = "おはよう"
+kana = "おはよう"
+romanisation = "ohayou"
+entries = ["waving-goodmorning", "wave-trail"]
+standing = "editorial"
+gloss = { en = "Greeting", ja = "挨拶" }
+
+[[term]]
+id = "journal-bowing-request"
+word = "よろしく"
+kana = "よろしく"
+romanisation = "yoroshiku"
+entries = ["bowing-request"]
+standing = "editorial"
+gloss = { en = "Greeting", ja = "挨拶" }
+
+[[term]]
+id = "journal-rotating-kitaa"
+word = "きた"
+kana = "きた"
+romanisation = "kita"
+entries = ["rotating-kitaa", "crowd-kitaa", "rotation-front", "rotation-left-three-quarter", "rotation-left-profile", "rotation-back", "rotation-right-profile", "rotation-right-three-quarter", "crowd-left", "crowd-front", "crowd-right"]
+standing = "editorial"
+gloss = { en = "Excitement", ja = "興奮" }
+
+[[term]]
+id = "journal-ascii-grave-apology"
+word = "すみません"
+kana = "すみません"
+romanisation = "sumimasen"
+entries = ["ascii-grave-apology"]
+standing = "editorial"
+gloss = { en = "Apology", ja = "謝罪" }
+
+[[term]]
+id = "journal-caret-apology"
+word = "ごめんなさい"
+kana = "ごめんなさい"
+romanisation = "gomennasai"
+entries = ["caret-apology", "tears-apology", "bow-apology"]
+standing = "editorial"
+gloss = { en = "Apology", ja = "謝罪" }
+
+[[term]]
+id = "journal-wailing-table-flip"
+word = "うわーん"
+kana = "うわーん"
+romanisation = "uwaan"
+entries = ["wailing-table-flip", "raised-arms-tears"]
+standing = "editorial"
+gloss = { en = "Wailing", ja = "号泣" }
+
+[[term]]
+id = "journal-re-mouth-face"
+word = "かお"
+kana = "かお"
+romanisation = "kao"
+entries = ["re-mouth-face", "open-mouth-soft-eyes", "de-mouth-cheek-dot", "sharp-eyed-stroke-mouth", "kana-hair-face", "round-eyes-curved-cheeks"]
+standing = "editorial"
+gloss = { en = "Response", ja = "応答" }
+
+[[term]]
+id = "journal-dot-eyes-line-mouth"
+word = "むひょうじょう"
+kana = "むひょうじょう"
+romanisation = "muhyoujou"
+entries = ["dot-eyes-line-mouth"]
+standing = "editorial"
+gloss = { en = "Blankness", ja = "無表情" }
+
+[[term]]
+id = "journal-three-person-yes"
+word = "はい"
+kana = "はい"
+romanisation = "hai"
+entries = ["three-person-yes", "re-mouth-spaced"]
+standing = "editorial"
+gloss = { en = "Agreement", ja = "同意" }
+
+[[term]]
+id = "journal-kannada-eyed-stare"
+word = "じとーっ"
+kana = "じとーっ"
+romanisation = "jitoo"
+entries = ["kannada-eyed-stare"]
+standing = "editorial"
+gloss = { en = "Displeasure", ja = "不満" }
+
+[[term]]
+id = "journal-small-v-mouth"
+word = "こがお"
+kana = "こがお"
+romanisation = "kogao"
+entries = ["small-v-mouth", "small-face-tilt", "unbracketed-small-face", "small-face"]
+standing = "editorial"
+gloss = { en = "Affection", ja = "親しみ" }
+
+[[term]]
+id = "journal-small-face-wave"
+word = "てをふる"
+kana = "てをふる"
+romanisation = "te o furu"
+entries = ["small-face-wave"]
+standing = "editorial"
+gloss = { en = "Greeting", ja = "挨拶" }
+
+[[term]]
+id = "journal-brow-mark-face"
+word = "むすっ"
+kana = "むすっ"
+romanisation = "musu"
+entries = ["brow-mark-face"]
+standing = "editorial"
+gloss = { en = "Pouting", ja = "不機嫌" }
+
+[[term]]
+id = "journal-squeezed-eyes-small-smile"
+word = "うれしい"
+kana = "うれしい"
+romanisation = "ureshii"
+entries = ["squeezed-eyes-small-smile"]
+standing = "editorial"
+gloss = { en = "Joy", ja = "喜び" }
+
+[[term]]
+id = "journal-paws-roar"
+word = "がおー"
+kana = "がおー"
+romanisation = "gaoo"
+entries = ["paws-roar", "raised-paws"]
+standing = "editorial"
+gloss = { en = "Playfulness", ja = "おどけ" }
+
+[[term]]
+id = "journal-small-face-sleep"
+word = "ねむい"
+kana = "ねむい"
+romanisation = "nemui"
+entries = ["small-face-sleep", "small-face-closed-eyes"]
+standing = "editorial"
+gloss = { en = "Sleepiness", ja = "眠気" }
+
+[[term]]
+id = "journal-joined-smiles"
+word = "なかよし"
+kana = "なかよし"
+romanisation = "nakayoshi"
+entries = ["joined-smiles", "joined-smile-left", "joined-smile-right"]
+standing = "editorial"
+gloss = { en = "Affection", ja = "親しみ" }
+
+[[term]]
+id = "journal-dot-eyed-omega"
+word = "きょとん"
+kana = "きょとん"
+romanisation = "kyoton"
+entries = ["dot-eyed-omega"]
+standing = "editorial"
+gloss = { en = "Bewilderment", ja = "きょとん" }
+
+[[term]]
+id = "journal-bow-raised"
+word = "ぺこり"
+kana = "ぺこり"
+romanisation = "pekori"
+entries = ["bow-raised", "bow-lowered", "two-frame-bow"]
+standing = "editorial"
+gloss = { en = "Greeting", ja = "挨拶" }
+
+[[term]]
+id = "journal-re-mouth-spaced"
+word = "はい"
+kana = "はい"
+romanisation = "hai"
+entries = ["re-mouth-spaced"]
+standing = "editorial"
+gloss = { en = "Response", ja = "応答" }
+
+[[term]]
+id = "journal-gattsu-line-mouth-sparkle"
+word = "がっつぽーず"
+kana = "がっつぽーず"
+romanisation = "gattsu poozu"
+entries = ["gattsu-line-mouth-sparkle"]
+standing = "editorial"
+gloss = { en = "Determination", ja = "決意" }
+
+[[term]]
+id = "journal-slashed-omega-face"
+word = "てれてれ"
+kana = "てれてれ"
+romanisation = "teretere"
 entries = ["slashed-omega-face"]
 standing = "editorial"
+gloss = { en = "Bashfulness", ja = "照れ" }
+
+[[term]]
+id = "journal-omega-face"
+word = "ほっこり"
+kana = "ほっこり"
+romanisation = "hokkori"
+entries = ["omega-face"]
+standing = "editorial"
+gloss = { en = "Contentment", ja = "ほっこり" }
+

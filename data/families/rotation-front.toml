@@ -1,0 +1,17 @@
+id = "rotation-front"
+name = { en = "Rotation, front", ja = "回転の正面" }
+short = { en = "Rotation, front", ja = "回転の正面" }
+note = { en = "Exact form recorded in the journal.", ja = "日誌に記録された表記。" }
+base = "（ﾟ∀ﾟ）"
+
+[[entry]]
+id = "rotation-front"
+glyph = "（ﾟ∀ﾟ）"
+codepoints = "FF08 FF9F 2200 FF9F FF09"
+gesture = "response"
+effect = "plain"
+yomi = ["きた"]
+gloss = { en = "Excitement", ja = "興奮" }
+name = { en = "Rotation, front", ja = "回転の正面" }
+usage = { en = "A journal specimen; the reading is an editorial lookup label.", ja = "日誌に記録された表記で、読みは編集上の検索語である。" }
+provenance = { kind = "sourced", source = "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md:266", note = { en = "Transcribed from the journal; origin and reported community use are unverified.", ja = "日誌から転記した表記で、起源および記載された共同体での使用は未検証である。" } }

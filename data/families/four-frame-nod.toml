@@ -1,0 +1,17 @@
+id = "four-frame-nod"
+name = { en = "Four-frame nod", ja = "四段階のうなずき" }
+short = { en = "Four-frame nod", ja = "四段階のうなずき" }
+note = { en = "Exact form recorded in the journal.", ja = "日誌に記録された表記。" }
+base = "(ﾟдﾟ)(｡_｡)(ﾟдﾟ)(｡_｡) ｳﾝｳﾝ"
+
+[[entry]]
+id = "four-frame-nod"
+glyph = "(ﾟдﾟ)(｡_｡)(ﾟдﾟ)(｡_｡) ｳﾝｳﾝ"
+codepoints = "0028 FF9F 0434 FF9F 0029 0028 FF61 005F FF61 0029 0028 FF9F 0434 FF9F 0029 0028 FF61 005F FF61 0029 0020 FF73 FF9D FF73 FF9D"
+gesture = "response"
+effect = "plain"
+yomi = ["うんうん"]
+gloss = { en = "Agreement", ja = "同意" }
+name = { en = "Four-frame nod", ja = "四段階のうなずき" }
+usage = { en = "A journal specimen; the reading is an editorial lookup label.", ja = "日誌に記録された表記で、読みは編集上の検索語である。" }
+provenance = { kind = "sourced", source = "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md:239", note = { en = "Transcribed from the journal; origin and reported community use are unverified.", ja = "日誌から転記した表記で、起源および記載された共同体での使用は未検証である。" } }

@@ -17,7 +17,7 @@ yomi = ["がっつぽーず", "gattsu pose"]
 "intensity" = 1
 "name" = { "en" = "Fist pump", "ja" = "ガッツポーズ" }
 "usage" = { "en" = "After finishing a task.", "ja" = "作業を終えたあとに。" }
-"provenance" = { "kind" = "sourced", "source" = "in widespread use; origin unknown", "note" = { "en" = "Base in widespread use; origin unknown.", "ja" = "広く使われる基本形で、起源は不明。" } }
+"provenance" = { "kind" = "sourced", "source" = "in widespread use; origin unknown; journal specimen: docs/journal/2026-12-10-exchange/1144-chatgpt-publishing-brief.md:11", "note" = { "en" = "Base in widespread use; origin unknown.", "ja" = "広く使われる基本形で、起源は不明。" } }
 
 [[entry]]
 "id" = "gattsu-pose-sparkle"
@@ -33,7 +33,7 @@ gloss = { en = "excited", ja = "うれしい" }
 "intensity" = 2
 "name" = { "en" = "Fist pump, motion trail and sparkle", "ja" = "ガッツポーズ（動きの線・きらめき）" }
 "usage" = { "en" = "To acknowledge a completed task.", "ja" = "作業の完了を伝えるときに。" }
-"provenance" = { "kind" = "adaptation", "source" = "in widespread use; origin unknown", "note" = { "en" = "Effects added to a widely used base.", "ja" = "広く使われる基本形に効果記号を追加。" } }
+"provenance" = { "kind" = "adaptation", "source" = "in widespread use; origin unknown; journal specimen: docs/journal/2026-12-10-exchange/1144-chatgpt-publishing-brief.md:12", "note" = { "en" = "Effects added to a widely used base.", "ja" = "広く使われる基本形に効果記号を追加。" } }
 
 [[entry]]
 "id" = "gattsu-pose-impact"
@@ -46,7 +46,7 @@ yomi = ["がっつぽーず", "gattsu pose"]
 "intensity" = 3
 "name" = { "en" = "Fist pump, impact lines", "ja" = "ガッツポーズ（強調線）" }
 "usage" = { "en" = "After achieving a goal.", "ja" = "目標の達成時に。" }
-"provenance" = { "kind" = "adaptation", "source" = "in widespread use; origin unknown", "note" = { "en" = "Effects added to a widely used base.", "ja" = "広く使われる基本形に効果記号を追加。" } }
+"provenance" = { "kind" = "adaptation", "source" = "in widespread use; origin unknown; journal specimen: docs/journal/2026-12-10-exchange/1144-chatgpt-publishing-brief.md:13", "note" = { "en" = "Effects added to a widely used base.", "ja" = "広く使われる基本形に効果記号を追加。" } }
 
 [[entry]]
 "id" = "gattsu-pose-quiet"
@@ -59,7 +59,7 @@ yomi = ["がっつぽーず", "gattsu pose"]
 "intensity" = 0
 "name" = { "en" = "Fist pump, combining marks and sparkle", "ja" = "ガッツポーズ（結合文字・きらめき）" }
 "usage" = { "en" = "For a restrained expression of satisfaction.", "ja" = "控えめな満足感の表現に。" }
-"provenance" = { "kind" = "adaptation", "source" = "in widespread use; origin unknown", "note" = { "en" = "Effects added to a widely used base.", "ja" = "広く使われる基本形に効果記号を追加。" } }
+"provenance" = { "kind" = "adaptation", "source" = "in widespread use; origin unknown; journal specimen: docs/journal/2026-12-10-exchange/1144-chatgpt-publishing-brief.md:14", "note" = { "en" = "Effects added to a widely used base.", "ja" = "広く使われる基本形に効果記号を追加。" } }
 
 [[entry]]
 "id" = "gattsu-pose-accent"
@@ -72,7 +72,7 @@ yomi = ["がっつぽーず", "gattsu pose"]
 "intensity" = 2
 "name" = { "en" = "Fist pump, accent marks", "ja" = "ガッツポーズ（アクセント記号）" }
 "usage" = { "en" = "To emphasise completion.", "ja" = "完了の強調に。" }
-"provenance" = { "kind" = "adaptation", "source" = "in widespread use; origin unknown", "note" = { "en" = "Effects added to a widely used base.", "ja" = "広く使われる基本形に効果記号を追加。" } }
+"provenance" = { "kind" = "adaptation", "source" = "in widespread use; origin unknown; journal specimen: docs/journal/2026-12-10-exchange/1144-chatgpt-publishing-brief.md:15", "note" = { "en" = "Effects added to a widely used base.", "ja" = "広く使われる基本形に効果記号を追加。" } }
 
 [[entry]]
 "id" = "gattsu-pose-framed"
@@ -85,7 +85,7 @@ yomi = ["がっつぽーず", "gattsu pose"]
 "intensity" = 3
 "name" = { "en" = "Fist pump, framing marks", "ja" = "ガッツポーズ（囲み記号）" }
 "usage" = { "en" = "To emphasise an achievement.", "ja" = "達成感の強調に。" }
-"provenance" = { "kind" = "adaptation", "source" = "in widespread use; origin unknown", "note" = { "en" = "Effects added to a widely used base.", "ja" = "広く使われる基本形に効果記号を追加。" } }
+"provenance" = { "kind" = "adaptation", "source" = "in widespread use; origin unknown; journal specimen: docs/journal/2026-12-10-exchange/1144-chatgpt-publishing-brief.md:16", "note" = { "en" = "Effects added to a widely used base.", "ja" = "広く使われる基本形に効果記号を追加。" } }
 
 [[entry]]
 "id" = "gattsu-pose-guh"
@@ -99,7 +99,7 @@ mimetic = ["ぐっ"]
 "intensity" = 1
 "name" = { "en" = "Fist pump, ｸﾞｯ", "ja" = "ガッツポーズ（ｸﾞｯ）" }
 "usage" = { "en" = "To express determination.", "ja" = "決意の表現に。" }
-"provenance" = { "kind" = "adaptation", "source" = "in widespread use; origin unknown", "note" = { "en" = "Effects added to a widely used base.", "ja" = "広く使われる基本形に効果記号を追加。" } }
+"provenance" = { "kind" = "adaptation", "source" = "in widespread use; origin unknown; journal specimen: docs/journal/2026-12-10-exchange/1144-chatgpt-publishing-brief.md:17", "note" = { "en" = "Effects added to a widely used base.", "ja" = "広く使われる基本形に効果記号を追加。" } }
 
 [[entry]]
 "id" = "gattsu-pose-yoshi"
@@ -113,4 +113,4 @@ gloss = { en = "excited", ja = "うれしい" }
 "intensity" = 2
 "name" = { "en" = "Fist pump, ﾖｼｯ", "ja" = "ガッツポーズ（ﾖｼｯ）" }
 "usage" = { "en" = "After confirming a result.", "ja" = "結果を確認したあとに。" }
-"provenance" = { "kind" = "adaptation", "source" = "in widespread use; origin unknown", "note" = { "en" = "Effects added to a widely used base.", "ja" = "広く使われる基本形に効果記号を追加。" } }
+"provenance" = { "kind" = "adaptation", "source" = "in widespread use; origin unknown; journal specimen: docs/journal/2026-12-10-exchange/1144-chatgpt-publishing-brief.md:17", "note" = { "en" = "Effects added to a widely used base.", "ja" = "広く使われる基本形に効果記号を追加。" } }

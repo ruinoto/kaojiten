@@ -34,3 +34,198 @@ id = "mellow"
 label = { en = "Mellow", ja = "まったり" }
 aliases = [{ en = "content", ja = "まったり" }, { en = "relaxed", ja = "やすみ" }]
 families = ["omega-face"]
+
+[[concept]]
+id = "journal-small-face-sleep"
+label = { en = "Sleepiness", ja = "眠気" }
+entries = ["small-face-sleep", "small-face-closed-eyes"]
+
+[[concept]]
+id = "journal-bowing-hands"
+label = { en = "Apology", ja = "謝罪" }
+entries = ["bowing-hands", "bow-apology", "caret-apology", "ascii-grave-apology", "tears-apology"]
+
+[[concept]]
+id = "journal-open-mouth-soft-eyes"
+label = { en = "Response", ja = "応答" }
+entries = ["open-mouth-soft-eyes", "re-mouth-spaced", "de-mouth-cheek-dot", "downcast-same-face", "fullwidth-eyes-question", "sharp-eyed-stroke-mouth", "kana-hair-face", "re-mouth-face", "round-eyes-curved-cheeks"]
+
+[[concept]]
+id = "journal-unbracketed-small-face"
+label = { en = "Affection", ja = "親しみ" }
+entries = ["unbracketed-small-face", "raised-ears-face", "small-face", "small-v-mouth", "small-face-tilt", "joined-smile-left", "joined-smile-right", "joined-smiles", "rounded-ears-face"]
+
+[[concept]]
+id = "journal-rotation-right-profile"
+label = { en = "Excitement", ja = "興奮" }
+entries = ["rotation-right-profile", "crowd-front", "rotating-kitaa", "rotation-back", "crowd-right", "rotation-right-three-quarter", "crowd-kitaa", "crowd-left", "rotation-left-profile", "rotation-left-three-quarter", "rotation-front"]
+
+[[concept]]
+id = "journal-cyrillic-tears"
+label = { en = "Tears", ja = "涙" }
+entries = ["cyrillic-tears", "caret-tears", "line-mouth-tears"]
+
+[[concept]]
+id = "journal-bare-caret-eyes"
+label = { en = "Smile", ja = "笑顔" }
+entries = ["bare-caret-eyes", "soft-eyed-smile", "fullwidth-caret-eyes", "smile-eyes", "journal-reply-22", "bare-fullwidth-omega", "caret-smile", "hyphen-smile", "journal-reply-25", "arched-eyes-smile"]
+
+[[concept]]
+id = "journal-determined-omega"
+label = { en = "Determination", ja = "決意" }
+entries = ["determined-omega", "gattsu-line-mouth-sparkle", "fullwidth-determined-omega", "sharp-eyed-de-mouth"]
+
+[[concept]]
+id = "journal-small-face-wave"
+label = { en = "Greeting", ja = "挨拶" }
+entries = ["small-face-wave", "downcast-greeting", "bowing-request", "wave-trail", "waving-goodmorning", "bow-lowered", "bow-raised", "two-frame-bow"]
+
+[[concept]]
+id = "journal-nod-lowered"
+label = { en = "Agreement", ja = "同意" }
+entries = ["nod-lowered", "nod-raised", "four-frame-nod", "three-person-yes"]
+
+[[concept]]
+id = "journal-slashed-omega-face"
+label = { en = "Bashfulness", ja = "照れ" }
+entries = ["slashed-omega-face", "bashful-laugh", "bashful-ehehe"]
+
+[[concept]]
+id = "journal-sleepy-goodnight"
+label = { en = "Sleep", ja = "眠り" }
+entries = ["sleepy-goodnight", "sleepy-eye-rub", "closed-eyes", "journal-reply-26", "closed-eyes-suyaa"]
+
+[[concept]]
+id = "journal-flat-eyed-smile"
+label = { en = "Grinning", ja = "にやにや" }
+entries = ["flat-eyed-smile", "flat-eyed-grin"]
+
+[[concept]]
+id = "journal-downcast"
+label = { en = "Dejection", ja = "しょんぼり" }
+entries = ["downcast", "journal-reply-24", "downcast-leading-pause", "downcast-trailing-pause", "ascii-grave-downcast"]
+
+[[concept]]
+id = "journal-downcast-protest"
+label = { en = "Disappointment", ja = "落胆" }
+entries = ["downcast-protest", "downcast-protest-short"]
+
+[[concept]]
+id = "journal-fullwidth-omega-smile"
+label = { en = "Smiling", ja = "笑顔" }
+entries = ["fullwidth-omega-smile", "universal-smile"]
+
+[[concept]]
+id = "journal-sharp-omega-laugh"
+label = { en = "Laughter", ja = "笑い" }
+entries = ["sharp-omega-laugh", "omega-gufufu", "covered-mouth-laugh"]
+
+[[concept]]
+id = "journal-raised-arms-tears"
+label = { en = "Wailing", ja = "号泣" }
+entries = ["raised-arms-tears", "wailing-table-flip"]
+
+[[concept]]
+id = "journal-squeezed-eyes-laugh"
+label = { en = "Joy", ja = "喜び" }
+entries = ["squeezed-eyes-laugh", "squeezed-eyes-small-smile"]
+
+[[concept]]
+id = "journal-brow-mark-face"
+label = { en = "Pouting", ja = "不機嫌" }
+entries = ["brow-mark-face"]
+
+[[concept]]
+id = "journal-tomorrow-closed-eyes"
+label = { en = "Resignation", ja = "諦め" }
+entries = ["tomorrow-closed-eyes"]
+
+[[concept]]
+id = "journal-closed-eyes-sun"
+label = { en = "Deadpan", ja = "無表情" }
+entries = ["closed-eyes-sun"]
+
+[[concept]]
+id = "journal-caret-tears-shikushiku"
+label = { en = "Sobbing", ja = "泣く" }
+entries = ["caret-tears-shikushiku"]
+
+[[concept]]
+id = "journal-caret-tears-afraid"
+label = { en = "Fear", ja = "恐れ" }
+entries = ["caret-tears-afraid"]
+
+[[concept]]
+id = "journal-determined-encouragement"
+label = { en = "Encouragement", ja = "励まし" }
+entries = ["determined-encouragement"]
+
+[[concept]]
+id = "journal-omega-face"
+label = { en = "Contentment", ja = "ほっこり" }
+entries = ["omega-face"]
+
+[[concept]]
+id = "journal-sideways-slump"
+label = { en = "Weariness", ja = "脱力" }
+entries = ["sideways-slump"]
+
+[[concept]]
+id = "journal-raised-paws"
+label = { en = "Playfulness", ja = "おどけ" }
+entries = ["raised-paws", "paws-roar"]
+
+[[concept]]
+id = "journal-sweat-smile"
+label = { en = "Awkwardness", ja = "気まずさ" }
+entries = ["sweat-smile", "journal-reply-23"]
+
+[[concept]]
+id = "journal-long-recline"
+label = { en = "Rest", ja = "休息" }
+entries = ["long-recline"]
+
+[[concept]]
+id = "journal-gattsu-pose-sparkle"
+label = { en = "excited", ja = "うれしい" }
+entries = ["gattsu-pose-sparkle", "gattsu-pose-yoshi"]
+
+[[concept]]
+id = "journal-omega-school-complaint"
+label = { en = "Complaint", ja = "不満" }
+entries = ["omega-school-complaint"]
+
+[[concept]]
+id = "journal-omega-tears"
+label = { en = "Tearfulness", ja = "涙" }
+entries = ["omega-tears", "streaming-tears"]
+
+[[concept]]
+id = "journal-kannada-eyed-stare"
+label = { en = "Displeasure", ja = "不満" }
+entries = ["kannada-eyed-stare"]
+
+[[concept]]
+id = "journal-ascii-grave-heartbeat"
+label = { en = "Apprehension", ja = "不安" }
+entries = ["ascii-grave-heartbeat"]
+
+[[concept]]
+id = "journal-dot-eyed-omega"
+label = { en = "Bewilderment", ja = "きょとん" }
+entries = ["dot-eyed-omega"]
+
+[[concept]]
+id = "journal-head-scratch"
+label = { en = "Embarrassment", ja = "照れ" }
+entries = ["head-scratch"]
+
+[[concept]]
+id = "journal-open-mouth-surprise"
+label = { en = "Surprise", ja = "驚き" }
+entries = ["open-mouth-surprise"]
+
+[[concept]]
+id = "journal-dot-eyes-line-mouth"
+label = { en = "Blankness", ja = "無表情" }
+entries = ["dot-eyes-line-mouth"]

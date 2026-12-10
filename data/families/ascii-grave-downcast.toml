@@ -1,0 +1,41 @@
+id = "ascii-grave-downcast"
+name = { en = "ASCII-grave downcast face", ja = "ASCIIグレーブのしょんぼり顔" }
+short = { en = "ASCII-grave downcast face", ja = "ASCIIグレーブのしょんぼり顔" }
+note = { en = "Exact form recorded in the journal.", ja = "日誌に記録された表記。" }
+base = "(´・ω・`)"
+
+[[entry]]
+id = "ascii-grave-downcast"
+glyph = "(´・ω・`)"
+codepoints = "0028 00B4 30FB 03C9 30FB 0060 0029"
+gesture = "response"
+effect = "plain"
+yomi = ["しょぼーん"]
+gloss = { en = "Dejection", ja = "しょんぼり" }
+name = { en = "ASCII-grave downcast face", ja = "ASCIIグレーブのしょんぼり顔" }
+usage = { en = "A journal specimen; the reading is an editorial lookup label.", ja = "日誌に記録された表記で、読みは編集上の検索語である。" }
+provenance = { kind = "sourced", source = "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md:192", note = { en = "Transcribed from the journal; origin and reported community use are unverified.", ja = "日誌から転記した表記で、起源および記載された共同体での使用は未検証である。" } }
+
+[[entry]]
+id = "ascii-grave-heartbeat"
+glyph = "(´・ω・`) ドキドキ"
+codepoints = "0028 00B4 30FB 03C9 30FB 0060 0029 0020 30C9 30AD 30C9 30AD"
+gesture = "response"
+effect = "sound"
+yomi = ["どきどき"]
+gloss = { en = "Apprehension", ja = "不安" }
+name = { en = "Downcast face, heartbeat", ja = "しょんぼり顔とドキドキ" }
+usage = { en = "A journal specimen; the reading is an editorial lookup label.", ja = "日誌に記録された表記で、読みは編集上の検索語である。" }
+provenance = { kind = "sourced", source = "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md:194", note = { en = "Transcribed from the journal; origin and reported community use are unverified.", ja = "日誌から転記した表記で、起源および記載された共同体での使用は未検証である。" } }
+
+[[entry]]
+id = "ascii-grave-apology"
+glyph = "すみません(´・ω・`)"
+codepoints = "3059 307F 307E 305B 3093 0028 00B4 30FB 03C9 30FB 0060 0029"
+gesture = "response"
+effect = "sound"
+yomi = ["すみません"]
+gloss = { en = "Apology", ja = "謝罪" }
+name = { en = "Downcast apology", ja = "しょんぼり顔の謝罪" }
+usage = { en = "A journal specimen; the reading is an editorial lookup label.", ja = "日誌に記録された表記で、読みは編集上の検索語である。" }
+provenance = { kind = "sourced", source = "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md:299", note = { en = "Transcribed from the journal; origin and reported community use are unverified.", ja = "日誌から転記した表記で、起源および記載された共同体での使用は未検証である。" } }
