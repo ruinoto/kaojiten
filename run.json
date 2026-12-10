@@ -1,15 +1,15 @@
 {
   "archived": 0,
   "attempts": 0,
-  "blocked": 0,
+  "blocked": 2,
   "custodian": "a2cbe5e367355722",
   "custody_deadline": "2026-12-10T17:11:31Z",
   "mode": "swarm",
-  "reason": "All three independent peers admitted with identical owner preference and no CI waiting. First clone isolation independently verified, live GitHub push access and atomic frontier path confirmed; existing holds constrain selections. Finite bounded join, no refill. native archives=0; verified terminal retirements=0; outstanding custody=3.",
+  "reason": "Peer1 holds disjoint BIZ UDPGothic evidence investigation. Peers2/3 found capacity full and exact-head PR15 acquisition refused; preserving no-work departure records without CI waits. No additional admissions. native archives=0; verified terminal retirements=0; outstanding custody=3.",
   "requested": 3,
   "started": 3,
   "started_at": "2026-12-10T15:11:31Z",
-  "state": "active",
+  "state": "draining",
   "unarchived": 3,
-  "updated_at": "2026-12-10T15:13:27Z"
+  "updated_at": "2026-12-10T15:15:06Z"
 }
