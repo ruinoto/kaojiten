@@ -1,0 +1,1356 @@
+{
+  "pin": "d8db0b70cff008b7b9bf779757aa372287f9c0c3",
+  "standing": "Reproducible local observations; selection completeness awaits independent reading. All external usage claims remain relayed and unverified.",
+  "sources": {
+    "docs/journal/2026-12-10-exchange/1216-chatgpt-kaomoji-as-vernacular.md": "9313ba35523826f5b207df8d0e52a2efb9e8f21ebe7eae451121df991d63fae2",
+    "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md": "3aaa4e5f09a08f5c64d30ba45ee54d77dbc282e3082b06381c3bb5723bc0b049"
+  },
+  "catalog_sha256": {
+    "data/families/caret-smile.toml": "d3ed7b3ea3b11b21d1812ae12ca988e9c0dc3096ff4f28bf9e72786cce3612c9",
+    "data/families/closed-eyes.toml": "906771660276aaaa5825b8e9c9201f50031cad0f5a2f385c45345c758ea2ae07",
+    "data/families/downcast.toml": "d4fd277d8fde22d9d0eb7eee1b72b1b77573be48a86bddaf0e87056c410b77d6",
+    "data/families/gattsu-pose.toml": "af726d1d8f950b6b26fafa13410da29eae7558d95fa6ed2d0efcd3bc5d92eb28",
+    "data/families/small-pause.toml": "7c2fcb755c7312dccd8240a1f6dfe716121a02f89db6d618d7188f2c20567254",
+    "data/families/smile-eyes.toml": "01f69a132807a7766d5f581dffd852e25689beff8679ceec45a220925981ca07",
+    "data/families/sweat-smile.toml": "eff3a08902db28dec24b43faad522b202acdbf733fa5d1fa5ade54d0051870d5"
+  },
+  "entry_count": 16,
+  "occurrence_count": 91,
+  "specimen_count": 81,
+  "exact_entry_match_count": 4,
+  "specimens": [
+    {
+      "glyph": "(^_^)",
+      "codepoints": "0028 005E 005F 005E 0029",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [
+        "caret-smile"
+      ],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1216-chatgpt-kaomoji-as-vernacular.md",
+          "line": 13,
+          "start": 0,
+          "end": 5,
+          "kind": "face"
+        }
+      ]
+    },
+    {
+      "glyph": "(^_^;)",
+      "codepoints": "0028 005E 005F 005E 003B 0029",
+      "exact_entry_ids": [
+        "sweat-smile"
+      ],
+      "contained_entry_ids": [
+        "caret-smile",
+        "sweat-smile"
+      ],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1216-chatgpt-kaomoji-as-vernacular.md",
+          "line": 38,
+          "start": 0,
+          "end": 6,
+          "kind": "face"
+        }
+      ]
+    },
+    {
+      "glyph": "m(_ _)m",
+      "codepoints": "006D 0028 005F 0020 005F 0029 006D",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1216-chatgpt-kaomoji-as-vernacular.md",
+          "line": 40,
+          "start": 0,
+          "end": 7,
+          "kind": "face"
+        }
+      ]
+    },
+    {
+      "glyph": "(^^ゞ",
+      "codepoints": "0028 005E 005E 309E",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1216-chatgpt-kaomoji-as-vernacular.md",
+          "line": 42,
+          "start": 0,
+          "end": 4,
+          "kind": "face"
+        }
+      ]
+    },
+    {
+      "glyph": "(ﾟДﾟ)",
+      "codepoints": "0028 FF9F 0414 FF9F 0029",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1216-chatgpt-kaomoji-as-vernacular.md",
+          "line": 48,
+          "start": 0,
+          "end": 5,
+          "kind": "face"
+        }
+      ]
+    },
+    {
+      "glyph": "(・∀・)",
+      "codepoints": "0028 30FB 2200 30FB 0029",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1216-chatgpt-kaomoji-as-vernacular.md",
+          "line": 50,
+          "start": 0,
+          "end": 5,
+          "kind": "face"
+        }
+      ]
+    },
+    {
+      "glyph": "（＾ω＾）",
+      "codepoints": "FF08 FF3E 03C9 FF3E FF09",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1216-chatgpt-kaomoji-as-vernacular.md",
+          "line": 52,
+          "start": 0,
+          "end": 5,
+          "kind": "face"
+        }
+      ]
+    },
+    {
+      "glyph": "(´ω｀)",
+      "codepoints": "0028 00B4 03C9 FF40 0029",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1216-chatgpt-kaomoji-as-vernacular.md",
+          "line": 58,
+          "start": 0,
+          "end": 5,
+          "kind": "face"
+        },
+        {
+          "path": "docs/journal/2026-12-10-exchange/1216-chatgpt-kaomoji-as-vernacular.md",
+          "line": 264,
+          "start": 0,
+          "end": 5,
+          "kind": "face"
+        },
+        {
+          "path": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
+          "line": 414,
+          "start": 0,
+          "end": 5,
+          "kind": "face"
+        }
+      ]
+    },
+    {
+      "glyph": "(*´艸｀)",
+      "codepoints": "0028 002A 00B4 8278 FF40 0029",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1216-chatgpt-kaomoji-as-vernacular.md",
+          "line": 60,
+          "start": 0,
+          "end": 6,
+          "kind": "face"
+        }
+      ]
+    },
+    {
+      "glyph": "(≧▽≦)",
+      "codepoints": "0028 2267 25BD 2266 0029",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1216-chatgpt-kaomoji-as-vernacular.md",
+          "line": 62,
+          "start": 0,
+          "end": 5,
+          "kind": "face"
+        }
+      ]
+    },
+    {
+      "glyph": "( ˘ω˘ )",
+      "codepoints": "0028 0020 02D8 03C9 02D8 0020 0029",
+      "exact_entry_ids": [
+        "closed-eyes"
+      ],
+      "contained_entry_ids": [
+        "closed-eyes"
+      ],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1216-chatgpt-kaomoji-as-vernacular.md",
+          "line": 68,
+          "start": 0,
+          "end": 7,
+          "kind": "face"
+        },
+        {
+          "path": "docs/journal/2026-12-10-exchange/1216-chatgpt-kaomoji-as-vernacular.md",
+          "line": 294,
+          "start": 0,
+          "end": 7,
+          "kind": "face"
+        }
+      ]
+    },
+    {
+      "glyph": "(┐「ε:)",
+      "codepoints": "0028 2510 300C 03B5 003A 0029",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1216-chatgpt-kaomoji-as-vernacular.md",
+          "line": 70,
+          "start": 0,
+          "end": 6,
+          "kind": "face"
+        }
+      ]
+    },
+    {
+      "glyph": "(:3____",
+      "codepoints": "0028 003A 0033 005F 005F 005F 005F",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1216-chatgpt-kaomoji-as-vernacular.md",
+          "line": 72,
+          "start": 0,
+          "end": 7,
+          "kind": "face"
+        },
+        {
+          "path": "docs/journal/2026-12-10-exchange/1216-chatgpt-kaomoji-as-vernacular.md",
+          "line": 326,
+          "start": 0,
+          "end": 7,
+          "kind": "face"
+        }
+      ]
+    },
+    {
+      "glyph": "૮ . ̫ . ა",
+      "codepoints": "0AEE 0020 002E 0020 032B 0020 002E 0020 10D0",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1216-chatgpt-kaomoji-as-vernacular.md",
+          "line": 78,
+          "start": 0,
+          "end": 9,
+          "kind": "face"
+        }
+      ]
+    },
+    {
+      "glyph": "(ᐡ ̫ ᐡ)",
+      "codepoints": "0028 1421 0020 032B 0020 1421 0029",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1216-chatgpt-kaomoji-as-vernacular.md",
+          "line": 80,
+          "start": 0,
+          "end": 7,
+          "kind": "face"
+        }
+      ]
+    },
+    {
+      "glyph": "( ߹꒳߹ )",
+      "codepoints": "0028 0020 07F9 A4B3 07F9 0020 0029",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1216-chatgpt-kaomoji-as-vernacular.md",
+          "line": 82,
+          "start": 0,
+          "end": 7,
+          "kind": "face"
+        }
+      ]
+    },
+    {
+      "glyph": "^_^",
+      "codepoints": "005E 005F 005E",
+      "exact_entry_ids": [
+        "caret-smile"
+      ],
+      "contained_entry_ids": [
+        "caret-smile"
+      ],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1216-chatgpt-kaomoji-as-vernacular.md",
+          "line": 88,
+          "start": 0,
+          "end": 3,
+          "kind": "face"
+        },
+        {
+          "path": "docs/journal/2026-12-10-exchange/1216-chatgpt-kaomoji-as-vernacular.md",
+          "line": 156,
+          "start": 0,
+          "end": 3,
+          "kind": "face"
+        }
+      ]
+    },
+    {
+      "glyph": "^^",
+      "codepoints": "005E 005E",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1216-chatgpt-kaomoji-as-vernacular.md",
+          "line": 90,
+          "start": 0,
+          "end": 2,
+          "kind": "face"
+        }
+      ]
+    },
+    {
+      "glyph": "(^-^)",
+      "codepoints": "0028 005E 002D 005E 0029",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1216-chatgpt-kaomoji-as-vernacular.md",
+          "line": 92,
+          "start": 0,
+          "end": 5,
+          "kind": "face"
+        }
+      ]
+    },
+    {
+      "glyph": "(´・ω・｀)",
+      "codepoints": "0028 00B4 30FB 03C9 30FB FF40 0029",
+      "exact_entry_ids": [
+        "downcast"
+      ],
+      "contained_entry_ids": [
+        "downcast"
+      ],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1216-chatgpt-kaomoji-as-vernacular.md",
+          "line": 252,
+          "start": 0,
+          "end": 7,
+          "kind": "face"
+        },
+        {
+          "path": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
+          "line": 12,
+          "start": 38,
+          "end": 45,
+          "kind": "substring"
+        },
+        {
+          "path": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
+          "line": 330,
+          "start": 18,
+          "end": 25,
+          "kind": "substring"
+        },
+        {
+          "path": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
+          "line": 452,
+          "start": 11,
+          "end": 18,
+          "kind": "substring"
+        }
+      ]
+    },
+    {
+      "glyph": "(｀・ω・´)",
+      "codepoints": "0028 FF40 30FB 03C9 30FB 00B4 0029",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1216-chatgpt-kaomoji-as-vernacular.md",
+          "line": 258,
+          "start": 0,
+          "end": 7,
+          "kind": "face"
+        },
+        {
+          "path": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
+          "line": 332,
+          "start": 110,
+          "end": 117,
+          "kind": "substring"
+        }
+      ]
+    },
+    {
+      "glyph": "(；ω；)",
+      "codepoints": "0028 FF1B 03C9 FF1B 0029",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1216-chatgpt-kaomoji-as-vernacular.md",
+          "line": 270,
+          "start": 0,
+          "end": 5,
+          "kind": "face"
+        }
+      ]
+    },
+    {
+      "glyph": "そうなんだ(^^)",
+      "codepoints": "305D 3046 306A 3093 3060 0028 005E 005E 0029",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [
+        "smile-eyes"
+      ],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1216-chatgpt-kaomoji-as-vernacular.md",
+          "line": 108,
+          "start": 0,
+          "end": 9,
+          "kind": "construction"
+        }
+      ]
+    },
+    {
+      "glyph": "そうなんだ(^_^;)",
+      "codepoints": "305D 3046 306A 3093 3060 0028 005E 005F 005E 003B 0029",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [
+        "caret-smile",
+        "sweat-smile"
+      ],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1216-chatgpt-kaomoji-as-vernacular.md",
+          "line": 109,
+          "start": 0,
+          "end": 11,
+          "kind": "construction"
+        }
+      ]
+    },
+    {
+      "glyph": "そうなんだ(´・ω・｀)",
+      "codepoints": "305D 3046 306A 3093 3060 0028 00B4 30FB 03C9 30FB FF40 0029",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [
+        "downcast"
+      ],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1216-chatgpt-kaomoji-as-vernacular.md",
+          "line": 110,
+          "start": 0,
+          "end": 12,
+          "kind": "construction"
+        }
+      ]
+    },
+    {
+      "glyph": "そうなんだ^_^",
+      "codepoints": "305D 3046 306A 3093 3060 005E 005F 005E",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [
+        "caret-smile"
+      ],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1216-chatgpt-kaomoji-as-vernacular.md",
+          "line": 111,
+          "start": 0,
+          "end": 8,
+          "kind": "construction"
+        }
+      ]
+    },
+    {
+      "glyph": "そうなんだ( ˘ω˘ )",
+      "codepoints": "305D 3046 306A 3093 3060 0028 0020 02D8 03C9 02D8 0020 0029",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [
+        "closed-eyes"
+      ],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1216-chatgpt-kaomoji-as-vernacular.md",
+          "line": 112,
+          "start": 0,
+          "end": 12,
+          "kind": "construction"
+        }
+      ]
+    },
+    {
+      "glyph": "明日のことは明日考えよう ( ˘ω˘ )",
+      "codepoints": "660E 65E5 306E 3053 3068 306F 660E 65E5 8003 3048 3088 3046 0020 0028 0020 02D8 03C9 02D8 0020 0029",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [
+        "closed-eyes"
+      ],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1216-chatgpt-kaomoji-as-vernacular.md",
+          "line": 316,
+          "start": 0,
+          "end": 20,
+          "kind": "construction"
+        }
+      ]
+    },
+    {
+      "glyph": "( ˘ω˘ )ｽﾔｧ",
+      "codepoints": "0028 0020 02D8 03C9 02D8 0020 0029 FF7D FF94 FF67",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [
+        "closed-eyes"
+      ],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1216-chatgpt-kaomoji-as-vernacular.md",
+          "line": 322,
+          "start": 0,
+          "end": 10,
+          "kind": "construction"
+        }
+      ]
+    },
+    {
+      "glyph": "( ˘ω˘ )ｽﾝ…",
+      "codepoints": "0028 0020 02D8 03C9 02D8 0020 0029 FF7D FF9D 2026",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [
+        "closed-eyes"
+      ],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1216-chatgpt-kaomoji-as-vernacular.md",
+          "line": 324,
+          "start": 0,
+          "end": 10,
+          "kind": "construction"
+        }
+      ]
+    },
+    {
+      "glyph": "(´・ω・｀)……",
+      "codepoints": "0028 00B4 30FB 03C9 30FB FF40 0029 2026 2026",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [
+        "downcast"
+      ],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
+          "line": 23,
+          "start": 0,
+          "end": 9,
+          "kind": "construction"
+        }
+      ]
+    },
+    {
+      "glyph": "やぁ、(´・ω・｀)",
+      "codepoints": "3084 3041 3001 0028 00B4 30FB 03C9 30FB FF40 0029",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [
+        "downcast"
+      ],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
+          "line": 24,
+          "start": 0,
+          "end": 10,
+          "kind": "construction"
+        }
+      ]
+    },
+    {
+      "glyph": "……(´・ω・｀)",
+      "codepoints": "2026 2026 0028 00B4 30FB 03C9 30FB FF40 0029",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [
+        "downcast"
+      ],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
+          "line": 25,
+          "start": 0,
+          "end": 9,
+          "kind": "construction"
+        }
+      ]
+    },
+    {
+      "glyph": "(´・ω・｀)顔は同じなのよねー。",
+      "codepoints": "0028 00B4 30FB 03C9 30FB FF40 0029 9854 306F 540C 3058 306A 306E 3088 306D 30FC 3002",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [
+        "downcast"
+      ],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
+          "line": 40,
+          "start": 2,
+          "end": 19,
+          "kind": "construction"
+        }
+      ]
+    },
+    {
+      "glyph": "(´・ω・｀)そんなー。",
+      "codepoints": "0028 00B4 30FB 03C9 30FB FF40 0029 305D 3093 306A 30FC 3002",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [
+        "downcast"
+      ],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
+          "line": 42,
+          "start": 2,
+          "end": 14,
+          "kind": "construction"
+        }
+      ]
+    },
+    {
+      "glyph": "学校やだ＾ω＾",
+      "codepoints": "5B66 6821 3084 3060 FF3E 03C9 FF3E",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
+          "line": 81,
+          "start": 2,
+          "end": 9,
+          "kind": "construction"
+        }
+      ]
+    },
+    {
+      "glyph": "ふぁいと!!（｀・ω・´）",
+      "codepoints": "3075 3041 3044 3068 0021 0021 FF08 FF40 30FB 03C9 30FB 00B4 FF09",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
+          "line": 82,
+          "start": 2,
+          "end": 15,
+          "kind": "construction"
+        }
+      ]
+    },
+    {
+      "glyph": "皆さん進学？＾＾",
+      "codepoints": "7686 3055 3093 9032 5B66 FF1F FF3E FF3E",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
+          "line": 83,
+          "start": 2,
+          "end": 10,
+          "kind": "construction"
+        }
+      ]
+    },
+    {
+      "glyph": "(;^;)",
+      "codepoints": "0028 003B 005E 003B 0029",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
+          "line": 183,
+          "start": 4,
+          "end": 9,
+          "kind": "face"
+        }
+      ]
+    },
+    {
+      "glyph": "(;^;)しくしく",
+      "codepoints": "0028 003B 005E 003B 0029 3057 304F 3057 304F",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
+          "line": 184,
+          "start": 10,
+          "end": 19,
+          "kind": "construction"
+        }
+      ]
+    },
+    {
+      "glyph": "(;^;)怖い…",
+      "codepoints": "0028 003B 005E 003B 0029 6016 3044 2026",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
+          "line": 185,
+          "start": 7,
+          "end": 15,
+          "kind": "construction"
+        }
+      ]
+    },
+    {
+      "glyph": "(´・ω・`)",
+      "codepoints": "0028 00B4 30FB 03C9 30FB 0060 0029",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
+          "line": 192,
+          "start": 0,
+          "end": 7,
+          "kind": "face"
+        }
+      ]
+    },
+    {
+      "glyph": "(´・ω・`) ドキドキ",
+      "codepoints": "0028 00B4 30FB 03C9 30FB 0060 0029 0020 30C9 30AD 30C9 30AD",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
+          "line": 194,
+          "start": 0,
+          "end": 12,
+          "kind": "construction"
+        }
+      ]
+    },
+    {
+      "glyph": "(ﾟдﾟ)(｡_｡)(ﾟдﾟ)(｡_｡) ｳﾝｳﾝ",
+      "codepoints": "0028 FF9F 0434 FF9F 0029 0028 FF61 005F FF61 0029 0028 FF9F 0434 FF9F 0029 0028 FF61 005F FF61 0029 0020 FF73 FF9D FF73 FF9D",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
+          "line": 239,
+          "start": 5,
+          "end": 30,
+          "kind": "construction"
+        }
+      ]
+    },
+    {
+      "glyph": "(*´σｰ｀)ｴﾍﾍ",
+      "codepoints": "0028 002A 00B4 03C3 FF70 FF40 0029 FF74 FF8D FF8D",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
+          "line": 240,
+          "start": 4,
+          "end": 14,
+          "kind": "construction"
+        }
+      ]
+    },
+    {
+      "glyph": "(｀ω´)ｸﾞﾌﾌ",
+      "codepoints": "0028 FF40 03C9 00B4 0029 FF78 FF9E FF8C FF8C",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
+          "line": 241,
+          "start": 4,
+          "end": 13,
+          "kind": "construction"
+        }
+      ]
+    },
+    {
+      "glyph": "(￣ー￣)ﾆﾔﾘ",
+      "codepoints": "0028 FFE3 30FC FFE3 0029 FF86 FF94 FF98",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
+          "line": 242,
+          "start": 4,
+          "end": 12,
+          "kind": "construction"
+        }
+      ]
+    },
+    {
+      "glyph": "(つ∀-)ｵﾔｽﾐｰ",
+      "codepoints": "0028 3064 2200 002D 0029 FF75 FF94 FF7D FF90 FF70",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
+          "line": 243,
+          "start": 5,
+          "end": 15,
+          "kind": "construction"
+        }
+      ]
+    },
+    {
+      "glyph": "~~~ヾ(＾∇＾)おはよー♪",
+      "codepoints": "007E 007E 007E 30FE 0028 FF3E 2207 FF3E 0029 304A 306F 3088 30FC 266A",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
+          "line": 244,
+          "start": 5,
+          "end": 19,
+          "kind": "construction"
+        }
+      ]
+    },
+    {
+      "glyph": "よろしくお願いします(*- -)(*_ _)ペコリ",
+      "codepoints": "3088 308D 3057 304F 304A 9858 3044 3057 307E 3059 0028 002A 002D 0020 002D 0029 0028 002A 005F 0020 005F 0029 30DA 30B3 30EA",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
+          "line": 248,
+          "start": 0,
+          "end": 25,
+          "kind": "construction"
+        }
+      ]
+    },
+    {
+      "glyph": "ｷﾀ━━━（ﾟ∀ﾟ）━（　ﾟ∀）━（　ﾟ）━（　）━（ﾟ　）━（∀ﾟ　）━（ﾟ∀ﾟ）━━━!!!!!",
+      "codepoints": "FF77 FF80 2501 2501 2501 FF08 FF9F 2200 FF9F FF09 2501 FF08 3000 FF9F 2200 FF09 2501 FF08 3000 FF9F FF09 2501 FF08 3000 FF09 2501 FF08 FF9F 3000 FF09 2501 FF08 2200 FF9F 3000 FF09 2501 FF08 FF9F 2200 FF9F FF09 2501 2501 2501 0021 0021 0021 0021 0021",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
+          "line": 266,
+          "start": 0,
+          "end": 50,
+          "kind": "construction"
+        }
+      ]
+    },
+    {
+      "glyph": "ｷﾀ━━━ヽ(∀ﾟ )人(ﾟ∀ﾟ)人( ﾟ∀)人(∀ﾟ )人(ﾟ∀ﾟ)人( ﾟ∀)ﾉ━━━ !!!",
+      "codepoints": "FF77 FF80 2501 2501 2501 30FD 0028 2200 FF9F 0020 0029 4EBA 0028 FF9F 2200 FF9F 0029 4EBA 0028 0020 FF9F 2200 0029 4EBA 0028 2200 FF9F 0020 0029 4EBA 0028 FF9F 2200 FF9F 0029 4EBA 0028 0020 FF9F 2200 0029 FF89 2501 2501 2501 0020 0021 0021 0021",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
+          "line": 272,
+          "start": 0,
+          "end": 49,
+          "kind": "construction"
+        }
+      ]
+    },
+    {
+      "glyph": "すみません(´・ω・`)",
+      "codepoints": "3059 307F 307E 305B 3093 0028 00B4 30FB 03C9 30FB 0060 0029",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
+          "line": 299,
+          "start": 0,
+          "end": 12,
+          "kind": "construction"
+        }
+      ]
+    },
+    {
+      "glyph": "ごめんなさい(^_^)",
+      "codepoints": "3054 3081 3093 306A 3055 3044 0028 005E 005F 005E 0029",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [
+        "caret-smile"
+      ],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
+          "line": 310,
+          "start": 0,
+          "end": 11,
+          "kind": "construction"
+        }
+      ]
+    },
+    {
+      "glyph": "ごめんなさい(;_;)",
+      "codepoints": "3054 3081 3093 306A 3055 3044 0028 003B 005F 003B 0029",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
+          "line": 311,
+          "start": 0,
+          "end": 11,
+          "kind": "construction"
+        }
+      ]
+    },
+    {
+      "glyph": "ごめんなさいm(_ _)m",
+      "codepoints": "3054 3081 3093 306A 3055 3044 006D 0028 005F 0020 005F 0029 006D",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
+          "line": 312,
+          "start": 0,
+          "end": 13,
+          "kind": "construction"
+        }
+      ]
+    },
+    {
+      "glyph": "ｳﾜｰﾝ(ﾉ;ω;)ﾉ ┫:･'.::･┻┻:･'.::･🍦ｶﾞｯｼｬｰﾝ!!",
+      "codepoints": "FF73 FF9C FF70 FF9D 0028 FF89 003B 03C9 003B 0029 FF89 0020 252B 003A FF65 0027 002E 003A 003A FF65 253B 253B 003A FF65 0027 002E 003A 003A FF65 1F366 FF76 FF9E FF6F FF7C FF6C FF70 FF9D 0021 0021",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
+          "line": 342,
+          "start": 0,
+          "end": 39,
+          "kind": "construction"
+        }
+      ]
+    },
+    {
+      "glyph": "(ﾟﾚ゜)",
+      "codepoints": "0028 FF9F FF9A 309C 0029",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
+          "line": 355,
+          "start": 4,
+          "end": 9,
+          "kind": "face"
+        }
+      ]
+    },
+    {
+      "glyph": "(･_･)",
+      "codepoints": "0028 FF65 005F FF65 0029",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
+          "line": 356,
+          "start": 6,
+          "end": 11,
+          "kind": "face"
+        }
+      ]
+    },
+    {
+      "glyph": "(´Д｀)",
+      "codepoints": "0028 00B4 0414 FF40 0029",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
+          "line": 357,
+          "start": 5,
+          "end": 10,
+          "kind": "face"
+        }
+      ]
+    },
+    {
+      "glyph": "(´∀｀)",
+      "codepoints": "0028 00B4 2200 FF40 0029",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
+          "line": 358,
+          "start": 5,
+          "end": 10,
+          "kind": "face"
+        }
+      ]
+    },
+    {
+      "glyph": "(｀д´)",
+      "codepoints": "0028 FF40 0434 00B4 0029",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
+          "line": 359,
+          "start": 5,
+          "end": 10,
+          "kind": "face"
+        }
+      ]
+    },
+    {
+      "glyph": "(´д｀･)",
+      "codepoints": "0028 00B4 0434 FF40 FF65 0029",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
+          "line": 360,
+          "start": 4,
+          "end": 10,
+          "kind": "face"
+        }
+      ]
+    },
+    {
+      "glyph": "(｀ヽ´)",
+      "codepoints": "0028 FF40 30FD 00B4 0029",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
+          "line": 361,
+          "start": 5,
+          "end": 10,
+          "kind": "face"
+        }
+      ]
+    },
+    {
+      "glyph": "はい(´Д｀)人(･_･)人(ﾟﾚﾟ )！！！",
+      "codepoints": "306F 3044 0028 00B4 0414 FF40 0029 4EBA 0028 FF65 005F FF65 0029 4EBA 0028 FF9F FF9A FF9F 0020 0029 FF01 FF01 FF01",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
+          "line": 365,
+          "start": 0,
+          "end": 23,
+          "kind": "construction"
+        }
+      ]
+    },
+    {
+      "glyph": "ﾉﾘ*´ｰ´ﾘ",
+      "codepoints": "FF89 FF98 002A 00B4 FF70 00B4 FF98",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
+          "line": 371,
+          "start": 84,
+          "end": 91,
+          "kind": "substring"
+        }
+      ]
+    },
+    {
+      "glyph": "(΄◉◞౪◟◉｀)",
+      "codepoints": "0028 0384 25C9 25DE 0C6A 25DF 25C9 FF40 0029",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
+          "line": 372,
+          "start": 36,
+          "end": 45,
+          "kind": "substring"
+        }
+      ]
+    },
+    {
+      "glyph": "(c\" ತ,_ತ)",
+      "codepoints": "0028 0063 0022 00A0 0CA4 002C 005F 0CA4 0029",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
+          "line": 377,
+          "start": 14,
+          "end": 23,
+          "kind": "substring"
+        }
+      ]
+    },
+    {
+      "glyph": "( .ˬ. )",
+      "codepoints": "0028 0020 002E 02EC 002E 0020 0029",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
+          "line": 388,
+          "start": 0,
+          "end": 7,
+          "kind": "face"
+        }
+      ]
+    },
+    {
+      "glyph": "(՞ . .՞)ﾉﾞ",
+      "codepoints": "0028 055E 0020 002E 0020 002E 055E 0029 FF89 FF9E",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
+          "line": 389,
+          "start": 0,
+          "end": 10,
+          "kind": "face"
+        }
+      ]
+    },
+    {
+      "glyph": "(  . .)\"",
+      "codepoints": "0028 0020 0020 002E 0020 002E 0029 0022",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
+          "line": 390,
+          "start": 0,
+          "end": 8,
+          "kind": "face"
+        }
+      ]
+    },
+    {
+      "glyph": "^.ˬ.^",
+      "codepoints": "005E 002E 02EC 002E 005E",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
+          "line": 391,
+          "start": 0,
+          "end": 5,
+          "kind": "face"
+        }
+      ]
+    },
+    {
+      "glyph": "(  ･᷅-･᷄ )",
+      "codepoints": "0028 0020 0020 FF65 1DC5 002D FF65 1DC4 0020 0029",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
+          "line": 397,
+          "start": 0,
+          "end": 10,
+          "kind": "face"
+        }
+      ]
+    },
+    {
+      "glyph": "⌒ ͜ ⌒",
+      "codepoints": "2312 0020 035C 0020 2312",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
+          "line": 398,
+          "start": 0,
+          "end": 5,
+          "kind": "face"
+        }
+      ]
+    },
+    {
+      "glyph": "(>ᴗ<)",
+      "codepoints": "0028 003E 1D17 003C 0029",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
+          "line": 399,
+          "start": 0,
+          "end": 5,
+          "kind": "face"
+        }
+      ]
+    },
+    {
+      "glyph": "(т т)",
+      "codepoints": "0028 0442 0020 0442 0029",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
+          "line": 400,
+          "start": 0,
+          "end": 5,
+          "kind": "face"
+        }
+      ]
+    },
+    {
+      "glyph": "ฅ( •ω• ฅ)ｶﾞｵ-♡",
+      "codepoints": "0E05 0028 0020 2022 03C9 2022 0020 0E05 0029 FF76 FF9E FF75 002D 2661",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
+          "line": 401,
+          "start": 0,
+          "end": 14,
+          "kind": "construction"
+        }
+      ]
+    },
+    {
+      "glyph": "(՞- -՞)ᶻᶻᶻ",
+      "codepoints": "0028 055E 002D 0020 002D 055E 0029 1DBB 1DBB 1DBB",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
+          "line": 402,
+          "start": 0,
+          "end": 10,
+          "kind": "construction"
+        }
+      ]
+    },
+    {
+      "glyph": "( ´∀｀)人(´∀｀ )",
+      "codepoints": "0028 0020 00B4 2200 FF40 0029 4EBA 0028 00B4 2200 FF40 0020 0029",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
+          "line": 408,
+          "start": 18,
+          "end": 31,
+          "kind": "substring"
+        }
+      ]
+    },
+    {
+      "glyph": "(・ω・)",
+      "codepoints": "0028 30FB 03C9 30FB 0029",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
+          "line": 413,
+          "start": 0,
+          "end": 5,
+          "kind": "face"
+        },
+        {
+          "path": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
+          "line": 453,
+          "start": 16,
+          "end": 21,
+          "kind": "substring"
+        }
+      ]
+    },
+    {
+      "glyph": "(///´ω｀)",
+      "codepoints": "0028 002F 002F 002F 00B4 03C9 FF40 0029",
+      "exact_entry_ids": [],
+      "contained_entry_ids": [],
+      "occurrences": [
+        {
+          "path": "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md",
+          "line": 415,
+          "start": 0,
+          "end": 8,
+          "kind": "face"
+        }
+      ]
+    }
+  ]
+}
