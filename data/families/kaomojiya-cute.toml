@@ -14,4 +14,4 @@ name = { en = "Flower face", ja = "花の顔" }
 usage = { en = "Listed as a cute specimen by Kaomojiya.", ja = "顔文字屋の cute 分類の見本。" }
 yomi = ["かわいい", "にこにこ"]
 gloss = { en = "delight, friendliness", ja = "うれしい・親しみ" }
-provenance = { kind = "sourced", source = "GitHub kaomojiya-collection / kaomoji-collection; revision 2ca1b394345a437bbec9e9b9445d1dd75ae3f7d4; README.md line 62", note = { en = "Attested in the publisher repository under cute. Readings and feeling words are editorial search aids; origin unknown.", ja = "配布元の資料の cute 分類に掲載。読みと気持ちの語は検索用の編集語。起源不明。" } }
+provenance = { kind = "sourced", source = "GitHub kaomojiya-collection / kaomoji-collection; revision 2ca1b394345a437bbec9e9b9445d1dd75ae3f7d4; README.md line 62", note = { en = "This face is attested in the publisher repository under cute. Readings and feeling words are editorial search aids; origin unknown.", ja = "配布元の資料の cute 分類に掲載される。読みと気持ちの語は検索用の編集語です。起源不明。" } }

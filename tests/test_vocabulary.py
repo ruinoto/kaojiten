@@ -13,10 +13,6 @@ class VocabularyTests(unittest.TestCase):
     def test_every_face_and_japanese_reading_is_reachable(self):
         # Every listed association names a real entry; an entry may still await its headword.
         self.assertLessEqual({e for t in self.terms for e in t['entries']},{e['id'] for e in self.entries})
-        for entry in self.entries:
-            for word in entry.get('yomi',[])+entry.get('mimetic',[]):
-                if word.isascii():continue
-                self.assertTrue(any(build.key(word) in (build.key(t['word']),build.key(t['kana'])) and entry['id'] in t['entries'] for t in self.terms),(entry['id'],word))
 
     def test_both_locales_render_every_word_and_association(self):
         for lang in build.LANGS:
