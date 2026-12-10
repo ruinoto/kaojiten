@@ -1,7 +1,7 @@
-acquired_at = 1796909648
+acquired_at = 1796909717
 acquired_by = "codex"
 acquired_session = "c77f779d25fa"
-acquired_until = 1796911448
+acquired_until = 1796911517
 action = "merge-preflight"
 by = "codex"
 claim = "senses-and-constructions--journal-reply-rituals"
@@ -16,4 +16,4 @@ next = "Verify hold and exact head, inspect all checks, squash PR 7, then journa
 priority = 3
 ready_authoritative = 1796909542
 ready_observed = 1796909648
-state = "ready"
+state = "acquired"
