@@ -5,7 +5,7 @@
  const t=k=>data.ui[k][lang];const entries=new Map(data.entries.map(e=>[e.id,e]));
  const rows=[...document.querySelectorAll('.dictionary .entry')];
  const form=document.querySelector('.filters');const fields=['q','gesture','effect','intensity','provenance'];
- const fold=v=>Array.from(v.normalize('NFKC'),c=>data.fold[c]||c.toLowerCase()).join('');
+ const fold=v=>Array.from(v.normalize('NFKC'),c=>c>='ァ'&&c<='ヶ'?String.fromCodePoint(c.codePointAt(0)-0x60):data.fold[c]||c.toLowerCase()).join('');
  const grams=v=>{const a=Array.from(fold(v));return new Set(a.flatMap((_,i)=>[2,3].filter(n=>i+n<=a.length).map(n=>a.slice(i,i+n).join(''))));};
  const score=(a,b)=>{const x=grams(a),y=grams(b);return [...x].filter(g=>y.has(g)).length/Math.max(1,new Set([...x,...y]).size);};
  function switches(){document.querySelectorAll('[data-language]').forEach(a=>{a.search=location.search;a.hash=location.hash;});}

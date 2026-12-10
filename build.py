@@ -13,7 +13,8 @@ def read(path): return tomllib.loads(path.read_text())
 def paired(value):
  assert isinstance(value,dict) and set(value)==set(LANGS), f'Expected bilingual pair: {value}'
  assert all(isinstance(s,str) and s.strip() for s in value.values()), f'Empty translation: {value}'
-def key(s):return unicodedata.normalize('NFKC',s).casefold()
+def key(s):
+ return ''.join(chr(ord(c)-0x60) if 'ァ'<=c<='ヶ' else c for c in unicodedata.normalize('NFKC',s).casefold())
 def load():
  ui=read(ROOT/'data/ui.toml'); tags=read(ROOT/'data/tags.toml')
  for v in ui.values(): paired(v)
@@ -27,7 +28,7 @@ def load():
   for field in ('name','note','short'): paired(f[field])
   assert f['base']
   for e in f['entry']:
-   assert set(e)<= {'id','glyph','codepoints','gesture','effect','intensity','name','usage','provenance','compose','performance','sense'}
+   assert set(e)<= {'id','glyph','codepoints','gesture','effect','intensity','name','usage','provenance','compose','performance','sense','yomi','mimetic','gloss'}
    assert re.fullmatch('[a-z0-9-]+',e['id']) and e['id'] not in ids
    ids.add(e['id'])
    for field in ('name','usage'): paired(e[field])
@@ -44,12 +45,22 @@ def load():
    terms=[g,*e['name'].values(),*e['usage'].values(),e['gesture'],e['effect']]
    for group in ('gesture','effect'): terms.extend(tags[group][e[group]].values())
    if 'intensity' in e:terms.extend(tags['intensity'][str(e['intensity'])].values())
+   for field in ('yomi','mimetic'):
+    if field in e:
+     values=e[field]
+     assert isinstance(values,list) and values and all(isinstance(v,str) and v.strip() for v in values)
+     terms.extend(values)
+   if 'gloss' in e:paired(e['gloss']);terms.extend(e['gloss'].values())
+   for sense in e.get('sense',[]):terms.extend(sense['gloss'].values())
    e['search']=key(' '.join(terms))
   families.append(f)
  assert families
  effects=read(ROOT/'data/effects.toml'); performances=read(ROOT/'data/performances.toml')
  prepare(families,effects,performances,paired)
- reference.validate([e for f in families for e in f['entry']],load_examples(),paired)
+ entries={e['id']:e for f in families for e in f['entry']};examples=load_examples()
+ reference.validate(list(entries.values()),examples,paired)
+ for example in examples:
+  for row in example['row']:entries[row['entry']]['search']+=' '+key(' '.join(row['reading'].values()))
  for effect in effects.values():
   assert not any(ord(c) in DIRECTION or unicodedata.category(c) in ('Cc','Cf') for c in effect['glyph'])
  return ui,tags,families

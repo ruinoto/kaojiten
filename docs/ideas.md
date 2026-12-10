@@ -14,3 +14,4 @@ Progression: captured → mechanism → skill → shipped. A shipped item includ
 | Reference-work copy | shipped | Paired dictionary wording + copy lint policy | [Localise](../.agents/skills/kaojiten-localise/SKILL.md) | [Copy lint](../tests/test_reference.py) |
 | Fixed-sentence sense comparison | shipped | Entry senses, attributed claims and example rows | [Examples](../.agents/skills/kaojiten-add-example/SKILL.md) | [Reference model](../tests/test_reference.py) |
 | Hyperdense single-page dictionary | shipped | Anchored expandable rows + effect/intensity matrix + counted facets | [Design](../.agents/skills/kaojiten-design/SKILL.md) | [Browser](../tests/browser.cjs) |
+| Find by reading, mimetic word and gloss | mechanism | Explicit lookup vocabulary, sense glosses and example readings; kana-folded keys | [Design](../.agents/skills/kaojiten-design/SKILL.md) | [Query corpus](../tests/search-queries.json) |

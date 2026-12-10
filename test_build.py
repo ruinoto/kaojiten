@@ -13,6 +13,38 @@ class BuildTests(unittest.TestCase):
   expected=[base,base+'彡✧',base+'≡✦',base+' \u0311\u0311✧',base+' ˎˊ˗','˗ˏˋ '+base+' ˎˊ˗',base+' \u0311\u0311 ｸﾞｯ',base+' ﾖｼｯ']
   self.assertEqual([e['glyph'] for e in fs[0]['entry']],expected)
   self.assertTrue(all(build.key(e['glyph']) in e['search'] for f in fs for e in f['entry']))
+ def test_search_queries(self):
+  entries=[e for f in build.load()[2] for e in f['entry']]
+  for case in json.loads((ROOT/'tests/search-queries.json').read_text()):
+   with self.subTest(query=case['q']):
+    matches={e['id'] for e in entries if build.key(case['q'].strip()) in e['search']}
+    self.assertTrue(set(case['expected'])<=matches)
+    self.assertFalse(set(case.get('excluded',[]))&matches)
+    if case.get('empty'):self.assertFalse(matches)
+ def test_search_example_reading_and_unverified_claim(self):
+  examples=build.load_examples();row=examples[0]['row'][0]
+  row['reading']={'en':'unique example lookup','ja':'独自の読み'}
+  with patch.object(build,'load_examples',return_value=examples):
+   entries={e['id']:e for f in build.load()[2] for e in f['entry']}
+   self.assertIn('unique example lookup',entries[row['entry']]['search'])
+  original=build.read
+  def changed(path):
+   data=original(path)
+   if path.name=='caret-smile.toml':
+    claim=data['entry'][0]['sense'][1]['claim'][0]
+    claim['status']='unverified';claim['text']['en']='unpublished lookup sentinel'
+   return data
+  with patch.object(build,'read',side_effect=changed):
+   self.assertTrue(all('unpublished lookup sentinel' not in e['search'] for f in build.load()[2] for e in f['entry']))
+ def test_lookup_validation(self):
+  original=build.read
+  for field,value in [('yomi','word'),('mimetic',['']),('gloss',{'en':'excited'})]:
+   def changed(path):
+    data=original(path)
+    if path.name=='gattsu-pose.toml':data['entry'][0][field]=value
+    return data
+   with patch.object(build,'read',side_effect=changed):
+    with self.assertRaises(AssertionError):build.load()
  def test_reject_invalid(self):
   _,_,fs=build.load();effects=build.read(ROOT/'data/effects.toml');ps=build.read(ROOT/'data/performances.toml')
   for mutation in ('lock','compose','part','performance','boundary','timing'):
