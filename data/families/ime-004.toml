@@ -1,0 +1,17 @@
+id = "ime-004"
+name = { en = "Grateful wave", ja = "顔文字「ありがとう」" }
+short = { en = "Grateful wave", ja = "顔文字「ありがとう」" }
+note = { en = "A candidate from tiwanari’s Japanese IME dictionary.", ja = "tiwanariの日本語IME辞書にある候補。" }
+base = "(*ゝω・)ﾉ ｱﾘｶﾞ㌧♪"
+
+[[entry]]
+id = "ime-004"
+glyph = "(*ゝω・)ﾉ ｱﾘｶﾞ㌧♪"
+codepoints = "0028 002A 309D 03C9 30FB 0029 FF89 0020 FF71 FF98 FF76 FF9E 3327 266A"
+yomi = ["@ありがとう", "ありがとう"]
+gloss = { en = "grateful", ja = "ありがとう" }
+gesture = "response"
+effect = "plain"
+name = { en = "Grateful wave", ja = "顔文字「ありがとう」" }
+usage = { en = "Listed under @ありがとう in the source dictionary.", ja = "出典辞書では「@ありがとう」の候補。" }
+provenance = { kind = "sourced", source = "tiwanari/emoticon 3df8debd54ea source.txt:4", note = { en = "Exact IME candidate; feeling gloss and unprefixed reading are editorial aids. Origin unknown.", ja = "IMEの候補を原文どおり掲載しています。感情語と接頭辞なしの読みは検索用の編集情報です。起源は不明です。" } }

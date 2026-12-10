@@ -1,0 +1,17 @@
+id = "ime-125"
+name = { en = "Peeking omega", ja = "顔文字「のぞく」" }
+short = { en = "Peeking omega", ja = "顔文字「のぞく」" }
+note = { en = "A candidate from tiwanari’s Japanese IME dictionary.", ja = "tiwanariの日本語IME辞書にある候補。" }
+base = "|ω･`)"
+
+[[entry]]
+id = "ime-125"
+glyph = "|ω･`)"
+codepoints = "007C 03C9 FF65 0060 0029"
+yomi = ["@のぞく", "のぞく"]
+gloss = { en = "curious", ja = "きになる" }
+gesture = "response"
+effect = "plain"
+name = { en = "Peeking omega", ja = "顔文字「のぞく」" }
+usage = { en = "Listed under @のぞく in the source dictionary.", ja = "出典辞書では「@のぞく」の候補。" }
+provenance = { kind = "sourced", source = "tiwanari/emoticon 3df8debd54ea source.txt:125", note = { en = "Exact IME candidate; feeling gloss and unprefixed reading are editorial aids. Origin unknown.", ja = "IMEの候補を原文どおり掲載しています。感情語と接頭辞なしの読みは検索用の編集情報です。起源は不明です。" } }

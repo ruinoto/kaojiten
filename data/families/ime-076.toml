@@ -1,0 +1,17 @@
+id = "ime-076"
+name = { en = "Drooping brows", ja = "顔文字「しゅん」" }
+short = { en = "Drooping brows", ja = "顔文字「しゅん」" }
+note = { en = "A candidate from tiwanari’s Japanese IME dictionary.", ja = "tiwanariの日本語IME辞書にある候補。" }
+base = "(٥﹏٥` )"
+
+[[entry]]
+id = "ime-076"
+glyph = "(٥﹏٥` )"
+codepoints = "0028 0665 FE4F 0665 0060 0020 0029"
+yomi = ["@しゅん", "しゅん"]
+gloss = { en = "downcast", ja = "しょんぼり" }
+gesture = "response"
+effect = "plain"
+name = { en = "Drooping brows", ja = "顔文字「しゅん」" }
+usage = { en = "Listed under @しゅん in the source dictionary.", ja = "出典辞書では「@しゅん」の候補。" }
+provenance = { kind = "sourced", source = "tiwanari/emoticon 3df8debd54ea source.txt:76", note = { en = "Exact IME candidate; feeling gloss and unprefixed reading are editorial aids. Origin unknown.", ja = "IMEの候補を原文どおり掲載しています。感情語と接頭辞なしの読みは検索用の編集情報です。起源は不明です。" } }
