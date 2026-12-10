@@ -1,0 +1,99 @@
+{
+  "source_commit": "4d80f25decc032b6810bf6886ecccf7a4775d5c2",
+  "upstream_commit": "1179807583d55291a13604e30b6affd988d08bb4",
+  "fonttools_version": "4.61.1",
+  "fixture": "(^_;)｀",
+  "license_sha256": "e753d7155d53c747d037a445e584c8ecfca6dd79846db610417e282a736b28bc",
+  "fonts": {
+    "vendored_udgothic": {
+      "sha256": "709fcd41e3209fb765da750472f55ccdf925653e9fa7e1eb007cb65c8f749c75",
+      "bytes": 4667376,
+      "family": [
+        "BIZ UDGothic",
+        "BIZ UDゴシック"
+      ],
+      "postscript": [
+        "BIZUDGothic-Regular"
+      ],
+      "units_per_em": 2048,
+      "fixture_advances_units": [
+        1024,
+        1024,
+        1024,
+        1024,
+        1024,
+        2048
+      ],
+      "fixture_advances_at_16px_unshaped": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        16.0
+      ],
+      "required_codepoint_count": 27,
+      "missing_required_codepoints": []
+    },
+    "shipped_udgothic": {
+      "sha256": "eb0001771b010b91cf7d192e3ddc6676e4e5dd658370c91ae302017fa1b15ec6",
+      "bytes": 8240,
+      "family": [
+        "BIZ UDGothic",
+        "BIZ UDゴシック"
+      ],
+      "postscript": [
+        "BIZUDGothic-Regular"
+      ],
+      "units_per_em": 2048,
+      "fixture_advances_units": [
+        1024,
+        1024,
+        1024,
+        1024,
+        1024,
+        2048
+      ],
+      "fixture_advances_at_16px_unshaped": [
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        16.0
+      ],
+      "required_codepoint_count": 27,
+      "missing_required_codepoints": []
+    },
+    "candidate_udpgothic": {
+      "sha256": "258d7156c165f2ff774b6efee637c22c3b950de0d8a10e501137061bc8085d01",
+      "bytes": 4669688,
+      "family": [
+        "BIZ UDPGothic",
+        "BIZ UDPゴシック"
+      ],
+      "postscript": [
+        "BIZUDPGothic-Regular"
+      ],
+      "units_per_em": 2048,
+      "fixture_advances_units": [
+        1004,
+        1024,
+        625,
+        635,
+        1004,
+        1024
+      ],
+      "fixture_advances_at_16px_unshaped": [
+        7.84375,
+        8.0,
+        4.8828125,
+        4.9609375,
+        7.84375,
+        8.0
+      ],
+      "required_codepoint_count": 27,
+      "missing_required_codepoints": []
+    }
+  }
+}
