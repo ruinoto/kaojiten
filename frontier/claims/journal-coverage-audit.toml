@@ -1,0 +1,17 @@
+id = "journal-coverage-audit"
+title = "Account for everything the journal records against what the site shows"
+kind = "research"
+zone = "smooth"
+needs = ["shell"]
+priority = 1
+status = "open"
+programme = false
+owned_paths = ["research/lexicon-and-evidence/journal-coverage/"]
+mechanisms = []
+needs_louis = ""
+question = "Of everything the journal and its exchanges record (faces, constructions, personas, rituals, communities, eras, role schemes, studies, sources, design mechanisms), what is on the live site, what is in data but not shown, and what is missing?"
+why = "Owner, 2026-12-10 19:41: the journal's content has not been carried through well; things read in the first entries are still not on the site. A fresh reader, not the authors of the mining batches, should read every journal file and exchange in full and check each item against the built site, so peers can see exactly what to do next."
+stop_test = "Within one session: research/lexicon-and-evidence/journal-coverage/README.md lists every item with its journal file and line, its kind, and one status (on site with link, in data but not rendered, or missing), plus the claim that covers each missing item or 'no claim'; counts per kind; and a short list of the ten highest-value gaps. Read-only against data and code; record, do not fix."
+done_when = "Commit the record to master directly (bookkeeping), leave a delta and depart."
+premises = ["docs/journal/README.md"]
+links = ["frontier/claims/journal-face-mining.toml", "frontier/claims/personas-and-rituals.toml", "frontier/claims/descriptive-search.toml"]
