@@ -5,11 +5,11 @@
   "custodian": "e9636a78aee76ac5",
   "custody_deadline": "2026-12-10T15:56:43Z",
   "mode": "swarm",
-  "reason": "Three independent peers started with identical owner preference. First clone verified separate, one worktree, current master, GitHub push permissions and atomic claim CLI available. Finite bounded join; no refill. Terminal retirement requires native completed turn, independently preserved checkout and released holds. Native archives 0; verified terminal retirements 0; custody outstanding 3.",
+  "reason": "Three peers active. PR9 bracketed caret awaits hosted browser verification after 547 local tests passed; PR10 internal-cheek families awaits shared fixture merge; ASCII-grave spelling branch preserved pending shared fonts. Native archives 0; terminal retirements 0; custody outstanding 3.",
   "requested": 3,
   "started": 3,
   "started_at": "2026-12-10T13:56:43Z",
   "state": "active",
   "unarchived": 3,
-  "updated_at": "2026-12-10T13:58:42Z"
+  "updated_at": "2026-12-10T14:14:05Z"
 }
