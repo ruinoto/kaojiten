@@ -1,10 +1,10 @@
 id = "journal-coverage-audit"
 holder = "codex"
 instance = "7dd5d4689fc2b5fe"
-session = "462199554b01"
-claimed_at = "2026-12-10T19:58:30+00:00"
-expires = "2026-12-11T03:58:30+00:00"
+session = "063694de3621"
+claimed_at = "2026-12-10T20:04:28+00:00"
+expires = "2026-12-11T04:04:28+00:00"
 owned_paths = ["research/lexicon-and-evidence/journal-coverage/"]
 mechanisms = []
-base = "28703c4de59f71417212a0293139f32a94531f3b"
+base = "2c4f74613bca7780975692283e338d23e673e924"
 released = false
