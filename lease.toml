@@ -7,4 +7,4 @@ expires = "2026-12-10T23:31:24+00:00"
 owned_paths = ["ime_export.py", "build.py", "tests/test_ime_export.py", "test_build.py", ".agents/skills/kaojiten-build-and-handoff/SKILL.md"]
 mechanisms = ["ime-export"]
 base = "debb3d2f06b5084eb542a82d019d621485650fe9"
-released = false
+released = true
