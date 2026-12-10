@@ -1,0 +1,30 @@
+# Editorial retrieval aids, not attestations of a face's use or origin.
+[[concept]]
+id = "happy"
+label = { en = "Happy", ja = "うれしい" }
+aliases = [{ en = "glad", ja = "やった" }, { en = "excited", ja = "わくわく" }]
+families = ["gattsu-pose", "bracketed-caret-smile", "caret-smile", "smile-eyes"]
+
+[[concept]]
+id = "sad"
+label = { en = "Sad", ja = "かなしい" }
+aliases = [{ en = "downcast", ja = "しょんぼり" }, { en = "disappointed", ja = "落胆" }]
+families = ["downcast"]
+
+[[concept]]
+id = "sorry"
+label = { en = "Sorry", ja = "気まずい" }
+aliases = [{ en = "apologetic", ja = "あやまり" }, { en = "awkward", ja = "やや気まずい" }]
+families = ["sweat-smile"]
+
+[[concept]]
+id = "tired"
+label = { en = "Tired", ja = "つかれた" }
+aliases = [{ en = "rest", ja = "休息" }, { en = "sleepy", ja = "休み" }]
+families = ["small-pause", "closed-eyes"]
+
+# Kept explicit rather than attaching a concept to an unrelated face.
+[[gap]]
+id = "embarrassed"
+label = { en = "Embarrassed", ja = "はずかしい" }
+reason = { en = "No face assigned yet.", ja = "顔文字なし。" }
