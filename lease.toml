@@ -1,0 +1,10 @@
+id = "reference-copy"
+holder = "codex"
+instance = "663c139b49b54dad"
+session = "730e10357db5"
+claimed_at = "2026-12-10T13:14:37+00:00"
+expires = "2026-12-10T21:14:37+00:00"
+owned_paths = ["reference.py", "copy_lint.py", "font_assets.py", ".agents/skills/", "build.py", "data/", "assets/", "tests/", "test_build.py"]
+mechanisms = ["reference-copy"]
+base = "ba3a4973bac175c7c40aab809b250ffc50d14666"
+released = false
