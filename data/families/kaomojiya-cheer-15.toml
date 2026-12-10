@@ -14,4 +14,4 @@ name = { en = "Raised-arm celebration 15", ja = "万歳 15" }
 usage = { en = "Listed in the source’s banzai category.", ja = "出典のbanzai分類に掲載。" }
 yomi = ["ばんざい", "うれしい"]
 gloss = { en = "happy", ja = "うれしい" }
-provenance = { kind = "sourced", source = "kaomoji-collection 2ca1b394 / categories/banzai.json / line 16", note = { en = "Attested in the publisher’s category file. Readings and feeling words are editorial search aids; origin unknown.", ja = "公開元の分類ファイルに掲載。読みと気持ちの語は検索用の編集情報。起源不明。" } }
+provenance = { kind = "sourced", source = "kaomoji-collection 2ca1b394 / categories/banzai.json / line 16", note = { en = "Attested in the publisher’s category file. Readings and feeling words are editorial search aids; origin unknown.", ja = "公開元の分類ファイルに掲載されています。読みと気持ちの語は検索用の編集情報です。起源は不明です。" } }

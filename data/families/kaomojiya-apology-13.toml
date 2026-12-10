@@ -14,4 +14,4 @@ name = { en = "Apology 13", ja = "あやまり 13" }
 usage = { en = "Listed in the source’s ayamaru category.", ja = "出典のayamaru分類に掲載。" }
 yomi = ["あやまる", "ごめんなさい"]
 gloss = { en = "sorry", ja = "申し訳ない" }
-provenance = { kind = "sourced", source = "kaomoji-collection 2ca1b394 / categories/ayamaru.json / line 14", note = { en = "Attested in the publisher’s category file. Readings and feeling words are editorial search aids; origin unknown.", ja = "公開元の分類ファイルに掲載。読みと気持ちの語は検索用の編集情報。起源不明。" } }
+provenance = { kind = "sourced", source = "kaomoji-collection 2ca1b394 / categories/ayamaru.json / line 14", note = { en = "Attested in the publisher’s category file. Readings and feeling words are editorial search aids; origin unknown.", ja = "公開元の分類ファイルに掲載されています。読みと気持ちの語は検索用の編集情報です。起源は不明です。" } }

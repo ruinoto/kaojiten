@@ -14,4 +14,4 @@ name = { en = "Flustered face 16", ja = "あせあせ 16" }
 usage = { en = "Listed in the source’s asease category.", ja = "出典のasease分類に掲載。" }
 yomi = ["あせあせ", "あせる"]
 gloss = { en = "flustered", ja = "あせる" }
-provenance = { kind = "sourced", source = "kaomoji-collection 2ca1b394 / categories/asease.json / line 17", note = { en = "Attested in the publisher’s category file. Readings and feeling words are editorial search aids; origin unknown.", ja = "公開元の分類ファイルに掲載。読みと気持ちの語は検索用の編集情報。起源不明。" } }
+provenance = { kind = "sourced", source = "kaomoji-collection 2ca1b394 / categories/asease.json / line 17", note = { en = "Attested in the publisher’s category file. Readings and feeling words are editorial search aids; origin unknown.", ja = "公開元の分類ファイルに掲載されています。読みと気持ちの語は検索用の編集情報です。起源は不明です。" } }
