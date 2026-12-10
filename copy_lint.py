@@ -23,7 +23,9 @@ def check(text,lang,ui=False):
 def lint_data():
  def walk(value,ui):
   if isinstance(value,dict):
-   if set(value)=={'en','ja'}:
+   if set(value)&{'en','ja'}:
+    assert set(value)=={'en','ja'},f'Expected bilingual pair: {value}'
+    assert all(isinstance(text,str) and text.strip() for text in value.values()),f'Empty or invalid translation: {value}'
     for lang,text in value.items():check(text,lang,ui)
    else:
     for v in value.values():walk(v,ui)

@@ -188,6 +188,7 @@ class Bootstrap(unittest.TestCase):
             for rel in ("frontier", "docs"):
                 shutil.copytree(REPO_ROOT / rel, work / rel,
                                 ignore=shutil.ignore_patterns("__pycache__", "STATUS.md"))
+            shutil.copy2(REPO_ROOT / "AGENTS.md", work / "AGENTS.md")
             run = lambda: subprocess.run(
                 [sys.executable, str(work / "frontier/tools/frontier.py"), "check"], cwd=str(work),
                 capture_output=True, text=True, env={**os.environ, **GIT_ENV})
