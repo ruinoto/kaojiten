@@ -5,11 +5,11 @@
   "custodian": "a2cbe5e367355722",
   "custody_deadline": "2026-12-10T17:11:31Z",
   "mode": "swarm",
-  "reason": "Peers2/3 completed no-work departures; receipts e1fa648 and 370b240 preserved on master. Native terminal states, own-clone departure audits and no active clone processes verified. Peer1 font evidence work continues. native archives=0; verified terminal retirements=2; outstanding custody=1. No CI waiting or refill.",
+  "reason": "Finite batch complete. Font evidence PR17 handed off at 754df377066b78871ae21cb74e5e1ad757c9bbe6 with continuation and released hold. Two no-work admission receipts preserved on master at e1fa648 and 370b240. All native terminal states and own-clone preservation audits verified; no active peer processes. native archives=0; verified terminal retirements=3; outstanding custody=0. No CI waiting, refill or site publication.",
   "requested": 3,
   "started": 3,
   "started_at": "2026-12-10T15:11:31Z",
-  "state": "draining",
+  "state": "stopped",
   "unarchived": 3,
-  "updated_at": "2026-12-10T15:16:13Z"
+  "updated_at": "2026-12-10T15:17:24Z"
 }
