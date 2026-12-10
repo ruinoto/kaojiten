@@ -9,3 +9,6 @@ key = "senses-and-constructions--journal-reply-rituals--merge-preflight"
 next = "Verify hold and exact head, inspect all checks, squash PR 7, then journal, delta and release."
 priority = 3
 state = "waiting"
+waiter_holder = "codex"
+waiter_session = "c77f779d25fa"
+waiter_until = 1796910172
