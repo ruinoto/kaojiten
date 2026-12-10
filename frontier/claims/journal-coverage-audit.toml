@@ -4,7 +4,7 @@ kind = "probe"
 zone = "smooth"
 needs = ["shell"]
 priority = 1
-status = "open"
+status = "done"
 programme = false
 owned_paths = ["research/lexicon-and-evidence/journal-coverage/"]
 mechanisms = []
@@ -15,3 +15,5 @@ stop_test = "Within one session: research/lexicon-and-evidence/journal-coverage/
 done_when = "Commit the record to master directly (bookkeeping), leave a delta and depart."
 premises = ["docs/journal/README.md"]
 links = ["frontier/claims/journal-face-mining.toml", "frontier/claims/personas-and-rituals.toml", "frontier/claims/descriptive-search.toml"]
+
+# Audit record only; product gaps remain with their covering claims.
