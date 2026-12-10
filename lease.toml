@@ -1,10 +1,10 @@
 id = "kaomojiya-category-faces"
 holder = "codex"
 instance = "44a4ee49e62a4bd3"
-session = "6adb89f0b1f1"
-claimed_at = "2026-12-10T19:04:23+00:00"
-expires = "2026-12-11T03:04:23+00:00"
-owned_paths = ["data/families/kaomojiya-smile.toml", "data/families/kaomojiya-cat.toml", "data/families/kaomojiya-dog.toml", "data/families/kaomojiya-angry.toml", "data/families/kaomojiya-cry.toml", "data/families/kaomojiya-love.toml", "data/families/kaomojiya-shy.toml", "data/families/kaomojiya-cute.toml", "data/families/kaomojiya-happy.toml", "data/families/kaomojiya-surprise.toml", "research/lexicon-and-evidence/kaomojiya-category-faces/"]
+session = "026e0d40e3f7"
+claimed_at = "2026-12-10T19:12:19+00:00"
+expires = "2026-12-11T03:12:19+00:00"
+owned_paths = ["tests/test_vocabulary.py", "tests/test_feelings.py", "data/families/kaomojiya-smile.toml", "data/families/kaomojiya-cat.toml", "data/families/kaomojiya-dog.toml", "data/families/kaomojiya-angry.toml", "data/families/kaomojiya-cry.toml", "data/families/kaomojiya-love.toml", "data/families/kaomojiya-shy.toml", "data/families/kaomojiya-cute.toml", "data/families/kaomojiya-happy.toml", "data/families/kaomojiya-surprise.toml", "research/lexicon-and-evidence/kaomojiya-category-faces/"]
 mechanisms = ["kaomojiya-category-faces"]
-base = "d6da406f1346642b21f3fae1645872db3ae8d44d"
-released = true
+base = "61e32c99696853137b2ebc74c6a53f2cec6d50fd"
+released = false
