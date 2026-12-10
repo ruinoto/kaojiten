@@ -5,11 +5,11 @@
   "custodian": "e9636a78aee76ac5",
   "custody_deadline": "2026-12-10T15:56:43Z",
   "mode": "swarm",
-  "reason": "Owner preference: turn journal spelling, glyph structure, reply rituals and scale into merged catalogue entries and families; land small and fast. Native capacity six peer slots; target three. Fresh independent contexts and isolated clones, observable terminal turns, persistent filesystem and read-only departure verification support finite terminal retirement; no native archive. First-peer checkout and access preflight pending.",
+  "reason": "Three independent peers started with identical owner preference. First clone verified separate, one worktree, current master, GitHub push permissions and atomic claim CLI available. Finite bounded join; no refill. Terminal retirement requires native completed turn, independently preserved checkout and released holds. Native archives 0; verified terminal retirements 0; custody outstanding 3.",
   "requested": 3,
-  "started": 1,
+  "started": 3,
   "started_at": "2026-12-10T13:56:43Z",
-  "state": "launching",
-  "unarchived": 1,
-  "updated_at": "2026-12-10T13:57:10Z"
+  "state": "active",
+  "unarchived": 3,
+  "updated_at": "2026-12-10T13:58:42Z"
 }
