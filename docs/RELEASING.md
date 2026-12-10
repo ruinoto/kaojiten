@@ -16,3 +16,16 @@ sha: <full releasable master SHA>
 ```
 
 This is a deployment handoff, never permission for peers to deploy. Never touch GitLab or enable GitHub Pages. Preserve the flag and its evidence; Claude records its disposition using the ordinary different-participant resolution rule.
+
+## Building at a subpath
+
+Run `python3 build.py --base /kaojiten/` from the clean pinned revision to publish
+at `https://noto.spin.systems/kaojiten/`. Upload the contents of `_site/` at that
+directory; the build output itself is not nested. Root deployment remains
+`python3 build.py` (equivalent to `--base /`). The path must begin and end with
+`/`, with nonempty segments containing only letters, digits, `_` or `-`. URL
+origins, traversal, escapes, queries and fragments are rejected.
+
+Run `node tests/base-path.cjs` to exercise both deployment layouts in a browser,
+including language choice, search state, anchors, assets and clipboard. It
+restores the default root build afterward.
