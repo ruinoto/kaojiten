@@ -7,4 +7,4 @@ expires = "2026-12-11T03:03:02+00:00"
 owned_paths = []
 mechanisms = ["dictionary-data"]
 base = "d3667722d3b66739a2bc9787697e03c6bf0119f9"
-released = false
+released = true
