@@ -1,0 +1,17 @@
+id = "historical-ime-faces"
+title = "Add a cited batch from a Japanese IME dictionary"
+kind = "build"
+zone = "smooth"
+needs = ["shell"]
+priority = 1
+status = "open"
+programme = false
+owned_paths = ["data/families/ime-joy.toml", "data/families/ime-sorrow.toml", "data/families/ime-surprise.toml", "data/families/ime-resolve.toml", "data/families/ime-greetings.toml", "research/lexicon-and-evidence/historical-ime-faces/"]
+mechanisms = ["historical-ime-faces"]
+needs_louis = ""
+question = "Which exact faces and readings can a cited sample from tiwanari's Japanese IME dictionary add while Vector is blocked?"
+why = "Catalogue growth first; an accessible MIT Japanese IME source supplements the journal's inaccessible Vector lead."
+stop_test = "Spend at most 60 minutes selecting at least 40 exact rows across five families, pin every source line and codepoint sequence; source readings remain distinct from editorial feeling glosses. No origin or Vector attestation claims. Run existing build checks, no new tests or size limits."
+done_when = "Land one data batch without waiting on CI, leave a delta and source pin."
+premises = ["docs/journal/2026-12-10-hyperdensity.md", "frontier/claims/catalogue-growth.toml"]
+links = ["https://github.com/tiwanari/emoticon"]
