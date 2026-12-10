@@ -11,3 +11,20 @@ description: Use when adding senses, attributed claims or fixed-sentence compari
 
 Touches: `reference.py`, `data/examples/`, `data/families/`, `build.py`, `views.py`, `tests/test_reference.py`.
 Verification: `python3 test_build.py` and `node tests/browser.cjs`.
+
+## Personas and relayed rituals (owner direction, 10 December 2026)
+
+Optional sense fields `persona`, `construction` (paired `position` and `words`),
+`expected_reply`, and ordered `turn` records describe identities in context.
+Every enriched sense carries `standing` (`primary-verified` or `relayed-unverified`)
+and `provenance` with paired `source` and an exact source `locator` URL.
+Publish relayed senses with their visible standing and journal provenance; do not
+upgrade a relay into primary verification. This supersedes the verified-only
+rule above for these explicitly labelled senses. Existing attributed claim
+records retain their separate publication policy.
+
+Turns preserve `speaker`, exact `text`, its `codepoints`, paired `translation`,
+and an optional `entry` reference. A faceless reply needs no entry; repeated
+speaker IDs preserve a returning speaker. Build search from both locales of the
+sense fields and turn text. Keep original entry clipboard strings unchanged.
+No added tests or catalogue-size limits for this owner-directed contribution.

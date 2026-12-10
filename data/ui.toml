@@ -59,3 +59,12 @@
 
 "fold_families" = { "en" = "Fold families", "ja" = "ファミリー表示" }
 "unfold_families" = { "en" = "Unfold families", "ja" = "一覧表示" }
+
+"primary-verified" = { en = "Primary source verified", ja = "一次資料で確認済み" }
+"relayed-unverified" = { en = "Relayed · unverified", ja = "伝聞・未検証" }
+"persona" = { en = "Persona", ja = "人格・人物" }
+"expected_reply" = { en = "Expected reply", ja = "期待される返答" }
+"position" = { en = "Position", ja = "位置" }
+"accompanying_words" = { en = "Accompanying words", ja = "添えられた言葉" }
+"reply_ritual" = { en = "Reply ritual", ja = "返答のお約束" }
+"speaker" = { en = "Speaker", ja = "話者" }

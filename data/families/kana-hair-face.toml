@@ -15,3 +15,12 @@ gloss = { en = "Response", ja = "応答" }
 name = { en = "Kana-framed face", ja = "仮名で囲んだ顔" }
 usage = { en = "A journal specimen; the reading is an editorial lookup label.", ja = "日誌に記録された表記で、読みは編集上の検索語である。" }
 provenance = { kind = "sourced", source = "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md:371", note = { en = "Transcribed from the journal; origin and reported community use are unverified.", ja = "日誌から転記した表記で、起源および記載された共同体での使用は未検証である。" } }
+
+[[entry.sense]]
+id = "seasonal-fandom-scenes"
+gloss = { en = "Seasonal miniature theatre", ja = "季節のミニチュア劇" }
+note = { en = "The exchange names 鞘師ヲタのお遊びの世界 and reports Morning Musume fans building seasonal scenes around this face. It does not reproduce a scene or explicitly identify the represented person.", ja = "対話は「鞘師ヲタのお遊びの世界」を挙げ、モーニング娘のファンがこの顔を中心に季節の場面を作ると述べる。場面の再現や表される人物の明示はない。" }
+standing = "relayed-unverified"
+provenance = { source = { en = "Saved context exchange (relayed account)", ja = "保存された文脈の対話（伝聞）" }, locator = "https://github.com/ruinoto/kaojiten/blob/e2fb9272eab9a2d127bf0691ee03735ef9f41671/docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md#L371" }
+persona = { en = "Morning Musume fandom character", ja = "モーニング娘ファンのキャラクター" }
+construction = { position = { en = "Within seasonal scenes", ja = "季節の場面の中" }, words = { en = "No accompanying words supplied", ja = "添える言葉は未記載" } }
