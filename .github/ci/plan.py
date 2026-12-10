@@ -61,9 +61,10 @@ def main():
                 break
         before = event.get('before', '')
         paths = git('diff', '--name-only', before, 'HEAD').splitlines() if before.strip('0') else ['build.py']
-    site = any(map(site_path, paths)) and not reused
-    browser = site and any(p.endswith(('.py', '.js', '.cjs', '.css', '.toml', '.json', '.woff2', '.yml')) for p in paths if site_path(p))
-    fonts = site and any(p.startswith(('assets/fonts/', 'data/', '.agents/skills/kaojiten-verify-glyphs/', '.github/')) or p.endswith('.py') for p in paths if site_path(p))
+    changed_site = any(map(site_path, paths))
+    site = changed_site and not reused
+    browser = changed_site and any(p.endswith(('.py', '.js', '.cjs', '.css', '.toml', '.json', '.woff2', '.yml')) for p in paths if site_path(p))
+    fonts = changed_site and any(p.startswith(('assets/fonts/', 'data/', '.agents/skills/kaojiten-verify-glyphs/', '.github/')) or p.endswith('.py') for p in paths if site_path(p))
     with open(os.environ['GITHUB_OUTPUT'], 'a') as out:
         for key, value in dict(tree=tree, reused=reused, site=site, browser=browser, fonts=fonts).items():
             print(f'{key}={str(value).lower()}', file=out)
