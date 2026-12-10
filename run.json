@@ -5,11 +5,11 @@
   "custodian": "d6919a883b9102f1",
   "custody_deadline": "2026-12-10T17:19:35Z",
   "mode": "swarm",
-  "reason": "Three independent peers launched with identical owner preference. First own-clone isolation and live GitHub push permissions verified; atomic acquisition available. Finite bounded join; native archives 0, terminal retirements 0, outstanding custody 3. No CI waits.",
+  "reason": "Two peers terminally retired after independent preservation checks: clean trees, no stashes, one worktree, remote-preserved admission receipts, no acquired holds. Native archives 0; verified terminal retirements 2; outstanding custody 1. No CI waits.",
   "requested": 3,
   "started": 3,
   "started_at": "2026-12-10T15:19:35Z",
-  "state": "active",
-  "unarchived": 3,
-  "updated_at": "2026-12-10T15:21:06Z"
+  "state": "draining",
+  "unarchived": 1,
+  "updated_at": "2026-12-10T15:23:39Z"
 }
