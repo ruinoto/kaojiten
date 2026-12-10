@@ -15,3 +15,12 @@ gloss = { en = "Determination", ja = "決意" }
 name = { en = "Determined omega face", ja = "きりっとしたωの顔" }
 usage = { en = "A journal specimen; the reading is an editorial lookup label.", ja = "日誌に記録された表記で、読みは編集上の検索語である。" }
 provenance = { kind = "sourced", source = "docs/journal/2026-12-10-exchange/1216-chatgpt-kaomoji-as-vernacular.md:258", note = { en = "Transcribed from the journal; origin and reported community use are unverified.", ja = "日誌から転記した表記で、起源および記載された共同体での使用は未検証である。" } }
+
+[[entry.sense]]
+id = "blogger-greeting-thanks"
+gloss = { en = "Personal greeting and closing thanks", ja = "個人の挨拶と締めの感謝" }
+note = { en = "The exchange describes blogger すろー using this face for greetings, closing thanks and a mischievous aside with a victory sign. It does not supply the exact victory-sign variant.", ja = "対話はすろーが挨拶、締めの感謝、ピースを添えたいたずらっぽい余談にこの顔を使うと述べる。ピース付きの正確な表記は未記載。" }
+standing = "relayed-unverified"
+provenance = { source = { en = "Saved context exchange (relayed account)", ja = "保存された文脈の対話（伝聞）" }, locator = "https://github.com/ruinoto/kaojiten/blob/e2fb9272eab9a2d127bf0691ee03735ef9f41671/docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md#L332" }
+persona = { en = "A blogger’s speaking voice", ja = "ブログ筆者の語り口" }
+construction = { position = { en = "Greeting, closing thanks or aside", ja = "挨拶・締めの感謝・余談" }, words = { en = "No accompanying words supplied", ja = "添える言葉は未記載" } }

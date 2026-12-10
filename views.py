@@ -38,6 +38,19 @@ def render(lang,ui,tags,families,examples,performances):
   if 'performance' in e:detail+=f'<button class="play" data-play="{e["id"]}" hidden>{t("play")} · {E(performances[e["performance"]]["name"][lang])}</button>'
   for sense in e.get('sense',[]):
    detail+=f'<section class="sense" id="{e["id"]}--{sense["id"]}"><h3>{pair(sense["gloss"])}</h3>{pair(sense["note"],"p")}'
+   if 'standing' in sense:
+    detail+=f'<p class="sense-standing" data-standing="{E(sense["standing"])}">{pair(ui[sense["standing"]])}</p>'
+    source=sense['provenance']
+    detail+=f'<p class="sense-source"><a href="{E(source["locator"])}">{pair(source["source"])}</a></p>'
+   for field in ('persona','expected_reply'):
+    if field in sense:detail+=f'<p><strong>{t(field)}</strong> {pair(sense[field])}</p>'
+   if 'construction' in sense:
+    detail+=f'<dl class="construction"><dt>{t("position")}</dt><dd>{pair(sense["construction"]["position"])}</dd><dt>{t("accompanying_words")}</dt><dd>{pair(sense["construction"]["words"])}</dd></dl>'
+   if sense.get('turn'):
+    detail+=f'<h4>{t("reply_ritual")}</h4><ol class="reply-turns">'
+    for turn in sense['turn']:
+     detail+=f'<li data-speaker="{E(turn["speaker"])}"><strong>{t("speaker")} {E(turn["speaker"])}</strong> <bdi dir="ltr" lang="ja">{E(turn["text"])}</bdi>{pair(turn["translation"],"p")}</li>'
+    detail+='</ol>'
    for field in ('age','era','community'):
     if field in sense:detail+=pair(sense[field],'p')
    for claim in sense.get('claim',[]):

@@ -46,3 +46,12 @@ scrubbing remain separate follow-on work under `folded-family-rows`.
 
 Skill: [Fold families](../.agents/skills/kaojiten-design/SKILL.md).
 Test: [Every variant in both locales](../tests/folded.cjs).
+
+## Personas and reply rituals
+
+Status: skill. Senses carry bilingual personas, constructions and expected replies,
+with ordered speaker turns and pinned provenance. Relayed accounts appear with
+visible unverified standing, per owner direction, rather than being omitted.
+The saved context exchange is the finite source for this contribution; primary
+forum verification remains unknown. Both locales index both languages.
+Maintain with `.agents/skills/kaojiten-add-example/SKILL.md`.

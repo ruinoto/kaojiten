@@ -15,3 +15,12 @@ gloss = { en = "Wailing", ja = "号泣" }
 name = { en = "Wailing table flip", ja = "泣きながらのちゃぶ台返し" }
 usage = { en = "A journal specimen; the reading is an editorial lookup label.", ja = "日誌に記録された表記で、読みは編集上の検索語である。" }
 provenance = { kind = "sourced", source = "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md:342", note = { en = "Transcribed from the journal; origin and reported community use are unverified.", ja = "日誌から転記した表記で、起源および記載された共同体での使用は未検証である。" } }
+
+[[entry.sense]]
+id = "brand-celebration"
+gloss = { en = "Blue Seal celebration", ja = "ブルーシールのお祝い" }
+note = { en = "The saved exchange reports a Hitachinaka municipal writer praising Blue Seal’s verification-mark celebration as fitting the brand. The original posts have not been checked.", ja = "保存された対話は、ひたちなか市の担当者がブルーシールの認証マーク取得祝いをブランドに合うと評したと伝える。元の投稿は未確認。" }
+standing = "relayed-unverified"
+provenance = { source = { en = "Saved context exchange (relayed account)", ja = "保存された文脈の対話（伝聞）" }, locator = "https://github.com/ruinoto/kaojiten/blob/e2fb9272eab9a2d127bf0691ee03735ef9f41671/docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md#L336-L346" }
+persona = { en = "Blue Seal brand voice", ja = "ブルーシールの語り口" }
+construction = { position = { en = "Verification-mark celebration", ja = "認証マーク取得のお祝い" }, words = { en = "Wailing and crashing sounds", ja = "泣き声と衝突音" } }

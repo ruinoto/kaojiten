@@ -21,6 +21,70 @@ gloss = { en = "Dejection", ja = "しょんぼり" }
 "gloss" = { "en" = "Disappointment or sympathy", "ja" = "落胆・同情" }
 "note" = { "en" = "A possible reading of the constructed reply.", "ja" = "作例の返答から読み取れる解釈。" }
 
+
+[[entry.sense]]
+id = "ranran"
+gloss = { en = "Pig persona and shipping reply ritual", ja = "ぶたの人格と出荷の応答儀礼" }
+note = { en = "The saved account attributes this pig persona to the KanColle discussion board. It reports stylised feminine speech and a shipping–protest routine; the primary logs have not been checked.", ja = "保存された記述は艦これ雑談掲示板のぶたの人格として紹介する。女性言葉と出荷・抗議の定型応答は伝聞で、元ログは未検証。" }
+standing = "relayed-unverified"
+provenance = { source = { en = "Saved context exchange (relayed account)", ja = "保存された文脈の対話（伝聞）" }, locator = "https://github.com/ruinoto/kaojiten/blob/e2fb9272eab9a2d127bf0691ee03735ef9f41671/docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md#L23-L44" }
+persona = { en = "Ranran, the pig", ja = "らんらん（ぶた・豚）" }
+construction = { position = { en = "Face before the words", ja = "顔が文頭" }, words = { en = "Following speech, sometimes stylised feminine speech", ja = "後続の台詞、女性言葉" } }
+expected_reply = { en = "Off to be shipped (出荷), then the protest そんなー", ja = "「出荷」への抗議は「そんなー」" }
+
+[[entry.sense.turn]]
+speaker = "A"
+text = "(´・ω・｀)顔は同じなのよねー。"
+codepoints = "0028 00B4 30FB 03C9 30FB FF40 0029 9854 306F 540C 3058 306A 306E 3088 306D 30FC 3002"
+translation = { en = "The face is the same.", ja = "(´・ω・｀)顔は同じなのよねー。" }
+entry = "downcast"
+
+[[entry.sense.turn]]
+speaker = "B"
+text = "了解、出荷"
+codepoints = "4E86 89E3 3001 51FA 8377"
+translation = { en = "Understood. Off to be shipped.", ja = "了解、出荷" }
+
+[[entry.sense.turn]]
+speaker = "A"
+text = "(´・ω・｀)そんなー。"
+codepoints = "0028 00B4 30FB 03C9 30FB FF40 0029 305D 3093 306A 30FC 3002"
+translation = { en = "Nooooo!", ja = "(´・ω・｀)そんなー。" }
+entry = "downcast"
+
+[[entry.sense]]
+id = "bar-host"
+gloss = { en = "Fictional bar host", ja = "架空のバーの店主" }
+note = { en = "The account identifies the greeting construction as Master, with Bourbon House named as background. This community interpretation is unverified.", ja = "記述では挨拶を伴う構文をマスターと呼び、背景にバーボンハウスを挙げる。この共同体での解釈は未検証である。" }
+standing = "relayed-unverified"
+provenance = { source = { en = "Saved context exchange (relayed account)", ja = "保存された文脈の対話（伝聞）" }, locator = "https://github.com/ruinoto/kaojiten/blob/e2fb9272eab9a2d127bf0691ee03735ef9f41671/docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md#L24-L35" }
+persona = { en = "Master, the bartender", ja = "マスター（バーの店主）" }
+construction = { position = { en = "After the greeting", ja = "挨拶の後" }, words = { en = "やぁ、 — Hi,", ja = "やぁ、" } }
+
+[[entry.sense]]
+id = "shobon"
+gloss = { en = "Dejected expression after the words", ja = "発言の後のしょんぼりした表情" }
+note = { en = "The same account distinguishes sentence-final Shobon from the face-first pig persona; this is a relayed distinction, not a universal placement rule.", ja = "同じ記述は文末のショボーンを文頭のぶたの人格と区別する。伝聞の区別であり、普遍的な配置規則ではない。" }
+standing = "relayed-unverified"
+provenance = { source = { en = "Saved context exchange (relayed account)", ja = "保存された文脈の対話（伝聞）" }, locator = "https://github.com/ruinoto/kaojiten/blob/e2fb9272eab9a2d127bf0691ee03735ef9f41671/docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md#L23-L29" }
+persona = { en = "Shobon", ja = "ショボーン" }
+construction = { position = { en = "Face after the words", ja = "顔が文末" }, words = { en = "Preceding speech, shown as ……", ja = "先行する発言を「……」で示す" } }
+
+[[entry.sense]]
+id = "ueda-fandom"
+gloss = { en = "Tatsuya Ueda fandom identity", ja = "上田竜也を表すファンの表記" }
+note = { en = "The account reports a nearly identical face for Tatsuya Ueda in a 2008 You&J dictionary, with eyebrow changes for assertiveness. It supplies no exact glyph for that mapping; the association here is provisional.", ja = "記述は2008年のYou&J用語辞典でほぼ同じ顔が上田竜也を表し、眉の変更が強気を示すと伝える。対応する正確な表記は示されておらず、ここでの関連付けは暫定的。" }
+standing = "relayed-unverified"
+provenance = { source = { en = "Saved context exchange (relayed account)", ja = "保存された文脈の対話（伝聞）" }, locator = "https://github.com/ruinoto/kaojiten/blob/e2fb9272eab9a2d127bf0691ee03735ef9f41671/docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md#L48-L50" }
+persona = { en = "Tatsuya Ueda (KAT-TUN)", ja = "上田竜也（KAT-TUN）" }
+
+[[entry.sense]]
+id = "topic-deflection"
+gloss = { en = "Deflecting the subject", ja = "話をはぐらかす" }
+note = { en = "The exchange attributes sadness and topic deflection to blogger すろー. It separately reports that blogger’s convention of appending half-width katakana when a face speaks; no specific spoken line is supplied.", ja = "対話はすろーのブログに悲しみと話をはぐらかす用法があると述べる。また、顔を話させる際に半角カタカナを添えるという同筆者の慣習を伝えるが、具体的な台詞は未記載。" }
+standing = "relayed-unverified"
+provenance = { source = { en = "Saved context exchange (relayed account)", ja = "保存された文脈の対話（伝聞）" }, locator = "https://github.com/ruinoto/kaojiten/blob/e2fb9272eab9a2d127bf0691ee03735ef9f41671/docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md#L322-L330" }
+construction = { position = { en = "At the sentence end in the blogger’s convention", ja = "筆者の慣習では文末" }, words = { en = "Half-width katakana for a speaking face; exact words unspecified", ja = "顔を話させる際に半角カタカナを添えるが、具体的な言葉は未記載" } }
 [[entry]]
 id = "journal-reply-24"
 glyph = "そうなんだ(´・ω・｀)"

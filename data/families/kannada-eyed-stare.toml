@@ -15,3 +15,12 @@ gloss = { en = "Displeasure", ja = "不満" }
 name = { en = "Kannada-eyed stare", ja = "カンナダ文字の目の顔" }
 usage = { en = "A journal specimen; the reading is an editorial lookup label.", ja = "日誌に記録された表記で、読みは編集上の検索語である。" }
 provenance = { kind = "sourced", source = "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md:377", note = { en = "Transcribed from the journal; origin and reported community use are unverified.", ja = "日誌から転記した表記で、起源および記載された共同体での使用は未検証である。" } }
+
+[[entry.sense]]
+id = "indirect-teasing-response"
+gloss = { en = "Recognition of indirect teasing", ja = "遠回しないじりへの反応" }
+note = { en = "The exchange attributes a mildly displeased response to indirect Twitter teasing to ツイッター司法書士会流行語大賞. No expected follow-up reply is recorded.", ja = "対話は「ツイッター司法書士会流行語大賞」に、Twitterでの遠回しないじりへの軽い不満を示す反応を帰属させる。その後の定型返答は記録されていない。" }
+standing = "relayed-unverified"
+provenance = { source = { en = "Saved context exchange (relayed account)", ja = "保存された文脈の対話（伝聞）" }, locator = "https://github.com/ruinoto/kaojiten/blob/e2fb9272eab9a2d127bf0691ee03735ef9f41671/docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md#L373-L377" }
+persona = { en = "Judicial scriveners’ in-joke", ja = "司法書士仲間の内輪ネタ" }
+construction = { position = { en = "Reply to indirect teasing on Twitter", ja = "Twitterでの遠回しないじりへの返答" }, words = { en = "No accompanying words supplied", ja = "添える言葉は未記載" } }

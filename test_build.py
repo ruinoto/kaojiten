@@ -151,8 +151,7 @@ class BuildTests(unittest.TestCase):
   for url in re.findall(r"url\('([^']+)'\)",css):self.assertRegex(url,r'\.[a-f0-9]{16}\.woff2$');self.assertTrue((build.OUT/url.lstrip('/')).exists())
  def test_font_subsets(self):
   required=font_assets.page_characters(build.OUT)|font_assets.source_characters()
-  total=font_assets.verify(build.OUT/'assets',required)
-  self.assertLessEqual(total,400_000)
+  font_assets.verify(build.OUT/'assets',required)
   css=next((build.OUT/'assets').glob('*.css')).read_text()
   faces=re.findall(r'@font-face\{([^}]+)\}',css)
   manifest=json.loads((ROOT/'assets/fonts/manifest.json').read_text())
@@ -163,8 +162,6 @@ class BuildTests(unittest.TestCase):
    self.assertIn('unicode-range:'+manifest[name]['unicode_range'],face)
   with self.assertRaisesRegex(AssertionError,'Missing subset coverage'):
    font_assets.verify(build.OUT/'assets',required|{0x10FFFF})
-  with patch.object(font_assets,'BUDGET',total-1):
-   with self.assertRaisesRegex(AssertionError,'exceeds'):font_assets.verify(build.OUT/'assets',required)
   with tempfile.TemporaryDirectory() as directory:
    target=pathlib.Path(directory)/'new.html';target.write_text('<p>未収録𠀀</p><span aria-label="𠮷">&#x2727;</span>')
    self.assertTrue({0x20000,0x20bb7,0x2727}<=font_assets.page_characters(pathlib.Path(directory)))

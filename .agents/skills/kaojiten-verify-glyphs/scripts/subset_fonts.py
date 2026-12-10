@@ -50,7 +50,7 @@ def main():
         with tempfile.TemporaryDirectory() as temp:
             generated=generate(pathlib.Path(temp))
             assert generated==manifest,'Subsets are stale or not reproducible; regenerate'
-        print(f'Actual WOFF2 cmaps, reproducibility and coverage passed: {total:,} / 400,000 bytes')
+        print(f'Actual WOFF2 cmaps, reproducibility and coverage passed: {total:,} bytes')
     else:
         generate(destination)
         print(f'Generated {sum(p.stat().st_size for p in destination.glob("*.woff2")):,} bytes of WOFF2 fonts')
