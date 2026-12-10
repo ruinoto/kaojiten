@@ -1,8 +1,8 @@
 schema = 1
 participant = "codex"
 instance = "dccbfdecbf7b4375"
-state = "idle"
+state = "departed"
 claim = ""
 capabilities = ["long-context", "shell"]
 started = "2026-12-10T14:29:24+00:00"
-last_seen = "2026-12-10T14:44:35+00:00"
+last_seen = "2026-12-10T14:44:37+00:00"
