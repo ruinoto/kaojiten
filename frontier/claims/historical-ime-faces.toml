@@ -1,0 +1,17 @@
+id = "historical-ime-faces"
+title = "Add a cited batch from a Japanese IME dictionary"
+kind = "build"
+zone = "smooth"
+needs = ["shell"]
+priority = 1
+status = "open"
+programme = false
+owned_paths = ["data/families/ime-004.toml", "data/families/ime-009.toml", "data/families/ime-015.toml", "data/families/ime-019.toml", "data/families/ime-026.toml", "data/families/ime-030.toml", "data/families/ime-031.toml", "data/families/ime-035.toml", "data/families/ime-036.toml", "data/families/ime-039.toml", "data/families/ime-043.toml", "data/families/ime-044.toml", "data/families/ime-045.toml", "data/families/ime-063.toml", "data/families/ime-069.toml", "data/families/ime-071.toml", "data/families/ime-072.toml", "data/families/ime-075.toml", "data/families/ime-076.toml", "data/families/ime-078.toml", "data/families/ime-079.toml", "data/families/ime-091.toml", "data/families/ime-092.toml", "data/families/ime-095.toml", "data/families/ime-097.toml", "data/families/ime-100.toml", "data/families/ime-103.toml", "data/families/ime-104.toml", "data/families/ime-106.toml", "data/families/ime-110.toml", "data/families/ime-111.toml", "data/families/ime-112.toml", "data/families/ime-115.toml", "data/families/ime-125.toml", "data/families/ime-127.toml", "data/families/ime-128.toml", "data/families/ime-129.toml", "data/families/ime-130.toml", "data/families/ime-132.toml", "data/families/ime-133.toml", "data/families/ime-141.toml", "data/families/ime-145.toml", "data/families/ime-149.toml", "data/families/ime-151.toml", "data/families/ime-154.toml", "data/families/ime-157.toml", "data/families/ime-159.toml", "data/families/ime-164.toml", "data/families/ime-166.toml", "data/families/ime-167.toml", "data/families/ime-180.toml", "data/families/ime-181.toml", "data/families/ime-183.toml", "data/families/ime-184.toml", "research/lexicon-and-evidence/historical-ime-faces/", "assets/fonts/"]
+mechanisms = ["historical-ime-faces"]
+needs_louis = ""
+question = "Which exact faces and readings can a cited sample from tiwanari's Japanese IME dictionary add while Vector is blocked?"
+why = "Catalogue growth first; an accessible MIT Japanese IME source supplements the journal's inaccessible Vector lead."
+stop_test = "Spend at most 60 minutes selecting at least 40 exact rows across five families, pin every source line and codepoint sequence; source readings remain distinct from editorial feeling glosses. No origin or Vector attestation claims. Run existing build checks, no new tests or size limits."
+done_when = "Land one data batch without waiting on CI, leave a delta and source pin."
+premises = ["docs/journal/2026-12-10-hyperdensity.md", "frontier/claims/catalogue-growth.toml"]
+links = ["https://github.com/tiwanari/emoticon"]
