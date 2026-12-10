@@ -7,4 +7,4 @@ expires = "2026-12-10T22:04:57+00:00"
 owned_paths = ["data/families/omega-face.toml", "data/families/slashed-omega-face.toml", "assets/fonts/bizudgothic.woff2", "assets/fonts/manifest.json"]
 mechanisms = ["internal-cheek-specimens"]
 base = "4db0d6bed990c427113728af77435b6510f5054f"
-released = false
+released = true
