@@ -23,8 +23,14 @@ label = { en = "Tired", ja = "つかれた" }
 aliases = [{ en = "rest", ja = "休息" }, { en = "sleepy", ja = "休み" }]
 families = ["small-pause", "closed-eyes"]
 
-# Kept explicit rather than attaching a concept to an unrelated face.
-[[gap]]
+[[concept]]
 id = "embarrassed"
 label = { en = "Embarrassed", ja = "はずかしい" }
-reason = { en = "No face assigned yet.", ja = "顔文字なし。" }
+aliases = [{ en = "blushing", ja = "てれ" }, { en = "shy", ja = "てれる" }]
+families = ["slashed-omega-face"]
+
+[[concept]]
+id = "mellow"
+label = { en = "Mellow", ja = "まったり" }
+aliases = [{ en = "content", ja = "まったり" }, { en = "relaxed", ja = "やすみ" }]
+families = ["omega-face"]

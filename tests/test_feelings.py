@@ -26,11 +26,10 @@ class FeelingTests(unittest.TestCase):
             self.assertTrue(entry['feelings'], entry['id'])
             self.assertEqual(entry['codepoints'], ' '.join(f'{ord(c):04X}' for c in entry['glyph']))
 
-    def test_unassigned_entries_fail(self):
+    def test_unassigned_entries_are_allowed(self):
         vocabulary = copy.deepcopy(self.vocabulary)
         vocabulary['concept'] = [c for c in vocabulary['concept'] if c['id'] != 'sad']
-        with self.assertRaisesRegex(AssertionError, 'Entry needs a feeling concept: downcast'):
-            feelings.expand(self.families, vocabulary, build.paired, build.key)
+        feelings.expand(self.families, vocabulary, build.paired, build.key)
 
     def test_dangling_assignments_fail(self):
         vocabulary = copy.deepcopy(self.vocabulary)

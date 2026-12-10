@@ -71,3 +71,21 @@ romanisation = "shonbori"
 gloss = { en = "Downcast", ja = "しょんぼりした顔" }
 entries = ["downcast"]
 standing = "editorial"
+
+[[term]]
+id = "mattari"
+word = "まったり"
+kana = "まったり"
+romanisation = "mattari"
+gloss = { en = "Mellow, unhurried", ja = "まったりした顔" }
+entries = ["omega-face"]
+standing = "editorial"
+
+[[term]]
+id = "tere"
+word = "てれ"
+kana = "てれ"
+romanisation = "tere"
+gloss = { en = "Bashful, flattered", ja = "てれた顔" }
+entries = ["slashed-omega-face"]
+standing = "editorial"

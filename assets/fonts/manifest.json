@@ -4,6 +4,7 @@
       32,
       40,
       41,
+      47,
       59,
       94,
       95,
@@ -29,8 +30,8 @@
       65430,
       65438
     ],
-    "sha256": "eb0001771b010b91cf7d192e3ddc6676e4e5dd658370c91ae302017fa1b15ec6",
-    "unicode_range": "U+20,U+28-29,U+3B,U+5E-5F,U+B4,U+B7,U+2D8,U+300-301,U+3C9,U+2022,U+2261,U+3046,U+305D,U+3060,U+306A,U+3093,U+30FB,U+5F61,U+FF40,U+FF6F,U+FF78,U+FF7C,U+FF96,U+FF9E"
+    "sha256": "46f94ad2dbd64728a2d483b6046af2f2487f64708a630eeba3cecf611e1bb451",
+    "unicode_range": "U+20,U+28-29,U+2F,U+3B,U+5E-5F,U+B4,U+B7,U+2D8,U+300-301,U+3C9,U+2022,U+2261,U+3046,U+305D,U+3060,U+306A,U+3093,U+30FB,U+5F61,U+FF40,U+FF6F,U+FF78,U+FF7C,U+FF96,U+FF9E"
   },
   "notosans": {
     "codepoints": [
