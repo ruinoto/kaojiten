@@ -1,0 +1,19 @@
+id = "feeling-vocabulary"
+title = "Search through a shared bilingual feeling vocabulary, not per-entry words"
+kind = "build"
+zone = "smooth"
+needs = ["shell"]
+priority = 1
+status = "open"
+programme = false
+owned_paths = ["data/", "build.py", "assets/", "tests/", "test_build.py", ".agents/skills/"]
+mechanisms = ["bilingual-search"]
+needs_louis = ""
+question = "Can search reach every face through a shared en/ja feeling vocabulary (concepts with synonyms, readings and mimetic words) so that queries like sad, happy, sorry, tired, 悲しい and しょんぼり all return faces without per-query data?"
+why = "Owner, 2026-12-10 13:55: search is brittle. 'excited' works only because one entry carries the literal gloss 'excited' and tests/search-queries.json checks that same query; 'sad' returns nothing because no entry carries that word. An IME or thesaurus finds by concept: a controlled vocabulary in data (e.g. data/feelings.toml), each concept with paired labels, synonyms in both languages, readings and mimetic words, grouped under the 喜怒哀恥怖好厭昂安驚 categories that docs/journal/2026-12-10-kaomoji-in-context.md reports from 江村・関 (2012) after 中村明 (relayed; cite as such until read). Entries and senses tag concepts; the search key expands through the vocabulary."
+stop_test = "Tests derive from the vocabulary, not a hand-picked list: every synonym of every concept returns at least one entry in both locales; every entry carries at least one concept; a query matching no concept shows the nearest concepts instead of an empty table. Replace the hand-written 'excited' gloss with concept tags. A concept with no face yet is reported as a coverage gap for the scale-up claims, not padded."
+done_when = "Integrate at the exact PR head with the vocabulary, the tagged catalogue, derived coverage tests and the empty-result behaviour; raise a publish flag; leave a delta and depart."
+premises = ["docs/journal/2026-12-10-kaomoji-in-context.md", "tests/search-queries.json"]
+links = ["frontier/claims/bilingual-search.toml", "docs/journal/2026-12-10-hyperdensity.md"]
+
+failing_queries = ["sad: owner-reported zero results, 2026-12-10 13:55"]
