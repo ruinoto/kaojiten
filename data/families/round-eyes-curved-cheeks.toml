@@ -15,3 +15,12 @@ gloss = { en = "Response", ja = "応答" }
 name = { en = "Round eyes, curved cheeks", ja = "丸い目と曲がった頬" }
 usage = { en = "A journal specimen; the reading is an editorial lookup label.", ja = "日誌に記録された表記で、読みは編集上の検索語である。" }
 provenance = { kind = "sourced", source = "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md:372", note = { en = "Transcribed from the journal; origin and reported community use are unverified.", ja = "日誌から転記した表記で、起源および記載された共同体での使用は未検証である。" } }
+
+[[entry.sense]]
+id = "autograph"
+gloss = { en = "Face adopted as an autograph", ja = "自筆サインになった顔" }
+note = { en = "The saved account attributes to だーしマーク a creator’s explanation that this face became associated with him and was adopted as a handwritten autograph. That account is unverified.", ja = "保存された記述は「だーしマーク」で、作者が自分と結び付いた顔を手書きのサインに採用したと説明すると伝える。この記述は未検証。" }
+standing = "relayed-unverified"
+provenance = { source = { en = "Saved context exchange (relayed account)", ja = "保存された文脈の対話（伝聞）" }, locator = "https://github.com/ruinoto/kaojiten/blob/e2fb9272eab9a2d127bf0691ee03735ef9f41671/docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md#L372" }
+persona = { en = "Dashi mark", ja = "だーしマーク" }
+construction = { position = { en = "Handwritten signature", ja = "手書きのサイン" }, words = { en = "No accompanying words supplied", ja = "添える言葉は未記載" } }

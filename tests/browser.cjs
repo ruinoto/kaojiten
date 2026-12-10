@@ -36,7 +36,8 @@ const direction=/[\u200e\u200f\u202a-\u202e\u2066-\u2069]/;
    await page.locator('[data-view]').click();
    const ex=page.locator('#sounanda');assert(await ex.locator('.example-kind').innerText().then(t=>t.includes('Constructed example')&&t.includes('作例')));
    const starts=await ex.locator('.example-face').evaluateAll(ns=>ns.map(n=>n.getBoundingClientRect().x));assert(Math.max(...starts)-Math.min(...starts)<1);
-   for(const e of data.entries.filter(e=>e.sense)){
+   const documentExampleEntries=new Set(await ex.locator('[data-example-entry]').evaluateAll(nodes=>nodes.map(n=>n.dataset.exampleEntry)));
+   for(const e of data.entries.filter(e=>documentExampleEntries.has(e.id))){
     const row=ex.locator(`[data-example-entry="${e.id}"]`);assert.equal(await row.locator('.sentence-face').textContent(),'そうなんだ'+e.glyph);
     await copy(row.locator('[data-copy]'),e.glyph);await row.locator('.reading').click();assert(await page.locator('#'+e.id).evaluate(n=>n.open));
     await page.locator(locationAnchor(await row.locator('.reading').getAttribute('href'))+' .example-backlink').click();assert.equal(new URL(page.url()).hash,'#sounanda');

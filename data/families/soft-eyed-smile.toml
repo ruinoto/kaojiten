@@ -15,3 +15,12 @@ gloss = { en = "Smile", ja = "笑顔" }
 name = { en = "Soft-eyed smile", ja = "垂れ目の笑顔" }
 usage = { en = "A journal specimen; the reading is an editorial lookup label.", ja = "日誌に記録された表記で、読みは編集上の検索語である。" }
 provenance = { kind = "sourced", source = "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md:358", note = { en = "Transcribed from the journal; origin and reported community use are unverified.", ja = "日誌から転記した表記で、起源および記載された共同体での使用は未検証である。" } }
+
+[[entry.sense]]
+id = "fandom-speaker"
+gloss = { en = "Maruyama Ryuhei in a fan transcription", ja = "ファンの書き起こしでの丸山隆平" }
+note = { en = "The saved exchange reports this speaker key in a 2017 Kanjani Eight radio fan transcription. The original transcription has not been independently read.", ja = "保存された対話は2017年の関ジャニ∞ラジオ番組のファンによる書き起こしに、この話者対応があると述べる。原文は独立に確認していない。" }
+standing = "relayed-unverified"
+provenance = { source = { en = "Saved context exchange (relayed account)", ja = "保存された文脈の対話（伝聞）" }, locator = "https://github.com/ruinoto/kaojiten/blob/e2fb9272eab9a2d127bf0691ee03735ef9f41671/docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md#L358" }
+persona = { en = "Maruyama Ryuhei", ja = "丸山隆平" }
+construction = { position = { en = "Speaker marker in dialogue", ja = "台詞の話者を示す表記" }, words = { en = "Radio dialogue; individual words not supplied", ja = "ラジオ番組の台詞だが、個別の言葉は未記載" } }

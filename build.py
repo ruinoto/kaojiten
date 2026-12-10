@@ -52,7 +52,7 @@ def load():
      assert isinstance(values,list) and values and all(isinstance(v,str) and v.strip() for v in values)
      terms.extend(values)
    if 'gloss' in e:paired(e['gloss']);terms.extend(e['gloss'].values())
-   for sense in e.get('sense',[]):terms.extend(sense['gloss'].values())
+   for sense in e.get('sense',[]):terms.extend(reference.sense_terms(sense))
    e['search']=key(' '.join(terms))
   families.append(f)
  assert families

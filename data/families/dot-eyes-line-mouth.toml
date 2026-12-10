@@ -16,6 +16,15 @@ name = { en = "Dot eyes, line mouth", ja = "点の目と横棒の口" }
 usage = { en = "A journal specimen; the reading is an editorial lookup label.", ja = "日誌に記録された表記で、読みは編集上の検索語である。" }
 provenance = { kind = "sourced", source = "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md:356", note = { en = "Transcribed from the journal; origin and reported community use are unverified.", ja = "日誌から転記した表記で、起源および記載された共同体での使用は未検証である。" } }
 
+
+[[entry.sense]]
+id = "fandom-speaker"
+gloss = { en = "Shibutani Subaru in a fan transcription", ja = "ファンの書き起こしでの渋谷すばる" }
+note = { en = "The saved exchange reports this speaker key in a 2017 Kanjani Eight radio fan transcription. The original transcription has not been independently read.", ja = "保存された対話は2017年の関ジャニ∞ラジオ番組のファンによる書き起こしに、この話者対応があると述べる。原文は独立に確認していない。" }
+standing = "relayed-unverified"
+provenance = { source = { en = "Saved context exchange (relayed account)", ja = "保存された文脈の対話（伝聞）" }, locator = "https://github.com/ruinoto/kaojiten/blob/e2fb9272eab9a2d127bf0691ee03735ef9f41671/docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md#L356" }
+persona = { en = "Shibutani Subaru", ja = "渋谷すばる" }
+construction = { position = { en = "Speaker marker in dialogue", ja = "台詞の話者を示す表記" }, words = { en = "Radio dialogue; individual words not supplied", ja = "ラジオ番組の台詞だが、個別の言葉は未記載" } }
 [[entry]]
 id = "three-person-yes"
 glyph = "はい(´Д｀)人(･_･)人(ﾟﾚﾟ )！！！"
@@ -27,3 +36,12 @@ gloss = { en = "Agreement", ja = "同意" }
 name = { en = "Three-person yes", ja = "三人の返事" }
 usage = { en = "A journal specimen; the reading is an editorial lookup label.", ja = "日誌に記録された表記で、読みは編集上の検索語である。" }
 provenance = { kind = "sourced", source = "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md:365", note = { en = "Transcribed from the journal; origin and reported community use are unverified.", ja = "日誌から転記した表記で、起源および記載された共同体での使用は未検証である。" } }
+
+[[entry.sense]]
+id = "collective-answer"
+gloss = { en = "Collective answer by three speakers", ja = "三人の話者による返答" }
+note = { en = "The saved account reports Murakami, Shibutani and Yokoyama answering together. It supplies the answer, but neither the preceding question nor an expected next reply.", ja = "保存された記述では村上・渋谷・横山が一緒に答える。返答は示されているが、先行する質問や次に期待される返答は未記載。" }
+standing = "relayed-unverified"
+provenance = { source = { en = "Saved context exchange (relayed account)", ja = "保存された文脈の対話（伝聞）" }, locator = "https://github.com/ruinoto/kaojiten/blob/e2fb9272eab9a2d127bf0691ee03735ef9f41671/docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md#L363-L367" }
+persona = { en = "Murakami, Shibutani and Yokoyama", ja = "村上・渋谷・横山" }
+construction = { position = { en = "Faces joined by 人 after はい", ja = "「はい」の後に「人」でつながる顔" }, words = { en = "はい — Yes", ja = "はい" } }

@@ -1,5 +1,5 @@
 """Language-neutral senses, attributed evidence and fixed-sentence examples."""
-import copy,datetime,re
+import copy,datetime,re,unicodedata
 from urllib.parse import urlparse,unquote
 
 def ident(value):assert isinstance(value,str) and re.fullmatch('[a-z0-9-]+',value),f'Invalid id: {value}'
@@ -26,11 +26,30 @@ def validate(entries,examples,paired):
  for e in entries:
   seen=set()
   for sense in e.get('sense',[]):
-   assert set(sense)<={'id','gloss','note','claim','age','era','community'}
+   assert set(sense)<={'id','gloss','note','claim','age','era','community','persona','construction','expected_reply','standing','provenance','turn'}
    ident(sense['id']);assert sense['id'] not in seen;seen.add(sense['id'])
    for field in ('gloss','note'):paired(sense[field])
    for field in ('age','era','community'):
     if field in sense:paired(sense[field])
+   for field in ('persona','expected_reply'):
+    if field in sense:paired(sense[field])
+   if 'construction' in sense:
+    assert set(sense['construction'])=={'position','words'}
+    for value in sense['construction'].values():paired(value)
+   if set(sense)&{'persona','construction','expected_reply','standing','provenance','turn'}:
+    assert sense['standing'] in ('primary-verified','relayed-unverified')
+    provenance=sense['provenance'];assert set(provenance)=={'source','locator'}
+    paired(provenance['source'])
+    parsed=urlparse(provenance['locator']);assert parsed.scheme=='https' and parsed.netloc
+   for turn in sense.get('turn',[]):
+    assert set(turn)<={'speaker','text','codepoints','translation','entry'}
+    assert isinstance(turn['speaker'],str) and turn['speaker'].strip()
+    assert isinstance(turn['text'],str) and turn['text'].strip()
+    assert not any(unicodedata.category(c) in ('Cc','Cf') for c in turn['text'])
+    assert turn['codepoints']==' '.join(f'{ord(c):04X}' for c in turn['text'])
+    paired(turn['translation'])
+    if 'entry' in turn:
+     assert turn['entry'] in index and index[turn['entry']]['glyph'] in turn['text']
    claimids=set()
    for claim in sense.get('claim',[]):
     assert set(claim)=={'id','text','status','attribution','evidence'}
@@ -67,3 +86,15 @@ def published(entries):
  return result
 
 def sense_url(lang,entry,sense):return f'/{lang}/#{entry}--{sense}'
+
+
+def sense_terms(sense):
+ """Index both languages and exact dialogue without indexing unpublished claims."""
+ def strings(value):
+  if isinstance(value,str):yield value
+  elif isinstance(value,dict):
+   for item in value.values():yield from strings(item)
+  elif isinstance(value,list):
+   for item in value:yield from strings(item)
+ for field in ('gloss','note','persona','construction','expected_reply','turn','community'):
+  yield from strings(sense.get(field,{}))
