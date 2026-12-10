@@ -1,0 +1,17 @@
+id = "folded-family-mode"
+title = "Choose family variants in one stationary specimen slot"
+kind = "build"
+zone = "striated"
+needs = ["shell"]
+priority = 1
+status = "open"
+programme = false
+owned_paths = ["views.py", "assets/app.js", "assets/style.css", "data/ui.toml", "tests/folded.cjs", ".github/workflows/check.yml", ".agents/skills/kaojiten-fold-families/SKILL.md", "docs/ideas.md", "docs/decisions/0012-folded-family-mode.md"]
+mechanisms = ["folded-family-mode"]
+needs_louis = ""
+question = "Can an opt-in family view show one stationary base per family, with accessible variant chips, exact copy, filtering and anchors, while preserving the full list and matrix?"
+why = "A bounded first slice of folded-family-rows avoids concurrent concept-search and browser-suite work. Default folding, autoplay and intensity scrubbing remain on the parent claim."
+stop_test = "Within one session add a URL-persisted family view in both locales, one visible specimen per matching family, chips for each matching entry, exact selected-variant copying, entry anchors that select the variant, and a control restoring the full list. Derived browser checks cover every family and variant at 320/390/1440 pixels, stationary base within 1px, filtering, URL/locale state and reduced motion. Preserve existing list/matrix checks."
+done_when = "Integrate at the exact green PR head, leave a delta and publish flag, release and depart."
+premises = ["frontier/claims/folded-family-rows.toml"]
+links = ["frontier/claims/folded-family-rows.toml"]
