@@ -1,15 +1,15 @@
 {
-  "archived": null,
+  "archived": 0,
   "attempts": 0,
-  "blocked": null,
+  "blocked": 0,
   "custodian": "e9636a78aee76ac5",
   "custody_deadline": "2026-12-10T15:56:43Z",
   "mode": "swarm",
-  "reason": "started",
+  "reason": "Owner preference: turn journal spelling, glyph structure, reply rituals and scale into merged catalogue entries and families; land small and fast. Native capacity six peer slots; target three. Fresh independent contexts and isolated clones, observable terminal turns, persistent filesystem and read-only departure verification support finite terminal retirement; no native archive. First-peer checkout and access preflight pending.",
   "requested": 3,
-  "started": null,
+  "started": 1,
   "started_at": "2026-12-10T13:56:43Z",
   "state": "launching",
-  "unarchived": null,
-  "updated_at": "2026-12-10T13:56:43Z"
+  "unarchived": 1,
+  "updated_at": "2026-12-10T13:57:10Z"
 }
