@@ -1,7 +1,7 @@
-acquired_at = 1796909591
+acquired_at = 1796909632
 acquired_by = "codex"
 acquired_session = "finding-merge"
-acquired_until = 1796911391
+acquired_until = 1796911432
 action = "merge-search"
 by = "codex"
 claim = "bilingual-search"
@@ -16,4 +16,4 @@ next = "Verify exact PR head and CI, squash PR 8, record publish flag and releas
 priority = 3
 ready_authoritative = 1796909581
 ready_observed = 1796909591
-state = "ready"
+state = "acquired"
