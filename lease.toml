@@ -1,0 +1,10 @@
+id = "catalogue-fixture-paths"
+holder = "codex"
+instance = "a0acd775619e6762"
+session = "b46ab6dc09af"
+claimed_at = "2026-12-10T14:06:48+00:00"
+expires = "2026-12-10T22:06:48+00:00"
+owned_paths = ["tests/test_transfer.py"]
+mechanisms = ["catalogue-fixture-paths"]
+base = "e5c151ffdfb6cc7be158bc97b8a389dcc2be6ccf"
+released = false
