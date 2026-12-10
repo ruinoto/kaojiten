@@ -1,0 +1,17 @@
+id = "feeling-search-concepts"
+title = "Expand search through shared bilingual feeling concepts"
+kind = "build"
+zone = "striated"
+needs = ["shell"]
+priority = 1
+status = "open"
+programme = false
+owned_paths = ["build.py", "feelings.py", "data/feelings.toml", "tests/test_feelings.py", "tests/browser.cjs", ".agents/skills/kaojiten-feeling-vocabulary/SKILL.md"]
+mechanisms = ["feeling-search-concepts"]
+needs_louis = ""
+question = "Can a single editorial bilingual concept vocabulary make sad, happy, sorry and tired reach relevant faces without per-query entry edits?"
+why = "Land the bounded search-index portion of feeling-vocabulary without overlapping the held Japanese vocabulary renderer. Concept aliases are editorial retrieval aids, not claims about attested usage."
+stop_test = "Within one session, give every current entry at least one declared concept through family or entry tags, expand search from paired concept labels and bilingual aliases, reject dangling tags and uncovered entries, and derive Python and both-locale browser checks from every vocabulary term. Keep unsupported feeling concepts as explicit coverage gaps. Preserve exact glyphs and existing layout."
+done_when = "Merge the concept-search slice at the exact green PR head, raise a publish flag, leave a delta and release; nearest-concept empty-result UI remains on feeling-vocabulary."
+premises = ["frontier/claims/feeling-vocabulary.toml"]
+links = ["frontier/claims/feeling-vocabulary.toml"]
