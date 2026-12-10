@@ -1,0 +1,375 @@
+# Editorial retrieval aids only; not evidence of usage, origin or identity.
+# Assign exact entry IDs. New entries may remain unassigned.
+
+[[depiction]]
+id = "cat"
+standing = "editorial"
+terms = { en = "cat", ja = "ねこ" }
+aliases = [{ en = "kitten", ja = "猫" }]
+entries = ["kaomojiya-cat"]
+
+[[depiction]]
+id = "dog"
+standing = "editorial"
+terms = { en = "dog", ja = "いぬ" }
+aliases = [{ en = "puppy", ja = "犬" }]
+entries = ["kaomojiya-dog"]
+
+[[depiction]]
+id = "ears"
+standing = "editorial"
+terms = { en = "ears", ja = "耳" }
+entries = ["raised-ears-face", "rounded-ears-face", "kaomojiya-cat", "kaomojiya-dog"]
+
+[[depiction]]
+id = "paws"
+standing = "editorial"
+terms = { en = "paws", ja = "前足" }
+entries = ["raised-paws", "paws-roar"]
+
+[[depiction]]
+id = "bow"
+standing = "editorial"
+terms = { en = "bow", ja = "おじぎ" }
+aliases = [{ en = "bowing", ja = "お辞儀" }]
+entries = ["bow-lowered", "bow-raised", "two-frame-bow", "bowing-hands", "bow-apology", "bowing-request", "kaomojiya-apology-12", "kaomojiya-apology-13", "kaomojiya-apology-16", "kaomojiya-apology-19"]
+
+[[depiction]]
+id = "kneel"
+standing = "editorial"
+terms = { en = "kneel", ja = "ひざまずく" }
+aliases = [{ en = "prostration", ja = "土下座" }]
+entries = ["kaomojiya-apology-7", "kaomojiya-apology-17", "kaomojiya-apology-18"]
+
+[[depiction]]
+id = "table-flip"
+standing = "editorial"
+terms = { en = "table flip", ja = "ちゃぶ台返し" }
+aliases = [{ en = "overturned table", ja = "ひっくり返した机" }]
+entries = ["wailing-table-flip"]
+
+[[depiction]]
+id = "ice-cream"
+standing = "editorial"
+terms = { en = "ice cream", ja = "アイスクリーム" }
+entries = ["wailing-table-flip"]
+
+[[depiction]]
+id = "sleep"
+standing = "editorial"
+terms = { en = "sleep", ja = "ねる" }
+aliases = [{ en = "sleeping", ja = "眠る" }]
+entries = ["small-face-sleep", "closed-eyes-suyaa"]
+
+[[depiction]]
+id = "wave"
+standing = "editorial"
+terms = { en = "wave", ja = "手を振る" }
+aliases = [{ en = "waving", ja = "手振り" }]
+entries = ["small-face-wave", "wave-trail", "waving-goodmorning", "ime-004", "ime-035", "ime-036", "ime-100", "ime-128", "kaomojiya-apology-30", "kaomojiya-farewell-3", "kaomojiya-farewell-1", "kaomojiya-farewell-12", "kaomojiya-farewell-9", "kaomojiya-farewell-8", "kaomojiya-farewell-2", "kaomojiya-farewell-4", "kaomojiya-farewell-5"]
+
+[[depiction]]
+id = "fist-pump"
+standing = "editorial"
+terms = { en = "fist pump", ja = "ガッツポーズ" }
+aliases = [{ en = "raised fist", ja = "握りこぶし" }]
+entries = ["gattsu-pose-plain", "gattsu-pose-sparkle", "gattsu-pose-impact", "gattsu-pose-quiet", "gattsu-pose-accent", "gattsu-pose-framed", "gattsu-pose-guh", "gattsu-pose-yoshi", "gattsu-line-mouth-sparkle", "ime-071", "ime-166", "ime-167", "ime-184"]
+
+[[depiction]]
+id = "raised-arms"
+standing = "editorial"
+terms = { en = "raised arms", ja = "両手を上げる" }
+aliases = [{ en = "arms up", ja = "万歳" }]
+entries = ["ime-009", "ime-072", "ime-115", "ime-129", "ime-180", "ime-183", "kaomojiya-happy", "raised-arms-tears", "wailing-table-flip", "kaomojiya-cheer-18", "kaomojiya-cheer-17", "kaomojiya-cheer-13", "kaomojiya-cheer-12", "kaomojiya-cheer-14", "kaomojiya-cheer-20", "kaomojiya-cheer-16", "kaomojiya-cheer-15"]
+
+[[depiction]]
+id = "raised-hand"
+standing = "editorial"
+terms = { en = "raised hand", ja = "挙手" }
+entries = ["ime-127"]
+
+[[depiction]]
+id = "nod"
+standing = "editorial"
+terms = { en = "nod", ja = "うなずく" }
+aliases = [{ en = "nodding", ja = "うなずき" }]
+entries = ["nod-lowered", "nod-raised", "four-frame-nod"]
+
+[[depiction]]
+id = "head-scratch"
+standing = "editorial"
+terms = { en = "head scratch", ja = "頭をかく" }
+entries = ["head-scratch"]
+
+[[depiction]]
+id = "eye-rub"
+standing = "editorial"
+terms = { en = "eye rub", ja = "目をこする" }
+aliases = [{ en = "rubbing eyes", ja = "目こすり" }]
+entries = ["sleepy-eye-rub", "sleepy-goodnight", "ime-104", "ime-106"]
+
+[[depiction]]
+id = "pat"
+standing = "editorial"
+terms = { en = "pat", ja = "なでる" }
+aliases = [{ en = "comforting pat", ja = "よしよし" }]
+entries = ["ime-164"]
+
+[[depiction]]
+id = "peek"
+standing = "editorial"
+terms = { en = "peek", ja = "のぞく" }
+aliases = [{ en = "peeking", ja = "覗く" }]
+entries = ["ime-125"]
+
+[[depiction]]
+id = "joined-hands"
+standing = "editorial"
+terms = { en = "holding hands", ja = "手をつなぐ" }
+aliases = [{ en = "joined hands", ja = "つないだ手" }]
+entries = ["joined-smiles", "crowd-kitaa", "three-person-yes"]
+
+[[depiction]]
+id = "recline"
+standing = "editorial"
+terms = { en = "recline", ja = "横たわる" }
+aliases = [{ en = "lying down", ja = "寝そべる" }]
+entries = ["long-recline", "sideways-slump"]
+
+[[depiction]]
+id = "head-turn"
+standing = "editorial"
+terms = { en = "head turn", ja = "顔を回す" }
+aliases = [{ en = "rotating head", ja = "回転する顔" }]
+entries = ["rotation-front", "rotation-left-profile", "rotation-left-three-quarter", "rotation-right-three-quarter", "rotation-back", "rotation-right-profile", "rotating-kitaa"]
+
+[[depiction]]
+id = "profile"
+standing = "editorial"
+terms = { en = "side profile", ja = "横顔" }
+entries = ["rotation-left-profile", "rotation-left-three-quarter", "rotation-right-profile", "rotation-right-three-quarter", "crowd-left", "crowd-right"]
+
+[[depiction]]
+id = "covered-face"
+standing = "editorial"
+terms = { en = "covered face", ja = "顔を覆う" }
+entries = ["ime-015", "ime-103", "ime-141", "kaomojiya-shy"]
+
+[[depiction]]
+id = "covered-mouth"
+standing = "editorial"
+terms = { en = "covered mouth", ja = "口を覆う" }
+entries = ["covered-mouth-laugh"]
+
+[[depiction]]
+id = "hands-on-head"
+standing = "editorial"
+terms = { en = "hands on head", ja = "頭を抱える" }
+entries = ["ime-110"]
+
+[[depiction]]
+id = "wink"
+standing = "editorial"
+terms = { en = "wink", ja = "ウインク" }
+entries = ["ime-004", "ime-095"]
+
+[[depiction]]
+id = "tongue"
+standing = "editorial"
+terms = { en = "tongue out", ja = "舌を出す" }
+entries = ["ime-095"]
+
+[[depiction]]
+id = "yawn"
+standing = "editorial"
+terms = { en = "yawn", ja = "あくび" }
+aliases = [{ en = "yawning", ja = "欠伸" }]
+entries = ["kaomojiya-yawn-4", "kaomojiya-yawn-3", "kaomojiya-yawn-2", "kaomojiya-yawn-6", "kaomojiya-yawn-10", "kaomojiya-yawn-9", "kaomojiya-yawn-15", "kaomojiya-yawn-1"]
+
+[[depiction]]
+id = "tears"
+standing = "editorial"
+terms = { en = "tears", ja = "涙" }
+aliases = [{ en = "crying", ja = "泣く" }]
+entries = ["caret-tears", "caret-tears-shikushiku", "caret-tears-afraid", "cyrillic-tears", "line-mouth-tears", "omega-tears", "streaming-tears", "raised-arms-tears", "tears-apology", "wailing-table-flip", "kaomojiya-cry", "kaomojiya-apology-12", "kaomojiya-cheer-20", "ime-015", "ime-103", "ime-104", "ime-106", "ime-141", "ime-164"]
+
+[[depiction]]
+id = "sweat"
+standing = "editorial"
+terms = { en = "sweat", ja = "汗" }
+aliases = [{ en = "sweat drop", ja = "汗のしずく" }]
+entries = ["sweat-smile", "journal-reply-23", "ime-133", "kaomojiya-apology-19", "kaomojiya-fluster-16", "kaomojiya-fluster-12", "kaomojiya-fluster-1", "kaomojiya-fluster-9", "kaomojiya-fluster-17", "kaomojiya-fluster-10", "kaomojiya-fluster-6", "kaomojiya-fluster-4"]
+
+[[depiction]]
+id = "flower"
+standing = "editorial"
+terms = { en = "flower", ja = "花" }
+aliases = [{ en = "blossom", ja = "花飾り" }]
+entries = ["ime-035", "ime-036", "kaomojiya-cute"]
+
+[[depiction]]
+id = "heart"
+standing = "editorial"
+terms = { en = "heart", ja = "ハート" }
+entries = ["kaomojiya-love", "paws-roar"]
+
+[[depiction]]
+id = "sparkle"
+standing = "editorial"
+terms = { en = "sparkle", ja = "きらめき" }
+aliases = [{ en = "star", ja = "星" }]
+entries = ["gattsu-pose-sparkle", "gattsu-pose-quiet", "gattsu-line-mouth-sparkle", "small-pause-sparkle", "ime-129"]
+
+[[depiction]]
+id = "star-eye"
+standing = "editorial"
+terms = { en = "star eye", ja = "星の目" }
+entries = ["kaomojiya-happy"]
+
+[[depiction]]
+id = "motion-trail"
+standing = "editorial"
+terms = { en = "motion trail", ja = "動きの軌跡" }
+aliases = [{ en = "motion lines", ja = "動線" }]
+entries = ["gattsu-pose-sparkle", "gattsu-line-mouth-sparkle", "wave-trail", "waving-goodmorning"]
+
+[[depiction]]
+id = "impact-lines"
+standing = "editorial"
+terms = { en = "impact lines", ja = "衝撃線" }
+entries = ["gattsu-pose-impact"]
+
+[[depiction]]
+id = "music-note"
+standing = "editorial"
+terms = { en = "music note", ja = "音符" }
+entries = ["ime-004", "waving-goodmorning"]
+
+[[depiction]]
+id = "anger-mark"
+standing = "editorial"
+terms = { en = "anger mark", ja = "怒りマーク" }
+entries = ["kaomojiya-angry"]
+
+[[depiction]]
+id = "hair"
+standing = "editorial"
+terms = { en = "hair", ja = "髪" }
+entries = ["kana-hair-face"]
+
+[[depiction]]
+id = "brows"
+standing = "editorial"
+terms = { en = "eyebrows", ja = "眉" }
+entries = ["brow-mark-face", "ime-076", "ime-145", "determined-omega", "fullwidth-determined-omega", "determined-encouragement", "ime-063"]
+
+[[depiction]]
+id = "cheeks"
+standing = "editorial"
+terms = { en = "cheeks", ja = "頬" }
+entries = ["round-eyes-curved-cheeks", "de-mouth-cheek-dot"]
+
+[[depiction]]
+id = "blush"
+standing = "editorial"
+terms = { en = "blush marks", ja = "赤面の線" }
+aliases = [{ en = "blushing cheeks", ja = "赤い頬" }]
+entries = ["slashed-omega-face", "ime-097"]
+
+[[depiction]]
+id = "closed-eyes"
+standing = "editorial"
+terms = { en = "closed eyes", ja = "閉じた目" }
+entries = ["closed-eyes", "journal-reply-26", "tomorrow-closed-eyes", "closed-eyes-suyaa", "closed-eyes-sun", "small-face-closed-eyes", "small-face-sleep", "bow-lowered", "bow-raised", "two-frame-bow", "bowing-request", "bowing-hands", "bow-apology", "nod-lowered", "four-frame-nod", "flat-eyed-smile", "flat-eyed-grin", "small-pause-plain", "small-pause-sparkle", "small-pause-framed"]
+
+[[depiction]]
+id = "caret-eyes"
+standing = "editorial"
+terms = { en = "caret eyes", ja = "山形の目" }
+entries = ["bare-caret-eyes", "fullwidth-caret-eyes", "fullwidth-eyes-question", "smile-eyes", "journal-reply-22", "caret-smile", "journal-reply-25", "bracketed-caret-smile", "caret-apology", "hyphen-smile", "sweat-smile", "journal-reply-23", "bare-fullwidth-omega", "fullwidth-omega-smile", "kaomojiya-fluster-1", "ime-019", "ime-111", "kaomojiya-farewell-1", "kaomojiya-farewell-4", "kaomojiya-farewell-9", "kaomojiya-cheer-12", "kaomojiya-cheer-15"]
+
+[[depiction]]
+id = "round-eyes"
+standing = "editorial"
+terms = { en = "round eyes", ja = "丸い目" }
+entries = ["round-eyes-curved-cheeks", "ime-133", "crowd-front", "crowd-left", "crowd-right", "crowd-kitaa", "rotation-front", "rotation-left-profile", "rotation-left-three-quarter", "rotation-right-profile", "rotation-right-three-quarter", "rotating-kitaa", "open-mouth-surprise", "nod-raised", "four-frame-nod", "ime-184"]
+
+[[depiction]]
+id = "dot-eyes"
+standing = "editorial"
+terms = { en = "dot eyes", ja = "点の目" }
+entries = ["dot-eyed-omega", "dot-eyes-line-mouth", "small-face", "small-face-wave", "small-face-tilt", "small-v-mouth", "unbracketed-small-face", "universal-smile", "kaomojiya-dog", "kaomojiya-cat"]
+
+[[depiction]]
+id = "omega-mouth"
+standing = "editorial"
+terms = { en = "omega mouth", ja = "オメガの口" }
+aliases = [{ en = "w-shaped mouth", ja = "ωの口" }]
+entries = ["closed-eyes", "journal-reply-26", "tomorrow-closed-eyes", "closed-eyes-suyaa", "closed-eyes-sun", "downcast", "journal-reply-24", "downcast-leading-pause", "downcast-greeting", "downcast-trailing-pause", "downcast-same-face", "downcast-protest", "downcast-protest-short", "omega-face", "slashed-omega-face", "raised-paws", "omega-school-complaint", "kaomojiya-farewell-3", "ime-111", "fullwidth-omega-smile", "kaomojiya-fluster-16", "wailing-table-flip", "ime-004", "ime-180", "ime-063", "paws-roar", "ime-167", "kaomojiya-fluster-12", "kaomojiya-apology-30", "dot-eyed-omega", "ime-106", "ime-130", "raised-arms-tears", "ime-125", "ime-164", "fullwidth-determined-omega", "ime-095", "omega-gufufu", "bare-fullwidth-omega", "ime-071", "kaomojiya-cat", "kaomojiya-farewell-4", "determined-omega", "ime-097", "determined-encouragement", "ascii-grave-downcast", "ascii-grave-heartbeat", "ascii-grave-apology", "ime-092", "ime-072", "omega-tears", "ime-019", "sharp-omega-laugh", "kaomojiya-cheer-15", "kaomojiya-shy", "ime-115"]
+
+[[depiction]]
+id = "open-mouth"
+standing = "editorial"
+terms = { en = "open mouth", ja = "開いた口" }
+aliases = [{ en = "mouth open", ja = "口を開ける" }]
+entries = ["open-mouth-soft-eyes", "open-mouth-surprise", "de-mouth-cheek-dot", "sharp-eyed-de-mouth", "nod-raised", "four-frame-nod", "ime-039", "ime-069", "kaomojiya-surprise"]
+
+[[depiction]]
+id = "line-mouth"
+standing = "editorial"
+terms = { en = "line mouth", ja = "横線の口" }
+entries = ["dot-eyes-line-mouth", "line-mouth-tears", "tears-apology", "gattsu-line-mouth-sparkle", "hyphen-smile", "flat-eyed-smile", "flat-eyed-grin", "bracketed-caret-smile", "caret-apology", "caret-smile", "journal-reply-25", "sweat-smile", "journal-reply-23", "ime-026", "kaomojiya-fluster-1", "kaomojiya-fluster-6", "kaomojiya-cry"]
+
+[[depiction]]
+id = "triangle-mouth"
+standing = "editorial"
+terms = { en = "triangle mouth", ja = "三角の口" }
+entries = ["ime-069", "kaomojiya-surprise"]
+
+[[depiction]]
+id = "v-mouth"
+standing = "editorial"
+terms = { en = "v mouth", ja = "小さい山形の口" }
+entries = ["small-v-mouth", "unbracketed-small-face"]
+
+[[depiction]]
+id = "curved-mouth"
+standing = "editorial"
+terms = { en = "curved mouth", ja = "曲がった口" }
+entries = ["arched-eyes-smile", "ime-030", "ime-035", "ime-036", "ime-112", "kaomojiya-cute", "kaomojiya-smile", "squeezed-eyes-small-smile"]
+
+[[depiction]]
+id = "downturned-mouth"
+standing = "editorial"
+terms = { en = "downturned mouth", ja = "への字の口" }
+entries = ["ime-075", "ime-078", "ime-145", "ime-149", "ime-154", "ime-166"]
+
+[[depiction]]
+id = "squeezed-eyes"
+standing = "editorial"
+terms = { en = "squeezed eyes", ja = "ぎゅっと閉じた目" }
+entries = ["squeezed-eyes-laugh", "squeezed-eyes-small-smile", "kaomojiya-cheer-17"]
+
+[[depiction]]
+id = "letter-mouth"
+standing = "editorial"
+terms = { en = "letter mouth", ja = "文字の口" }
+entries = ["re-mouth-face", "re-mouth-spaced", "sharp-eyed-stroke-mouth", "kannada-eyed-stare"]
+
+[[depiction]]
+id = "smiling-mouth"
+standing = "editorial"
+terms = { en = "smiling mouth", ja = "笑った口" }
+entries = ["soft-eyed-smile", "joined-smile-left", "joined-smile-right", "joined-smiles", "universal-smile", "crowd-front", "crowd-left", "crowd-right", "crowd-kitaa", "rotation-front", "rotation-left-three-quarter", "rotation-right-three-quarter", "rotating-kitaa", "kaomojiya-farewell-12", "kaomojiya-cheer-16"]
+
+[[depiction]]
+id = "sideways-glance"
+standing = "editorial"
+terms = { en = "sideways glance", ja = "横目" }
+entries = ["ime-092"]
+
+[[depiction]]
+id = "cheek-touch"
+standing = "editorial"
+terms = { en = "cheek touch", ja = "頬に手を当てる" }
+entries = ["bashful-laugh", "bashful-ehehe"]

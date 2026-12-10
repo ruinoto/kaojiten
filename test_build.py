@@ -28,6 +28,26 @@ class BuildTests(unittest.TestCase):
     self.assertTrue(set(case['expected'])<=matches)
     self.assertFalse(set(case.get('excluded',[]))&matches)
     if case.get('empty'):self.assertFalse(matches)
+ def test_depiction_terms_and_exact_glyphs(self):
+  entries={e['id']:e for f in build.load()[2] for e in f['entry']}
+  for depiction in build.read(ROOT/'data/depicts.toml')['depiction']:
+   for pair in [depiction['terms'],*depiction.get('aliases',[])]:
+    for term in pair.values():
+     for eid in depiction['entries']:
+      with self.subTest(term=term,entry=eid):self.assertIn(build.key(term),entries[eid]['search'])
+  for entry in entries.values():self.assertEqual(lock(entry['glyph']),entry['codepoints'])
+ def test_depiction_validation_and_optional_assignments(self):
+  families=build.load()[2]
+  before=copy.deepcopy(families)
+  build.expand_depictions(families,{'depiction':[]})
+  self.assertEqual(families,before)
+  vocabulary=build.read(ROOT/'data/depicts.toml')
+  for mutation,message in [('entry','Unknown depiction'),('pair','Expected bilingual pair'),('standing','editorial')]:
+   changed=copy.deepcopy(vocabulary);depiction=changed['depiction'][0]
+   if mutation=='entry':depiction['entries']=['missing-entry']
+   if mutation=='pair':depiction['terms']={'en':'unpaired'}
+   if mutation=='standing':depiction['standing']='attested'
+   with self.subTest(mutation=mutation),self.assertRaisesRegex(AssertionError,message):build.expand_depictions(copy.deepcopy(families),changed)
  def test_search_example_reading_and_unverified_claim(self):
   examples=build.load_examples();row=examples[0]['row'][0]
   row['reading']={'en':'unique example lookup','ja':'独自の読み'}

@@ -92,5 +92,531 @@
     "q": "no-such-meaning-xyz",
     "expected": [],
     "empty": true
+  },
+  {
+    "q": "cat",
+    "expected": [
+      "kaomojiya-cat"
+    ],
+    "excluded": [
+      "gattsu-pose-plain"
+    ]
+  },
+  {
+    "q": "ねこ",
+    "expected": [
+      "kaomojiya-cat"
+    ],
+    "excluded": [
+      "gattsu-pose-plain"
+    ]
+  },
+  {
+    "q": "dog",
+    "expected": [
+      "kaomojiya-dog"
+    ],
+    "excluded": [
+      "gattsu-pose-plain"
+    ]
+  },
+  {
+    "q": "いぬ",
+    "expected": [
+      "kaomojiya-dog"
+    ],
+    "excluded": [
+      "gattsu-pose-plain"
+    ]
+  },
+  {
+    "q": "ears",
+    "expected": [
+      "raised-ears-face",
+      "rounded-ears-face",
+      "kaomojiya-cat",
+      "kaomojiya-dog"
+    ],
+    "excluded": [
+      "gattsu-pose-plain"
+    ]
+  },
+  {
+    "q": "耳",
+    "expected": [
+      "raised-ears-face",
+      "rounded-ears-face",
+      "kaomojiya-cat",
+      "kaomojiya-dog"
+    ],
+    "excluded": [
+      "gattsu-pose-plain"
+    ]
+  },
+  {
+    "q": "paws",
+    "expected": [
+      "raised-paws",
+      "paws-roar"
+    ],
+    "excluded": [
+      "gattsu-pose-plain"
+    ]
+  },
+  {
+    "q": "前足",
+    "expected": [
+      "raised-paws",
+      "paws-roar"
+    ],
+    "excluded": [
+      "gattsu-pose-plain"
+    ]
+  },
+  {
+    "q": "bow",
+    "expected": [
+      "bow-lowered",
+      "bow-raised",
+      "two-frame-bow",
+      "bowing-hands",
+      "bow-apology",
+      "bowing-request",
+      "kaomojiya-apology-12",
+      "kaomojiya-apology-13",
+      "kaomojiya-apology-16",
+      "kaomojiya-apology-19"
+    ],
+    "excluded": [
+      "gattsu-pose-plain"
+    ]
+  },
+  {
+    "q": "おじぎ",
+    "expected": [
+      "bow-lowered",
+      "bow-raised",
+      "two-frame-bow",
+      "bowing-hands",
+      "bow-apology",
+      "bowing-request",
+      "kaomojiya-apology-12",
+      "kaomojiya-apology-13",
+      "kaomojiya-apology-16",
+      "kaomojiya-apology-19"
+    ],
+    "excluded": [
+      "gattsu-pose-plain"
+    ]
+  },
+  {
+    "q": "kneel",
+    "expected": [
+      "kaomojiya-apology-7",
+      "kaomojiya-apology-17",
+      "kaomojiya-apology-18"
+    ]
+  },
+  {
+    "q": "ひざまずく",
+    "expected": [
+      "kaomojiya-apology-7",
+      "kaomojiya-apology-17",
+      "kaomojiya-apology-18"
+    ]
+  },
+  {
+    "q": "table flip",
+    "expected": [
+      "wailing-table-flip"
+    ],
+    "excluded": [
+      "gattsu-pose-plain"
+    ]
+  },
+  {
+    "q": "ちゃぶ台返し",
+    "expected": [
+      "wailing-table-flip"
+    ],
+    "excluded": [
+      "gattsu-pose-plain"
+    ]
+  },
+  {
+    "q": "ice cream",
+    "expected": [
+      "wailing-table-flip"
+    ],
+    "excluded": [
+      "gattsu-pose-plain"
+    ]
+  },
+  {
+    "q": "アイスクリーム",
+    "expected": [
+      "wailing-table-flip"
+    ],
+    "excluded": [
+      "gattsu-pose-plain"
+    ]
+  },
+  {
+    "q": "sleep",
+    "expected": [
+      "small-face-sleep",
+      "closed-eyes-suyaa"
+    ],
+    "excluded": [
+      "gattsu-pose-plain"
+    ]
+  },
+  {
+    "q": "ねる",
+    "expected": [
+      "small-face-sleep",
+      "closed-eyes-suyaa"
+    ],
+    "excluded": [
+      "gattsu-pose-plain"
+    ]
+  },
+  {
+    "q": "wave",
+    "expected": [
+      "small-face-wave",
+      "wave-trail",
+      "waving-goodmorning",
+      "ime-004",
+      "ime-035",
+      "ime-036",
+      "ime-100",
+      "ime-128",
+      "kaomojiya-apology-30",
+      "kaomojiya-farewell-3",
+      "kaomojiya-farewell-1",
+      "kaomojiya-farewell-12",
+      "kaomojiya-farewell-9",
+      "kaomojiya-farewell-8",
+      "kaomojiya-farewell-2",
+      "kaomojiya-farewell-4",
+      "kaomojiya-farewell-5"
+    ]
+  },
+  {
+    "q": "手を振る",
+    "expected": [
+      "small-face-wave",
+      "wave-trail",
+      "waving-goodmorning",
+      "ime-004",
+      "ime-035",
+      "ime-036",
+      "ime-100",
+      "ime-128",
+      "kaomojiya-apology-30",
+      "kaomojiya-farewell-3",
+      "kaomojiya-farewell-1",
+      "kaomojiya-farewell-12",
+      "kaomojiya-farewell-9",
+      "kaomojiya-farewell-8",
+      "kaomojiya-farewell-2",
+      "kaomojiya-farewell-4",
+      "kaomojiya-farewell-5"
+    ]
+  },
+  {
+    "q": "fist pump",
+    "expected": [
+      "gattsu-pose-plain",
+      "gattsu-pose-sparkle",
+      "gattsu-pose-impact",
+      "gattsu-pose-quiet",
+      "gattsu-pose-accent",
+      "gattsu-pose-framed",
+      "gattsu-pose-guh",
+      "gattsu-pose-yoshi",
+      "gattsu-line-mouth-sparkle",
+      "ime-071",
+      "ime-166",
+      "ime-167",
+      "ime-184"
+    ]
+  },
+  {
+    "q": "ガッツポーズ",
+    "expected": [
+      "gattsu-pose-plain",
+      "gattsu-pose-sparkle",
+      "gattsu-pose-impact",
+      "gattsu-pose-quiet",
+      "gattsu-pose-accent",
+      "gattsu-pose-framed",
+      "gattsu-pose-guh",
+      "gattsu-pose-yoshi",
+      "gattsu-line-mouth-sparkle",
+      "ime-071",
+      "ime-166",
+      "ime-167",
+      "ime-184"
+    ]
+  },
+  {
+    "q": "raised arms",
+    "expected": [
+      "ime-009",
+      "ime-072",
+      "ime-115",
+      "ime-129",
+      "ime-180",
+      "ime-183",
+      "kaomojiya-happy",
+      "raised-arms-tears",
+      "wailing-table-flip",
+      "kaomojiya-cheer-18",
+      "kaomojiya-cheer-17",
+      "kaomojiya-cheer-13",
+      "kaomojiya-cheer-12",
+      "kaomojiya-cheer-14",
+      "kaomojiya-cheer-20",
+      "kaomojiya-cheer-16",
+      "kaomojiya-cheer-15"
+    ]
+  },
+  {
+    "q": "両手を上げる",
+    "expected": [
+      "ime-009",
+      "ime-072",
+      "ime-115",
+      "ime-129",
+      "ime-180",
+      "ime-183",
+      "kaomojiya-happy",
+      "raised-arms-tears",
+      "wailing-table-flip",
+      "kaomojiya-cheer-18",
+      "kaomojiya-cheer-17",
+      "kaomojiya-cheer-13",
+      "kaomojiya-cheer-12",
+      "kaomojiya-cheer-14",
+      "kaomojiya-cheer-20",
+      "kaomojiya-cheer-16",
+      "kaomojiya-cheer-15"
+    ]
+  },
+  {
+    "q": "raised hand",
+    "expected": [
+      "ime-127"
+    ]
+  },
+  {
+    "q": "挙手",
+    "expected": [
+      "ime-127"
+    ]
+  },
+  {
+    "q": "nod",
+    "expected": [
+      "nod-lowered",
+      "nod-raised",
+      "four-frame-nod"
+    ]
+  },
+  {
+    "q": "うなずく",
+    "expected": [
+      "nod-lowered",
+      "nod-raised",
+      "four-frame-nod"
+    ]
+  },
+  {
+    "q": "head scratch",
+    "expected": [
+      "head-scratch"
+    ]
+  },
+  {
+    "q": "頭をかく",
+    "expected": [
+      "head-scratch"
+    ]
+  },
+  {
+    "q": "eye rub",
+    "expected": [
+      "sleepy-eye-rub",
+      "sleepy-goodnight",
+      "ime-104",
+      "ime-106"
+    ]
+  },
+  {
+    "q": "目をこする",
+    "expected": [
+      "sleepy-eye-rub",
+      "sleepy-goodnight",
+      "ime-104",
+      "ime-106"
+    ]
+  },
+  {
+    "q": "pat",
+    "expected": [
+      "ime-164"
+    ]
+  },
+  {
+    "q": "なでる",
+    "expected": [
+      "ime-164"
+    ]
+  },
+  {
+    "q": "peek",
+    "expected": [
+      "ime-125"
+    ]
+  },
+  {
+    "q": "のぞく",
+    "expected": [
+      "ime-125"
+    ]
+  },
+  {
+    "q": "holding hands",
+    "expected": [
+      "joined-smiles",
+      "crowd-kitaa",
+      "three-person-yes"
+    ]
+  },
+  {
+    "q": "手をつなぐ",
+    "expected": [
+      "joined-smiles",
+      "crowd-kitaa",
+      "three-person-yes"
+    ]
+  },
+  {
+    "q": "recline",
+    "expected": [
+      "long-recline",
+      "sideways-slump"
+    ]
+  },
+  {
+    "q": "横たわる",
+    "expected": [
+      "long-recline",
+      "sideways-slump"
+    ]
+  },
+  {
+    "q": "head turn",
+    "expected": [
+      "rotation-front",
+      "rotation-left-profile",
+      "rotation-left-three-quarter",
+      "rotation-right-three-quarter",
+      "rotation-back",
+      "rotation-right-profile",
+      "rotating-kitaa"
+    ]
+  },
+  {
+    "q": "顔を回す",
+    "expected": [
+      "rotation-front",
+      "rotation-left-profile",
+      "rotation-left-three-quarter",
+      "rotation-right-three-quarter",
+      "rotation-back",
+      "rotation-right-profile",
+      "rotating-kitaa"
+    ]
+  },
+  {
+    "q": "side profile",
+    "expected": [
+      "rotation-left-profile",
+      "rotation-left-three-quarter",
+      "rotation-right-profile",
+      "rotation-right-three-quarter",
+      "crowd-left",
+      "crowd-right"
+    ]
+  },
+  {
+    "q": "横顔",
+    "expected": [
+      "rotation-left-profile",
+      "rotation-left-three-quarter",
+      "rotation-right-profile",
+      "rotation-right-three-quarter",
+      "crowd-left",
+      "crowd-right"
+    ]
+  },
+  {
+    "q": "covered face",
+    "expected": [
+      "ime-015",
+      "ime-103",
+      "ime-141",
+      "kaomojiya-shy"
+    ]
+  },
+  {
+    "q": "顔を覆う",
+    "expected": [
+      "ime-015",
+      "ime-103",
+      "ime-141",
+      "kaomojiya-shy"
+    ]
+  },
+  {
+    "q": "covered mouth",
+    "expected": [
+      "covered-mouth-laugh"
+    ]
+  },
+  {
+    "q": "口を覆う",
+    "expected": [
+      "covered-mouth-laugh"
+    ]
+  },
+  {
+    "q": "hands on head",
+    "expected": [
+      "ime-110"
+    ]
+  },
+  {
+    "q": "頭を抱える",
+    "expected": [
+      "ime-110"
+    ]
+  },
+  {
+    "q": "wink",
+    "expected": [
+      "ime-004",
+      "ime-095"
+    ]
+  },
+  {
+    "q": "ウインク",
+    "expected": [
+      "ime-004",
+      "ime-095"
+    ]
   }
 ]
