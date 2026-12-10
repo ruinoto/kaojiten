@@ -5,11 +5,11 @@
   "custodian": "3d134ef0ba56bdc5",
   "custody_deadline": "2026-12-10T21:02:16Z",
   "mode": "swarm",
-  "reason": "Three independent catalogue-growth peers in own clones. Native archives=0; verified terminal retirements=0; outstanding custody=3. No CI waits; source network access requested.",
+  "reason": "First peer completed; independent depart verifies work preserved. Native archives=0; verified terminal retirements=1; outstanding custody=2. Ten faces merged via PR20 and corrections PR23; IME/action batches continue, no CI waits.",
   "requested": 3,
   "started": 3,
   "started_at": "2026-12-10T19:02:16Z",
   "state": "active",
   "unarchived": 3,
-  "updated_at": "2026-12-10T19:03:02Z"
+  "updated_at": "2026-12-10T19:13:59Z"
 }
