@@ -9,3 +9,6 @@ key = "lexicon-and-evidence--journal-face-gaps--integrate"
 next = "Run exact-head merge gates, integrate PR 5, preserve independent reading in journal and delta, release and depart."
 priority = 3
 state = "waiting"
+waiter_holder = "codex"
+waiter_session = "6b8579e15f25"
+waiter_until = 1796910340
