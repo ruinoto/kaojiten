@@ -4,11 +4,12 @@ description: Use when changing glyphs, fonts, specimen layout or copying. Not wh
 ---
 
 1. Compare exact code points with each lock and reject direction controls.
-2. Check bundled font cmaps cover every specimen character including Arabic waw, Latin small capital U, combining marks, symbols and half-width kana.
-3. Keep specimens LTR-isolated with lang ja; never put controls in strings.
-4. Run clipboard readback for every entry at phone and desktop sizes.
-5. Verify the punctuation/waw/effect Range ordering fixture, plus performances and reduced motion.
+2. After any site-facing text or glyph changes, regenerate offline WOFF2 subsets with `python3 .agents/skills/kaojiten-verify-glyphs/scripts/subset_fonts.py`. Install the pinned editing dependencies from `.agents/skills/kaojiten-verify-glyphs/scripts/requirements.txt` beforehand. Original TTFs and their licenses live in `vendor/fonts/`; only committed WOFF2s and licenses in `assets/fonts/` ship. The script reads all shared TOML strings and generated Unicode anatomy labels and generator/browser source characters, preserves layout tables and variable weights, then records each saved font's actual cmap and SHA-256 in `assets/fonts/manifest.json`. It does not fetch anything.
+3. Run the same script with --check after building. It compares actual WOFF2 cmaps, regenerates into a temporary directory and checks byte-identical results. The stdlib build and tests verify manifest hashes, unicode ranges, every built page's text/labels plus dynamic UI corpus, and a strict total of 400,000 font bytes. Never bypass missing-character failures; regenerate. Check Arabic waw, Latin small capital U, combining marks, symbols and half-width kana.
+4. Keep specimens LTR-isolated with lang ja; never put controls in strings.
+5. Run clipboard readback for every entry at phone and desktop sizes.
+6. Verify the punctuation/waw/effect Range ordering fixture, plus performances and reduced motion.
 
-Touches: `data/families/`, `assets/fonts/`, `assets/style.css`, `tests/browser.cjs`.
+Touches: `data/families/`, `assets/fonts/`, `assets/style.css`, `tests/browser.cjs`, `font_assets.py`, `data/fonts.toml`, `assets/fonts/manifest.json`, `vendor/fonts/`, `.agents/skills/kaojiten-verify-glyphs/scripts/subset_fonts.py`, `.agents/skills/kaojiten-verify-glyphs/scripts/requirements.txt`.
 
 Verification: `test_build.py`, `tests/browser.cjs`; run `python3 test_build.py` and, when applicable, `node tests/browser.cjs`.

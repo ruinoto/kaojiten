@@ -2,6 +2,7 @@
 """Offline stdlib checks for data, generator, documentation and static output."""
 import copy,hashlib,json,pathlib,re,shutil,subprocess,tempfile,unittest
 from unittest.mock import patch
+import font_assets
 import build
 from catalog import prepare,compose,lock,boundary
 ROOT=build.ROOT
@@ -60,7 +61,7 @@ class BuildTests(unittest.TestCase):
   with tempfile.TemporaryDirectory() as directory:
    root=pathlib.Path(directory)
    for name in ('data','.agents'):shutil.copytree(ROOT/name,root/name)
-   for name in ('build.py','catalog.py'):shutil.copyfile(ROOT/name,root/name)
+   for name in ('build.py','catalog.py','font_assets.py'):shutil.copyfile(ROOT/name,root/name)
    command=['python3',str(root/'.agents/skills/kaojiten-compose-variants/scripts/compose.py'),'gattsu-pose','--choose','sparkle','--id','chosen-test','--name','Test sparkle','試作のきらめき','--usage','A test.','試作。','--note','Original arrangement.','独自の組み合わせ。','--gesture','fist-pump','--effect','sparkle','--intensity','2']
    subprocess.run(command,check=True,capture_output=True)
    data=build.read(root/'data/families/gattsu-pose.toml');entry=data['entry'][-1]
@@ -93,7 +94,27 @@ class BuildTests(unittest.TestCase):
      asset=build.OUT/url.lstrip('/');self.assertTrue(asset.exists())
      self.assertIn(hashlib.sha256(asset.read_bytes()).hexdigest()[:16],url)
   css=next((build.OUT/'assets').glob('*.css')).read_text()
-  for url in re.findall(r"url\('([^']+)'\)",css):self.assertRegex(url,r'\.[a-f0-9]{16}\.ttf$');self.assertTrue((build.OUT/url.lstrip('/')).exists())
+  for url in re.findall(r"url\('([^']+)'\)",css):self.assertRegex(url,r'\.[a-f0-9]{16}\.woff2$');self.assertTrue((build.OUT/url.lstrip('/')).exists())
+ def test_font_subsets(self):
+  build.build(dev=True)
+  required=font_assets.page_characters(build.OUT)|font_assets.source_characters()
+  total=font_assets.verify(build.OUT/'assets',required)
+  self.assertLessEqual(total,400_000)
+  css=next((build.OUT/'assets').glob('*.css')).read_text()
+  faces=re.findall(r'@font-face\{([^}]+)\}',css)
+  manifest=json.loads((ROOT/'assets/fonts/manifest.json').read_text())
+  self.assertEqual(len(faces),len(manifest))
+  for face in faces:
+   self.assertIn("format('woff2')",face)
+   name=next(name for name in manifest if '/'+name+'.' in face)
+   self.assertIn('unicode-range:'+manifest[name]['unicode_range'],face)
+  with self.assertRaisesRegex(AssertionError,'Missing subset coverage'):
+   font_assets.verify(build.OUT/'assets',required|{0x10FFFF})
+  with patch.object(font_assets,'BUDGET',total-1):
+   with self.assertRaisesRegex(AssertionError,'exceeds'):font_assets.verify(build.OUT/'assets',required)
+  with tempfile.TemporaryDirectory() as directory:
+   target=pathlib.Path(directory)/'new.html';target.write_text('<p>未収録𠀀</p><span aria-label="𠮷">&#x2727;</span>')
+   self.assertTrue({0x20000,0x20bb7,0x2727}<=font_assets.page_characters(pathlib.Path(directory)))
  def test_dirty_refusal(self):
   probe=ROOT/'dirty-test-probe';probe.write_text('test')
   try:

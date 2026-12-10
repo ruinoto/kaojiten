@@ -1,6 +1,6 @@
 /* Repeatable browser checks. npm install; npx playwright install chromium; node tests/browser.cjs */
 const {chromium}=require('playwright');
-const {spawn}=require('node:child_process');
+const {spawn,execFileSync}=require('node:child_process');
 const assert=require('node:assert/strict');
 const fs=require('node:fs');
 const path=require('node:path');
@@ -50,6 +50,15 @@ const controls=/[\u200e\u200f\u202a-\u202e\u2066-\u2069]/;
   const nodes=await session.send('DOM.querySelectorAll',{nodeId:doc.root.nodeId,selector:'.specimen [data-part]'});
   const fontNames=new Set();for(const nodeId of nodes.nodeIds){const {fonts}=await session.send('CSS.getPlatformFontsForNode',{nodeId});for(const f of fonts){if(f.glyphCount){assert(f.isCustomFont,`unvendored font ${f.familyName}`);fontNames.add(f.familyName);}}}
   assert([...fontNames].some(n=>n.includes('Arabic')));assert([...fontNames].some(n=>n.includes('Symbols')));
+  // Exercise the full page and dynamic-UI repertoire against the actual browser
+  // font stack, not only a manifest or document.fonts.check().
+  const corpus=JSON.parse(execFileSync('python3',['-c',"import json,font_assets;print(json.dumps(''.join(map(chr,sorted(font_assets.source_characters()|font_assets.page_characters(font_assets.ROOT/'_site'))))))"],{encoding:'utf8'}));
+  await page.evaluate(text=>{const probe=document.createElement('div');probe.id='font-coverage-probe';probe.style.cssText='font-family:JP,Latin,Arabic,Symbols,sans-serif;white-space:pre-wrap';probe.textContent=text;document.body.append(probe);},corpus);
+  await page.evaluate(()=>document.fonts.ready);
+  const probeNode=await session.send('DOM.querySelector',{nodeId:doc.root.nodeId,selector:'#font-coverage-probe'});
+  const probeFonts=await session.send('CSS.getPlatformFontsForNode',{nodeId:probeNode.nodeId});
+  assert(probeFonts.fonts.length);for(const f of probeFonts.fonts)if(f.glyphCount)assert(f.isCustomFont,`Page corpus fell back to ${f.familyName}`);
+  await page.locator('#font-coverage-probe').evaluate(n=>n.remove());
   const order=await page.evaluate(()=>{
    const fixture=document.createElement('bdi');fixture.dir='ltr';fixture.lang='ja';fixture.style.cssText='font-family:JP,Latin,Arabic,Symbols,sans-serif;font-size:40px;white-space:pre';fixture.textContent='( •̀_•́ )و彡✧';document.body.append(fixture);
    const text=fixture.firstChild;const rect=c=>{const i=text.textContent.indexOf(c),r=document.createRange();r.setStart(text,i);r.setEnd(text,i+1);return r.getBoundingClientRect().x;};

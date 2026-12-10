@@ -2,6 +2,7 @@
 """Deterministic, offline, standard-library static publisher. Python 3.11+."""
 import argparse, hashlib, html, json, pathlib, re, shutil, subprocess, tomllib, unicodedata
 from catalog import prepare
+from font_assets import verify as verify_fonts, page_characters, source_characters
 ROOT=pathlib.Path(__file__).resolve().parent
 OUT=ROOT/'_site'
 LANGS=('en','ja')
@@ -61,10 +62,17 @@ def build(dev=False):
  def asset(name,data):
   p=pathlib.Path(name); filename=p.stem+'.'+hashlib.sha256(data).hexdigest()[:16]+p.suffix
   (OUT/'assets'/filename).write_bytes(data);return '/assets/'+filename
- fonts={p.stem:asset(p.name,p.read_bytes()) for p in sorted((ROOT/'assets/fonts').glob('*.ttf'))}
+ fonts={p.stem:asset(p.name,p.read_bytes()) for p in sorted((ROOT/'assets/fonts').glob('*.woff2'))}
  for p in sorted((ROOT/'assets/fonts').glob('*.txt')): shutil.copyfile(p,OUT/'assets'/p.name)
  css=(ROOT/'assets/style.css').read_text()
- for name,url in fonts.items():css=css.replace('@'+name+'@',url)
+ manifest=json.loads((ROOT/'assets/fonts/manifest.json').read_text())
+ font_config=read(ROOT/'data/fonts.toml')
+ assert set(fonts)==set(manifest)==set(font_config)
+ faces=[]
+ for name,url in sorted(fonts.items()):
+  config=font_config[name]
+  faces.append(f"@font-face{{font-family:{config['family']};src:url('{url}') format('woff2');font-weight:{config['weight']};font-display:swap;unicode-range:{manifest[name]['unicode_range']}}}")
+ css='\n'.join(faces)+'\n'+css
  cssurl=asset('style.css',css.encode()); jsurl=asset('app.js',(ROOT/'assets/app.js').read_bytes()); rootjs=asset('root.js',(ROOT/'assets/root.js').read_bytes())
  # Include full Unicode case folding differences so browser search matches Python's key.
  fold={chr(i):chr(i).casefold() for i in range(0x110000) if chr(i).casefold()!=chr(i).lower()}
@@ -121,6 +129,7 @@ def build(dev=False):
  write('index.html',f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(ui["title"]["en"])} / {esc(ui["title"]["ja"])}</title><script src="{rootjs}" defer></script></head><body><a href="/en/" lang="en">{esc(ui["switch_en"]["en"])}</a> / <a href="/ja/" lang="ja">{esc(ui["switch_ja"]["ja"])}</a><noscript><p><a href="/en/">{esc(ui["switch_en"]["en"])}</a> / <a href="/ja/">{esc(ui["switch_ja"]["ja"])}</a></p></noscript></body></html>')
  write('source.json',json.dumps({'repo':'ruinoto/kaojiten','commit':commit},sort_keys=True)+'\n')
  assert {str(p.relative_to(OUT/'en')) for p in (OUT/'en').rglob('*.html')}=={str(p.relative_to(OUT/'ja')) for p in (OUT/'ja').rglob('*.html')}
+ verify_fonts(OUT/'assets',page_characters(OUT)|source_characters())
  print(f'Built {len(entries)} entries in two languages at {commit}')
 if __name__=='__main__':
  parser=argparse.ArgumentParser();parser.add_argument('--dev',action='store_true');build(parser.parse_args().dev)

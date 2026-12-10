@@ -17,4 +17,15 @@ node tests/browser.cjs
 
 See [AGENTS.md](AGENTS.md) for source invariants and the shared skills. Effects and performances are reusable TOML data. Candidate compositions are printed for human selection by `.agents/skills/kaojiten-compose-variants/scripts/compose.py`. Display and clipboard strings never undergo normalization; only search keys do.
 
-Fonts are full, unmodified Noto Sans JP, Noto Sans, Noto Sans Arabic, Noto Sans Symbols 2 and Noto Sans Mono from the Google Fonts repository, bundled in `assets/fonts/` with each OFL license. No font network requests occur at build or runtime. Browser checks verify the actual rendered font runs and all exact clipboard strings. `CHROMIUM_PATH` may select a local Chromium for tests.
+Font downloads are committed WOFF2 subsets of Noto Sans JP, Noto Sans, Noto Sans Arabic, Noto Sans Symbols 2 and Noto Sans Mono, with OFL licenses. Original TTFs stay in `vendor/fonts/` as offline regeneration inputs and never ship. The build emits exact `unicode-range` declarations and enforces coverage and a 400,000-byte font budget using a hash-verified cmap manifest. Browser checks also verify actual rendered fonts across the page and dynamic UI repertoire.
+
+After changing text, regenerate and verify subsets (editing tools only; the site build remains stdlib-only):
+
+```
+python3 -m pip install -r .agents/skills/kaojiten-verify-glyphs/scripts/requirements.txt
+python3 .agents/skills/kaojiten-verify-glyphs/scripts/subset_fonts.py
+python3 build.py --dev
+python3 .agents/skills/kaojiten-verify-glyphs/scripts/subset_fonts.py --check
+```
+
+The generator uses committed local originals, retains shaping tables and weight variations, and writes a coverage manifest from the saved subset cmaps. CI checks the actual cmaps and byte-identical regeneration. `CHROMIUM_PATH` may select a local Chromium for browser tests.

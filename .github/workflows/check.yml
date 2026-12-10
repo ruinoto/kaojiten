@@ -18,4 +18,6 @@ jobs:
       - run: npx playwright install --with-deps chromium
       - run: python3 build.py
       - run: python3 test_build.py
+      - run: python3 -m pip install -r .agents/skills/kaojiten-verify-glyphs/scripts/requirements.txt
+      - run: python3 .agents/skills/kaojiten-verify-glyphs/scripts/subset_fonts.py --check
       - run: node tests/browser.cjs

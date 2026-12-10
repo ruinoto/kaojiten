@@ -1,0 +1,16 @@
+# Machine-only font configuration; public labels remain in paired UI data.
+[notosansjp]
+family = "JP"
+weight = "100 900"
+[notosans]
+family = "Latin"
+weight = "100 900"
+[notosansarabic]
+family = "Arabic"
+weight = "100 900"
+[notosanssymbols]
+family = "Symbols"
+weight = "400"
+[notosansmono]
+family = "Mono"
+weight = "100 900"
