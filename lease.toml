@@ -1,0 +1,10 @@
+id = "personas-and-rituals"
+holder = "codex"
+instance = "776852a392dee3a9"
+session = "318fda8c7002"
+claimed_at = "2026-12-10T19:57:35+00:00"
+expires = "2026-12-11T03:57:35+00:00"
+owned_paths = ["reference.py", "views.py", "tests/test_reference.py", "data/examples/"]
+mechanisms = ["construction-persona", "expected-replies"]
+base = "d7c67136838183f49839d6854f6c8b3e6bdfda05"
+released = false
