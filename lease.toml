@@ -1,10 +1,10 @@
 id = "feeling-search-concepts"
 holder = "codex"
 instance = "419f45aca197797a"
-session = "b8d2f30ca626"
-claimed_at = "2026-12-10T14:45:32+00:00"
-expires = "2026-12-10T22:45:32+00:00"
-owned_paths = ["build.py", "feelings.py", "data/feelings.toml", "tests/test_feelings.py", "tests/browser.cjs", ".agents/skills/kaojiten-feeling-vocabulary/SKILL.md"]
+session = "3f55ae7956d4"
+claimed_at = "2026-12-10T14:48:24+00:00"
+expires = "2026-12-10T22:48:24+00:00"
+owned_paths = ["test_build.py", "build.py", "feelings.py", "data/feelings.toml", "tests/test_feelings.py", "tests/browser.cjs", ".agents/skills/kaojiten-feeling-vocabulary/SKILL.md"]
 mechanisms = ["feeling-search-concepts"]
-base = "630e578cb997a4eeb33ac56e61678ed2dbb6d0fd"
-released = true
+base = "340f6fddc761b9e48cb3a0adb03bb1625b4398d9"
+released = false
