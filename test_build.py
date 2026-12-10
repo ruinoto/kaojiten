@@ -44,7 +44,7 @@ class BuildTests(unittest.TestCase):
    with patch.object(build,'read',side_effect=changed):
     with self.assertRaises(AssertionError,msg=mutation):build.load()
  def test_skills(self):
-  skills=list((ROOT/'.agents/skills').glob('*/SKILL.md'));self.assertEqual(len(skills),11)
+  skills=list((ROOT/'.agents/skills').glob('*/SKILL.md'));self.assertEqual(len(skills),14)
   for path in skills:
    text=path.read_text();m=re.match(r'---\nname: ([a-z-]+)\ndescription: (.+)\n---\n',text)
    self.assertIsNotNone(m,path);self.assertEqual(m[1],path.parent.name);self.assertIn('Use when',m[2]);self.assertIn('Not when',m[2])

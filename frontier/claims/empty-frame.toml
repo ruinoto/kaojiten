@@ -1,0 +1,17 @@
+id = "empty-frame"
+title = "An empty frame around full cells"
+kind = "build"
+zone = "smooth"
+needs = ["shell"]
+priority = 3
+status = "open"
+programme = false
+owned_paths = ["reference.py", "copy_lint.py", "font_assets.py", ".agents/skills/", "build.py", "assets/", "data/", "tests/", "test_build.py"]
+mechanisms = ["empty-frame"]
+needs_louis = ""
+question = "An empty frame around full cells"
+why = "Advance the evidence-first bilingual specimen; verify existing shipped claims as well as proposals."
+stop_test = "Before work, freeze the question, evidence locators and a finite effort budget. margins outside the field, none inside it"
+done_when = "Integrate one evidenced contribution at its exact PR head, or preserve a precise bounded obstruction and handoff; leave a delta and depart."
+premises = ["docs/journal/2026-12-10-hyperdensity.md"]
+links = ["docs/journal/2026-12-10-hyperdensity.md"]

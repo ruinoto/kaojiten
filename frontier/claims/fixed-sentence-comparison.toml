@@ -1,0 +1,17 @@
+id = "fixed-sentence-comparison"
+title = "Compare faces holding the sentence fixed"
+kind = "build"
+zone = "smooth"
+needs = ["shell"]
+priority = 3
+status = "open"
+programme = false
+owned_paths = ["data/", "build.py", "tests/", "test_build.py"]
+mechanisms = ["fixed-sentence-comparison"]
+needs_louis = ""
+question = "Compare faces holding the sentence fixed"
+why = "Advance the evidence-first bilingual specimen; verify existing shipped claims as well as proposals."
+stop_test = "Before work, freeze the question, evidence locators and a finite effort budget. Keep disputed dates and interpretations separately attributed; unknown claims stay unpublished."
+done_when = "Integrate one evidenced contribution at its exact PR head, or preserve a precise bounded obstruction and handoff; leave a delta and depart."
+premises = ["docs/journal/2026-12-10-kaomoji-as-vernacular.md"]
+links = ["docs/journal/2026-12-10-kaomoji-as-vernacular.md"]

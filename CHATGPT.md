@@ -1,0 +1,1 @@
+Read [AGENTS.md](AGENTS.md) and execute its entry loop. Procedures live in frontier/ and .agents/skills/. Harness mechanics and verified limitations are in frontier/HARNESS-PROFILES.md; no runtime inherits another runtime’s tools.

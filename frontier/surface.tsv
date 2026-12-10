@@ -1,0 +1,31 @@
+target	part	what	documented	verified	state	evidence	claims
+yomi-candidate-strip	yomi-candidate-strip	`yomi` readings on every entry; search behaves as a numbered candidate strip (1–9 copies)	unknown	unknown	unverified coverage	docs/journal/2026-12-10-hyperdensity.md	yomi-candidate-strip readings-and-ime
+ime-export	ime-export	Build also emits IME dictionaries (Google 日本語入力 and MS-IME formats) from the same data	unknown	unknown	unverified coverage	docs/journal/2026-12-10-hyperdensity.md	ime-export readings-and-ime
+specimen-aa-alignment	specimen-aa-alignment	Specimens in BIZ UDPGothic, at text size	unknown	unknown	unverified coverage	docs/journal/2026-12-10-hyperdensity.md	specimen-aa-alignment typography-and-glyphs
+single-plane-expansion	single-plane-expansion	One page per locale; the whole lexicon as one field; detail expands in place	unknown	unknown	unverified coverage	docs/journal/2026-12-10-hyperdensity.md	single-plane-expansion dense-views
+family-matrices	family-matrices	Families as equal-celled matrices (effect × intensity), base face fixed	unknown	unknown	unverified coverage	docs/journal/2026-12-10-hyperdensity.md	family-matrices dense-views
+grayscale-variation	grayscale-variation	Variation marked by the smallest legible contrast	unknown	unknown	unverified coverage	docs/journal/2026-12-10-hyperdensity.md	grayscale-variation dense-views
+specimen-multiple-actions	specimen-multiple-actions	One element does several jobs: the specimen copies, links, filters by part, marks the diff	unknown	unknown	unverified coverage	docs/journal/2026-12-10-hyperdensity.md	specimen-multiple-actions dense-views
+fixed-columns	fixed-columns	Fixed column positions across views	unknown	unknown	unverified coverage	docs/journal/2026-12-10-hyperdensity.md	fixed-columns dense-views
+paired-japanese-lint	paired-japanese-lint	Japanese never as ornament	unknown	unknown	unverified coverage	docs/journal/2026-12-10-hyperdensity.md	paired-japanese-lint localisation-and-copy
+empty-frame	empty-frame	An empty frame around full cells	unknown	unknown	unverified coverage	docs/journal/2026-12-10-hyperdensity.md	empty-frame dense-views
+construction-persona	construction-persona	Construction and persona attached to a sense	unknown	unknown	unverified coverage	docs/journal/2026-12-10-kaomoji-in-context.md	construction-persona senses-and-constructions
+expected-replies	expected-replies	Multi-turn rituals and expected replies	unknown	unknown	unverified coverage	docs/journal/2026-12-10-kaomoji-in-context.md	expected-replies senses-and-constructions
+attributed-role-schemes	attributed-role-schemes	Keep competing role schemes as attributed claims	unknown	unknown	unverified coverage	docs/journal/2026-12-10-kaomoji-in-context.md	attributed-role-schemes senses-and-constructions
+mimetic-combinations	mimetic-combinations	Face plus mimetic word or speech combinations	unknown	unknown	unverified coverage	docs/journal/2026-12-10-kaomoji-in-context.md	mimetic-combinations senses-and-constructions
+string-frame-performance	string-frame-performance	Author performances from frames already in the string	unknown	unknown	unverified coverage	docs/journal/2026-12-10-kaomoji-in-context.md	string-frame-performance performances
+base-form-parts	base-form-parts	Verify 原形 and attributed parts model	unknown	unknown	unverified coverage	docs/journal/2026-12-10-kaomoji-in-context.md	base-form-parts senses-and-constructions
+bare-sentence-row	bare-sentence-row	Bare sentence as a comparison row	unknown	unknown	unverified coverage	docs/journal/2026-12-10-kaomoji-in-context.md	bare-sentence-row senses-and-constructions
+evidence-per-sense	evidence-per-sense	Separate senses with evidence per assertion	unknown	unknown	unverified coverage	docs/journal/2026-12-10-kaomoji-as-vernacular.md	evidence-per-sense lexicon-and-evidence
+fixed-sentence-comparison	fixed-sentence-comparison	Compare faces holding the sentence fixed	unknown	unknown	unverified coverage	docs/journal/2026-12-10-kaomoji-as-vernacular.md	fixed-sentence-comparison lexicon-and-evidence
+verify-reading-order	verify-reading-order	Verify outstanding journal sources in reading order	unknown	unknown	unverified coverage	docs/journal/2026-12-10-kaomoji-as-vernacular.md	verify-reading-order lexicon-and-evidence
+dictionary-data	dictionary-data	Shared TOML + build.py	unknown	unknown	unverified coverage	docs/ideas.md	dictionary-data build-and-verification
+aligned-effects	aligned-effects	Family base and aligned effects	unknown	unknown	unverified coverage	docs/ideas.md	aligned-effects build-and-verification
+effect-composition	effect-composition	Effect vocabulary + composition declarations	unknown	unknown	unverified coverage	docs/ideas.md	effect-composition build-and-verification
+part-smil	part-smil	Part-based SMIL recipes	unknown	unknown	unverified coverage	docs/ideas.md	part-smil build-and-verification
+bilingual-search	bilingual-search	Shared bilingual search keys and code point n-grams	unknown	unknown	unverified coverage	docs/ideas.md	bilingual-search build-and-verification
+font-subsets	font-subsets	Character corpus + offline WOFF2 subset generator + coverage manifest	unknown	unknown	unverified coverage	docs/ideas.md	font-subsets build-and-verification
+typed-text	typed-text	BIZ UDGothic font configuration + compact comparison tokens	unknown	unknown	unverified coverage	docs/ideas.md	typed-text build-and-verification
+reference-copy	reference-copy	Paired dictionary wording + copy lint policy	unknown	unknown	unverified coverage	docs/ideas.md	reference-copy build-and-verification
+sense-example-rows	sense-example-rows	Entry senses, attributed claims and example rows	unknown	unknown	unverified coverage	docs/ideas.md	sense-example-rows build-and-verification
+dense-reference-view	dense-reference-view	Anchored expandable rows + effect/intensity matrix + counted facets	unknown	unknown	unverified coverage	docs/ideas.md	dense-reference-view build-and-verification
