@@ -19,7 +19,7 @@ bare-sentence-row	bare-sentence-row	Bare sentence as a comparison row	unknown	un
 evidence-per-sense	evidence-per-sense	Separate senses with evidence per assertion	unknown	unknown	unverified coverage	docs/journal/2026-12-10-kaomoji-as-vernacular.md	evidence-per-sense lexicon-and-evidence
 fixed-sentence-comparison	fixed-sentence-comparison	Compare faces holding the sentence fixed	unknown	unknown	unverified coverage	docs/journal/2026-12-10-kaomoji-as-vernacular.md	fixed-sentence-comparison lexicon-and-evidence
 verify-reading-order	verify-reading-order	Verify outstanding journal sources in reading order	unknown	unknown	unverified coverage	docs/journal/2026-12-10-kaomoji-as-vernacular.md	verify-reading-order lexicon-and-evidence
-dictionary-data	dictionary-data	Shared TOML + build.py	unknown	unknown	unverified coverage	docs/ideas.md	dictionary-data build-and-verification
+dictionary-data	dictionary-data	Shared TOML + build.py	unknown	unknown	two journal exchanges inventoried against pinned entries; primary usage unverified	docs/ideas.md research/lexicon-and-evidence/journal-face-gaps/README.md docs/journal/2026-12-10-journal-face-gaps.md	dictionary-data build-and-verification lexicon-and-evidence
 aligned-effects	aligned-effects	Family base and aligned effects	unknown	unknown	unverified coverage	docs/ideas.md	aligned-effects build-and-verification
 effect-composition	effect-composition	Effect vocabulary + composition declarations	unknown	unknown	unverified coverage	docs/ideas.md	effect-composition build-and-verification
 part-smil	part-smil	Part-based SMIL recipes	unknown	unknown	unverified coverage	docs/ideas.md	part-smil build-and-verification
