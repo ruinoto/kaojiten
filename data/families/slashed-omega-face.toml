@@ -1,0 +1,15 @@
+"id" = "slashed-omega-face"
+"name" = { "en" = "Omega face with slashes", "ja" = "ωの顔文字、///" }
+"short" = { "en" = "Omega face with slashes", "ja" = "ωの顔文字、///" }
+"note" = { "en" = "Three slashes inside the face.", "ja" = "顔文字の内に///。" }
+"base" = "(///´ω｀)"
+
+[[entry]]
+"id" = "slashed-omega-face"
+"glyph" = "(///´ω｀)"
+"codepoints" = "0028 002F 002F 002F 00B4 03C9 FF40 0029"
+"gesture" = "response"
+"effect" = "plain"
+"name" = { "en" = "Omega face with slashes", "ja" = "ωの顔文字、///" }
+"usage" = { "en" = "In a reply to a statement.", "ja" = "発言への返答に。" }
+"provenance" = { "kind" = "sourced", "source" = "unknown", "note" = { "en" = "Origin unknown.", "ja" = "起源不明。" } }
