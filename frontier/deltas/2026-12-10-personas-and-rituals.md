@@ -1,6 +1,6 @@
 claim: personas-and-rituals
 by: codex
-outcome: review
+outcome: partial
 evidence: docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md; data/families/; reference.py; views.py; build.py
 
 Owner-directed scope: integrate pending PRs #16 and #17 first, then publish the
