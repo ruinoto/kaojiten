@@ -1,0 +1,103 @@
+#!/usr/bin/env python3
+"""Offline stdlib checks for data, generator, documentation and static output."""
+import copy,hashlib,json,pathlib,re,shutil,subprocess,tempfile,unittest
+from unittest.mock import patch
+import build
+from catalog import prepare,compose,lock,boundary
+ROOT=build.ROOT
+class BuildTests(unittest.TestCase):
+ def test_data(self):
+  ui,tags,fs=build.load();self.assertEqual(len(fs[0]['entry']),8)
+  base='( •̀ᴗ•́ )و'
+  expected=[base,base+'彡✧',base+'≡✦',base+' \u0311\u0311✧',base+' ˎˊ˗','˗ˏˋ '+base+' ˎˊ˗',base+' \u0311\u0311 ｸﾞｯ',base+' ﾖｼｯ']
+  self.assertEqual([e['glyph'] for e in fs[0]['entry']],expected)
+  self.assertTrue(all(build.key(e['glyph']) in e['search'] for f in fs for e in f['entry']))
+ def test_reject_invalid(self):
+  _,_,fs=build.load();effects=build.read(ROOT/'data/effects.toml');ps=build.read(ROOT/'data/performances.toml')
+  for mutation in ('lock','compose','part','performance','boundary','timing'):
+   families=copy.deepcopy(fs);perfs=copy.deepcopy(ps)
+   if mutation=='lock':families[0]['entry'][0]['codepoints']='0000'
+   if mutation=='compose':families[0]['entry'][0]['compose']=['missing']
+   if mutation=='part':perfs['pump-spark']['steps'][0]['part']='leg'
+   if mutation=='performance':families[0]['entry'][0]['performance']='missing'
+   if mutation=='boundary':families[0]['face']='( •';families[0]['arm']='̀ᴗ•́ )و'
+   if mutation=='timing':perfs['pump-spark']['steps'][1]['begin']='face+0.1s'
+   with self.assertRaises(AssertionError,msg=mutation):prepare(families,effects,perfs,build.paired)
+  for pair in ({'en':'x'},{'en':'x','ja':''}):
+   with self.assertRaises(AssertionError):build.paired(pair)
+ def test_boundaries(self):
+  for left,right in [(' ','\u0311'),('a','\u0301'),('👍','🏻'),('🇯','🇵'),('ᄀ','ᅡ')]:self.assertFalse(boundary(left,right))
+  self.assertTrue(boundary('و',' \u0311\u0311✧'))
+ def test_source_rejections(self):
+  original=build.read
+  for mutation in ('direction','codepoints','pair','base-count'):
+   def changed(path):
+    value=original(path)
+    if path.name=='gattsu-pose.toml':
+     e=value['entry'][0]
+     if mutation=='direction':e['glyph']+='\u200e';e['codepoints']=lock(e['glyph'])
+     if mutation=='codepoints':e['codepoints']='0000'
+     if mutation=='pair':del e['name']['ja']
+     if mutation=='base-count':e['glyph']+=value['base'];e['codepoints']=lock(e['glyph'])
+    return value
+   with patch.object(build,'read',side_effect=changed):
+    with self.assertRaises(AssertionError,msg=mutation):build.load()
+ def test_skills(self):
+  skills=list((ROOT/'.agents/skills').glob('*/SKILL.md'));self.assertEqual(len(skills),10)
+  for path in skills:
+   text=path.read_text();m=re.match(r'---\nname: ([a-z-]+)\ndescription: (.+)\n---\n',text)
+   self.assertIsNotNone(m,path);self.assertEqual(m[1],path.parent.name);self.assertIn('Use when',m[2]);self.assertIn('Not when',m[2])
+   for file in re.findall(r'`([^`]+)`',text):
+    if ' ' not in file and ('/' in file or file.endswith(('.py','.toml','.md','.js','.css','.cjs','.yml'))):self.assertTrue((ROOT/file).exists(),f'{path}: {file}')
+  self.assertEqual((ROOT/'CLAUDE.md').read_text(),'@AGENTS.md\n')
+  self.assertEqual((ROOT/'.claude/skills').resolve(),(ROOT/'.agents/skills').resolve())
+ def test_candidates(self):
+  result=subprocess.check_output(['python3','.agents/skills/kaojiten-compose-variants/scripts/compose.py','gattsu-pose','--effects','trail','sparkle'],cwd=ROOT,text=True)
+  candidates=[json.loads(line) for line in result.splitlines()]
+  self.assertTrue(any(c['glyph']=='( •̀ᴗ•́ )و彡✧' for c in candidates))
+  self.assertEqual({c['intensity'] for c in candidates},set(range(4)))
+ def test_selected_composition(self):
+  with tempfile.TemporaryDirectory() as directory:
+   root=pathlib.Path(directory)
+   for name in ('data','.agents'):shutil.copytree(ROOT/name,root/name)
+   for name in ('build.py','catalog.py'):shutil.copyfile(ROOT/name,root/name)
+   command=['python3',str(root/'.agents/skills/kaojiten-compose-variants/scripts/compose.py'),'gattsu-pose','--choose','sparkle','--id','chosen-test','--name','Test sparkle','試作のきらめき','--usage','A test.','試作。','--note','Original arrangement.','独自の組み合わせ。','--gesture','fist-pump','--effect','sparkle','--intensity','2']
+   subprocess.run(command,check=True,capture_output=True)
+   data=build.read(root/'data/families/gattsu-pose.toml');entry=data['entry'][-1]
+   self.assertEqual(entry['compose'],['sparkle']);self.assertEqual(entry['glyph'],data['base']+'✧');self.assertEqual(entry['codepoints'],lock(entry['glyph']))
+   self.assertNotEqual(subprocess.run(command,capture_output=True).returncode,0)
+ def test_output(self):
+  build.build(dev=True)
+  def snapshot():return {str(p.relative_to(build.OUT)):hashlib.sha256(p.read_bytes()).hexdigest() for p in build.OUT.rglob('*') if p.is_file()}
+  first=snapshot();build.build(dev=True);self.assertEqual(first,snapshot())
+  self.assertFalse((build.OUT/'CNAME').exists());self.assertFalse((build.OUT/'.gitlab-ci.yml').exists())
+  source=json.loads((build.OUT/'source.json').read_text());self.assertEqual(source,{'repo':'ruinoto/kaojiten','commit':subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip()})
+  ui,tags,fs=build.load()
+  for lang in build.LANGS:
+   for f in fs:
+    page=(build.OUT/lang/'family'/f['id']/'index.html').read_text()
+    for e in f['entry']:
+     self.assertIn(build.esc(e['glyph']),page)
+     entry=(build.OUT/lang/'entry'/e['id']/'index.html').read_text()
+     self.assertEqual(entry.count('<tr>'),len(e['glyph'])+1)
+     self.assertIn('hreflang="ja"',entry);self.assertIn('hreflang="en"',entry)
+     self.assertIn('lang="ja" dir="ltr"',entry)
+     if 'performance' in e:
+      self.assertIn('begin="indefinite"',entry);self.assertIn('xml:space="preserve"',entry);self.assertIn('fill="remove"',entry)
+      ids=re.findall(r' id="([^"]+)"',entry);self.assertEqual(len(ids),len(set(ids)))
+   for path in (build.OUT/lang).rglob('*.html'):
+    text=path.read_text()
+    self.assertFalse(any(ord(c) in build.DIRECTION for c in text))
+    for url in re.findall(r'(?:src|href)="(/assets/[^" ]+)"',text):
+     self.assertRegex(url,r'\.[a-f0-9]{16}\.')
+     asset=build.OUT/url.lstrip('/');self.assertTrue(asset.exists())
+     self.assertIn(hashlib.sha256(asset.read_bytes()).hexdigest()[:16],url)
+  css=next((build.OUT/'assets').glob('*.css')).read_text()
+  for url in re.findall(r"url\('([^']+)'\)",css):self.assertRegex(url,r'\.[a-f0-9]{16}\.ttf$');self.assertTrue((build.OUT/url.lstrip('/')).exists())
+ def test_dirty_refusal(self):
+  probe=ROOT/'dirty-test-probe';probe.write_text('test')
+  try:
+   result=subprocess.run(['python3','build.py'],cwd=ROOT,capture_output=True,text=True)
+   self.assertNotEqual(result.returncode,0);self.assertIn('dirty',result.stderr)
+  finally:probe.unlink()
+if __name__=='__main__':unittest.main()

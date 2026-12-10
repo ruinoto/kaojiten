@@ -1,0 +1,104 @@
+id = "gattsu-pose"
+name = { en = "Fist pump with effect lines", ja = "効果線つきのガッツポーズ顔文字" }
+note = { en = "Keep the gesture. Compare the punctuation around it.", ja = "しぐさはそのまま。周りの記号を比べてみる。" }
+short = { en = "Fist pump + effects", ja = "ガッツポーズ＋効果線" }
+base = "( •̀ᴗ•́ )و"
+face = "( •̀ᴗ•́ )"
+arm = "و"
+
+[[entry]]
+id = "gattsu-pose-plain"
+compose = []
+glyph = "( •̀ᴗ•́ )و"
+codepoints = "0028 0020 2022 0300 1D17 2022 0301 0020 0029 0648"
+gesture = "fist-pump"
+effect = "plain"
+intensity = 1
+name = { en = "Plain fist pump", ja = "基本のガッツポーズ" }
+usage = { en = "A little resolve, just as it is.", ja = "そのままで、小さな決意を。" }
+provenance = { kind = "sourced", source = "in widespread use; origin unknown", note = { en = "Base in widespread use; effects arranged for comparison.", ja = "広く使われる基本形に、比較のための効果を添えています。" } }
+
+[[entry]]
+id = "gattsu-pose-sparkle"
+compose = ["trail", "sparkle"]
+performance = "pump-spark"
+glyph = "( •̀ᴗ•́ )و彡✧"
+codepoints = "0028 0020 2022 0300 1D17 2022 0301 0020 0029 0648 5F61 2727"
+gesture = "fist-pump"
+effect = "sparkle"
+intensity = 2
+name = { en = "Motion and sparkle", ja = "勢いときらめき" }
+usage = { en = "A favourite for a happy little win.", ja = "小さな成功を喜ぶ、お気に入りの形。" }
+provenance = { kind = "adaptation", source = "in widespread use; origin unknown", note = { en = "Base in widespread use; effects arranged for comparison.", ja = "広く使われる基本形に、比較のための効果を添えています。" } }
+
+[[entry]]
+id = "gattsu-pose-impact"
+compose = ["hit"]
+glyph = "( •̀ᴗ•́ )و≡✦"
+codepoints = "0028 0020 2022 0300 1D17 2022 0301 0020 0029 0648 2261 2726"
+gesture = "fist-pump"
+effect = "impact"
+intensity = 3
+name = { en = "A stronger hit", ja = "力強い一打" }
+usage = { en = "Celebrate a decisive success.", ja = "確かな成功を力強く祝うときに。" }
+provenance = { kind = "adaptation", source = "in widespread use; origin unknown", note = { en = "Base in widespread use; effects arranged for comparison.", ja = "広く使われる基本形に、比較のための効果を添えています。" } }
+
+[[entry]]
+id = "gattsu-pose-quiet"
+compose = ["soft"]
+glyph = "( •̀ᴗ•́ )و ̑̑✧"
+codepoints = "0028 0020 2022 0300 1D17 2022 0301 0020 0029 0648 0020 0311 0311 2727"
+gesture = "fist-pump"
+effect = "quiet"
+intensity = 0
+name = { en = "Quiet success", ja = "静かな成功" }
+usage = { en = "A soft sparkle after getting it done.", ja = "やり遂げた後に、そっときらめきを。" }
+provenance = { kind = "adaptation", source = "in widespread use; origin unknown", note = { en = "Base in widespread use; effects arranged for comparison.", ja = "広く使われる基本形に、比較のための効果を添えています。" } }
+
+[[entry]]
+id = "gattsu-pose-accent"
+compose = ["accent"]
+glyph = "( •̀ᴗ•́ )و ˎˊ˗"
+codepoints = "0028 0020 2022 0300 1D17 2022 0301 0020 0029 0648 0020 02CE 02CA 02D7"
+gesture = "fist-pump"
+effect = "accent"
+intensity = 2
+name = { en = "Crisp accent", ja = "きりっとしたアクセント" }
+usage = { en = "Add a quick, bright emphasis.", ja = "短く、明るく気持ちを添えるときに。" }
+provenance = { kind = "adaptation", source = "in widespread use; origin unknown", note = { en = "Base in widespread use; effects arranged for comparison.", ja = "広く使われる基本形に、比較のための効果を添えています。" } }
+
+[[entry]]
+id = "gattsu-pose-framed"
+compose = ["frame", "accent"]
+glyph = "˗ˏˋ ( •̀ᴗ•́ )و ˎˊ˗"
+codepoints = "02D7 02CF 02CB 0020 0028 0020 2022 0300 1D17 2022 0301 0020 0029 0648 0020 02CE 02CA 02D7"
+gesture = "fist-pump"
+effect = "frame"
+intensity = 3
+name = { en = "Framed emphasis", ja = "囲みの強調" }
+usage = { en = "Give a small achievement its own frame.", ja = "小さな達成感を囲んで強調。" }
+provenance = { kind = "adaptation", source = "in widespread use; origin unknown", note = { en = "Base in widespread use; effects arranged for comparison.", ja = "広く使われる基本形に、比較のための効果を添えています。" } }
+
+[[entry]]
+id = "gattsu-pose-guh"
+compose = ["guh"]
+glyph = "( •̀ᴗ•́ )و ̑̑ ｸﾞｯ"
+codepoints = "0028 0020 2022 0300 1D17 2022 0301 0020 0029 0648 0020 0311 0311 0020 FF78 FF9E FF6F"
+gesture = "fist-pump"
+effect = "sound"
+intensity = 1
+name = { en = "A compact “guh”", ja = "小さく「ｸﾞｯ」" }
+usage = { en = "Quiet determination with a compact sound.", ja = "控えめな決意を、短い擬音で。" }
+provenance = { kind = "adaptation", source = "in widespread use; origin unknown", note = { en = "Base in widespread use; effects arranged for comparison.", ja = "広く使われる基本形に、比較のための効果を添えています。" } }
+
+[[entry]]
+id = "gattsu-pose-yoshi"
+compose = ["yoshi"]
+glyph = "( •̀ᴗ•́ )و ﾖｼｯ"
+codepoints = "0028 0020 2022 0300 1D17 2022 0301 0020 0029 0648 0020 FF96 FF7C FF6F"
+gesture = "fist-pump"
+effect = "sound"
+intensity = 2
+name = { en = "A compact “yoshi”", ja = "小さく「ﾖｼｯ」" }
+usage = { en = "Mark a task happily finished.", ja = "ひと仕事を終えて、うれしくひと言。" }
+provenance = { kind = "adaptation", source = "in widespread use; origin unknown", note = { en = "Base in widespread use; effects arranged for comparison.", ja = "広く使われる基本形に、比較のための効果を添えています。" } }

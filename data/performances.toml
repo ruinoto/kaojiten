@@ -1,0 +1,7 @@
+[pump-spark]
+id = "pump-spark"
+name = { en = "Pump, then sparkle", ja = "ガッツポーズ、きらり" }
+steps = [
+  { part = "arm", animate = "translate", values = "0 0; 3 -10; 0 0", key_times = "0; .36; 1", dur = ".36s" },
+  { part = "suffix", animate = "opacity", values = "0; 1", dur = ".28s", begin = "arm+0.08s" }
+]

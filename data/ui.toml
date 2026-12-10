@@ -1,0 +1,40 @@
+title = { en = "Kaojiten", ja = "顔字典" }
+subtitle = { en = "A dictionary of gestures", ja = "しぐさを比べる顔文字辞典" }
+intro = { en = "One face. A change of emphasis.", ja = "同じ顔に、違うニュアンス。" }
+instruction = { en = "Tap a row to copy. Blue marks show what changes.", ja = "行をタップしてコピー。青い部分が変化を表します。" }
+families = { en = "Gesture index", ja = "しぐさ索引" }
+search = { en = "Search words or paste a face", ja = "言葉で検索・顔文字を貼り付け" }
+gesture = { en = "Gesture", ja = "しぐさ" }
+effect = { en = "Effect", ja = "効果" }
+intensity = { en = "Intensity", ja = "強さ" }
+all = { en = "All", ja = "すべて" }
+copy = { en = "Copy", ja = "コピー" }
+copied = { en = "Copied", ja = "コピーしました" }
+failed = { en = "Copy failed. Please try again.", ja = "コピーできませんでした。もう一度お試しください。" }
+details = { en = "Anatomy", ja = "文字の構成" }
+empty = { en = "No matching gestures. Try clearing a filter.", ja = "該当する顔文字がありません。条件を減らしてください。" }
+reset = { en = "Reset", ja = "リセット" }
+provenance = { en = "Provenance", ja = "由来" }
+original = { en = "Original", ja = "オリジナル" }
+adaptation = { en = "Adaptation", ja = "アレンジ" }
+sourced = { en = "Sourced", ja = "既存の顔文字" }
+source = { en = "Source", ja = "出典" }
+unknown_source = { en = "In widespread use; origin unknown", ja = "広く使われていますが、起源は不明です" }
+codepoint = { en = "Code point", ja = "コードポイント" }
+unicode = { en = "Unicode name", ja = "Unicode名" }
+category = { en = "Category", ja = "カテゴリ" }
+flag = { en = "Note", ja = "注記" }
+combining = { en = "Combining mark", ja = "結合文字" }
+waw = { en = "Arabic waw · isolated LTR", ja = "アラビア文字ワーウ・左から右に分離表示" }
+back = { en = "Compare this family", ja = "このファミリーを比較" }
+footer = { en = "Exact characters. Small differences.", ja = "文字はそのまま、違いは細やかに。" }
+switch_en = { en = "English", ja = "English" }
+switch_ja = { en = "日本語", ja = "日本語" }
+prefix = { en = "Prefix", ja = "前の効果" }
+base = { en = "Base", ja = "基本形" }
+suffix = { en = "Suffix", ja = "後の効果" }
+results = { en = "Results", ja = "検索結果" }
+noscript = { en = "Copy and filtering need JavaScript. All entries are listed below.", ja = "コピーと絞り込みにはJavaScriptが必要です。すべての顔文字を下に表示しています。" }
+play = { en = "Play", ja = "再生" }
+brand = { en = "顔字典", ja = "顔字典" }
+wordmark = { en = "KAOJITEN", ja = "KAOJITEN" }

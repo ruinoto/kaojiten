@@ -1,0 +1,16 @@
+[gesture]
+"fist-pump" = { en = "Fist pump", ja = "ガッツポーズ" }
+"pause" = { en = "Pause", ja = "ひと休み" }
+[effect]
+"plain" = { en = "Plain", ja = "基本形" }
+"sparkle" = { en = "Sparkle", ja = "きらめき" }
+"impact" = { en = "Impact", ja = "勢い" }
+"quiet" = { en = "Quiet", ja = "控えめ" }
+"accent" = { en = "Accent", ja = "アクセント" }
+"frame" = { en = "Frame", ja = "囲み" }
+"sound" = { en = "Sound", ja = "擬音" }
+[intensity]
+"0" = { en = "Still", ja = "静か" }
+"1" = { en = "Soft", ja = "やわらか" }
+"2" = { en = "Bright", ja = "はっきり" }
+"3" = { en = "Strong", ja = "強い" }
