@@ -1,1 +1,2 @@
 pr	merged	effect	state	measured	evidence
+4	2026-12-10	Malformed bilingual copy records are rejected during verification.	default	not measured	docs/journal/2026-12-10-paired-copy-lint.md; 9ded86014f0ee58925a21d9f4047bf3edebe9a2b
