@@ -5,4 +5,5 @@ if (!['en', 'ja'].includes(language)) {
   language = (navigator.languages || [navigator.language]).find(l => /^(ja|en)(-|$)/i.test(l)) || 'en';
   language = /^ja/i.test(language) ? 'ja' : 'en';
 }
-location.replace('/' + language + '/');
+const link = document.querySelector('a[lang="' + language + '"]');
+location.replace(link.href);
