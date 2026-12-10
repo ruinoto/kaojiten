@@ -7,4 +7,4 @@ expires = "2026-12-11T03:04:44+00:00"
 owned_paths = ["data/families/ime-joy.toml", "data/families/ime-sorrow.toml", "data/families/ime-surprise.toml", "data/families/ime-resolve.toml", "data/families/ime-greetings.toml", "research/lexicon-and-evidence/historical-ime-faces/"]
 mechanisms = ["historical-ime-faces"]
 base = "79082921f6ee1ad8e0e3caecdb4f8cc6105c2395"
-released = false
+released = true
