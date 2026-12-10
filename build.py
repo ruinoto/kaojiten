@@ -101,6 +101,9 @@ def build(dev=False,base='/'):
  # Casefold data and public entries are generated once for both locales.
  fold={chr(i):chr(i).casefold() for i in range(0x110000) if chr(i).casefold()!=chr(i).lower()}
  entries=reference.published(entries)
+ import ime_export
+ (OUT/'ime').mkdir()
+ for name,data in ime_export.export(entries).items():(OUT/'ime'/name).write_bytes(data)
  byid={e['id']:e for e in entries}
  for f in families:f['entry']=[byid[e['id']] for e in f['entry']]
  examples=load_examples()
