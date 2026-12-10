@@ -5,6 +5,8 @@
  const t=k=>data.ui[k][lang];const entries=new Map(data.entries.map(e=>[e.id,e]));
  const rows=[...document.querySelectorAll('.dictionary .entry')];
  const form=document.querySelector('.filters');const fields=['q','gesture','effect','intensity','provenance'];
+ const terms=[...document.querySelectorAll('[data-term]')];let activeTerm='';
+ const termEntries=new Map(terms.map(b=>[b.dataset.term,new Set(b.dataset.entries.split(' '))]));
  const fold=v=>Array.from(v.normalize('NFKC'),c=>c>='ァ'&&c<='ヶ'?String.fromCodePoint(c.codePointAt(0)-0x60):data.fold[c]||c.toLowerCase()).join('');
  const grams=v=>{const a=Array.from(fold(v));return new Set(a.flatMap((_,i)=>[2,3].filter(n=>i+n<=a.length).map(n=>a.slice(i,i+n).join(''))));};
  const score=(a,b)=>{const x=grams(a),y=grams(b);return [...x].filter(g=>y.has(g)).length/Math.max(1,new Set([...x,...y]).size);};
@@ -28,12 +30,14 @@
  rows.forEach(row=>row.querySelector('summary').addEventListener('click',()=>select(row)));
  function values(){return Object.fromEntries(fields.map(k=>[k,form.elements[k].value]));}
  function matches(e,v,omit=''){
+  if(activeTerm&&!termEntries.get(activeTerm).has(e.id))return false;
   const q=fold(v.q.trim());if(omit!=='q'&&q&&!e.search.includes(q)&&!(/[^\p{L}\p{N}\s]/u.test(q)&&score(q,e.glyph)>.12))return false;
   return fields.filter(k=>k!=='q'&&k!==omit).every(k=>!v[k]||(k==='provenance'?e.provenance.kind:String(e[k]??''))===v[k]);
  }
  function update(write=true){
   const v=values();const matrix=document.body.classList.contains('matrix');
-  if(write){const p=new URLSearchParams();for(const[k,val]of Object.entries(v))if(val)p.set(k,val);if(matrix)p.set('view','matrix');history.replaceState(null,'',location.pathname+(p.size?'?'+p:'')+location.hash);}
+  if(write){const p=new URLSearchParams();for(const[k,val]of Object.entries(v))if(val)p.set(k,val);if(matrix)p.set('view','matrix');if(activeTerm)p.set('term',activeTerm);history.replaceState(null,'',location.pathname+(p.size?'?'+p:'')+location.hash);}
+  terms.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.term===activeTerm)));
   for(const row of rows){const e=entries.get(row.dataset.id);row.hidden=!matches(e,v);row.style.order=/[^\p{L}\p{N}\s]/u.test(v.q)?String(-Math.round(score(v.q,e.glyph)*1000)):'0';if(row.hidden)stop(row);}
   for(const key of fields.filter(k=>k!=='q')){
    for(const option of form.elements[key].options){const count=data.entries.filter(e=>matches(e,{...v,[key]:option.value})).length;const label=option.dataset.label||t('all');option.textContent=label+' ('+count+')';}
@@ -43,10 +47,11 @@
   document.querySelectorAll('.family-section').forEach(s=>s.hidden=![...s.querySelectorAll('.entry')].some(r=>!r.hidden));
   if(selected?.hidden)select(null);switches();
  }
- function readURL(){const p=new URLSearchParams(location.search);for(const k of fields)form.elements[k].value=p.get(k)||'';document.body.classList.toggle('matrix',p.get('view')==='matrix');const b=document.querySelector('[data-view]');b.setAttribute('aria-pressed',String(document.body.classList.contains('matrix')));b.textContent=t(document.body.classList.contains('matrix')?'list':'matrix');}
+ function readURL(){const p=new URLSearchParams(location.search);activeTerm=termEntries.has(p.get('term'))?p.get('term'):'';if(activeTerm)document.querySelector('.vocabulary').open=true;for(const k of fields)form.elements[k].value=p.get(k)||'';document.body.classList.toggle('matrix',p.get('view')==='matrix');const b=document.querySelector('[data-view]');b.setAttribute('aria-pressed',String(document.body.classList.contains('matrix')));b.textContent=t(document.body.classList.contains('matrix')?'list':'matrix');}
  document.querySelector('[data-view]').addEventListener('click',()=>{document.body.classList.toggle('matrix');const b=document.querySelector('[data-view]');b.setAttribute('aria-pressed',String(document.body.classList.contains('matrix')));b.textContent=t(document.body.classList.contains('matrix')?'list':'matrix');update();});
  document.querySelectorAll('[data-facet]').forEach(b=>b.addEventListener('click',e=>{e.preventDefault();e.stopPropagation();form.elements[b.dataset.facet].value=b.dataset.value;update();}));
- form.addEventListener('submit',e=>e.preventDefault());form.addEventListener('input',()=>update());form.addEventListener('reset',()=>setTimeout(()=>update(),0));
+ terms.forEach(b=>b.addEventListener('click',()=>{const next=activeTerm===b.dataset.term?'':b.dataset.term;form.reset();activeTerm=next;update();document.querySelector('.dictionary').scrollIntoView({block:'start'});}));
+ form.addEventListener('submit',e=>e.preventDefault());form.addEventListener('input',()=>update());form.addEventListener('reset',()=>{activeTerm='';setTimeout(()=>update(),0);});
  function anchor(){let id;try{id=decodeURIComponent(location.hash.slice(1));}catch(_){return;}if(!id)return;const target=document.getElementById(id);if(!target)return;const row=target.closest('.entry');if(row){if(row.hidden){form.reset();update();}row.open=true;select(row);}target.scrollIntoView();switches();}
  window.addEventListener('hashchange',anchor);window.addEventListener('popstate',()=>{readURL();update(false);anchor();});
  document.addEventListener('keydown',event=>{
