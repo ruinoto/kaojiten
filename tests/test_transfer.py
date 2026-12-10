@@ -30,7 +30,7 @@ GIT_ENV = {
     "GIT_COMMITTER_EMAIL": "transfer-test@example.invalid",
     "FRONTIER_PRESENCE": "off",
 }
-SEED_PATHS = ("frontier", "library", "sources", "docs", "CLAUDE.md", "AGENTS.md",
+SEED_PATHS = ("frontier", "library", "sources", "docs", "research", "tests", "CLAUDE.md", "AGENTS.md",
               "GEMINI.md", "CHATGPT.md", "README.md", ".gitignore")
 
 
@@ -185,7 +185,7 @@ class Bootstrap(unittest.TestCase):
             _git(work, "add", ".")
             _git(work, "commit", "-q", "-m", "initial")
             _git(work, "push", "-q", "origin", "master")
-            for rel in ("frontier", "docs"):
+            for rel in ("frontier", "docs", "research", "tests"):
                 shutil.copytree(REPO_ROOT / rel, work / rel,
                                 ignore=shutil.ignore_patterns("__pycache__", "STATUS.md"))
             shutil.copy2(REPO_ROOT / "AGENTS.md", work / "AGENTS.md")
@@ -224,7 +224,8 @@ class Adaptations(unittest.TestCase):
         for row in rows:
             self.assertEqual(row["documented"], "unknown")
             self.assertEqual(row["verified"], "unknown")
-            self.assertTrue((REPO_ROOT / row["evidence"]).exists())
+            for evidence in row["evidence"].split():
+                self.assertTrue((REPO_ROOT / evidence).exists(), evidence)
         cards = [tomllib.loads(p.read_text()) for p in (REPO_ROOT / "frontier/claims").glob("*.toml")]
         programmes = [c for c in cards if c.get("programme")]
         self.assertEqual(len(programmes), 10)
