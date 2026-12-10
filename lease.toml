@@ -1,10 +1,10 @@
 id = "ime-export"
 holder = "codex"
 instance = "5509c6627a502556"
-session = "1098bd1a97cb"
-claimed_at = "2026-12-10T15:23:17+00:00"
-expires = "2026-12-10T23:23:17+00:00"
-owned_paths = ["ime_export.py", "build.py", "tests/test_ime_export.py", ".agents/skills/kaojiten-build-and-handoff/SKILL.md"]
+session = "719912be824a"
+claimed_at = "2026-12-10T15:31:24+00:00"
+expires = "2026-12-10T23:31:24+00:00"
+owned_paths = ["ime_export.py", "build.py", "tests/test_ime_export.py", "test_build.py", ".agents/skills/kaojiten-build-and-handoff/SKILL.md"]
 mechanisms = ["ime-export"]
-base = "9dd3b52c9b278eccf2949addf7c0b1afa1244b74"
-released = true
+base = "debb3d2f06b5084eb542a82d019d621485650fe9"
+released = false
