@@ -11,4 +11,4 @@ question = "Does the current vendored BIZ specimen font implement the requested 
 draws_on = ["data/fonts.toml@255fc6d4f67f680f44e4a8b8317b3c45d5252738"]
 checkpoint = "investigate/biz-udpgothic-20261210T151131Z"
 base = "255fc6d4f67f680f44e4a8b8317b3c45d5252738"
-released = false
+released = true
