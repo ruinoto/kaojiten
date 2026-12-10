@@ -1,0 +1,96 @@
+[
+  {
+    "q": "excited",
+    "expected": [
+      "gattsu-pose-sparkle",
+      "gattsu-pose-yoshi"
+    ],
+    "excluded": [
+      "small-pause-sparkle"
+    ]
+  },
+  {
+    "q": "ぐっ",
+    "expected": [
+      "gattsu-pose-guh"
+    ]
+  },
+  {
+    "q": "グッ",
+    "expected": [
+      "gattsu-pose-guh"
+    ]
+  },
+  {
+    "q": "ｸﾞｯ",
+    "expected": [
+      "gattsu-pose-guh"
+    ]
+  },
+  {
+    "q": "よしっ",
+    "expected": [
+      "gattsu-pose-yoshi"
+    ]
+  },
+  {
+    "q": "ヨシッ",
+    "expected": [
+      "gattsu-pose-yoshi"
+    ]
+  },
+  {
+    "q": "ﾖｼｯ",
+    "expected": [
+      "gattsu-pose-yoshi"
+    ]
+  },
+  {
+    "q": "きらきら",
+    "expected": [
+      "gattsu-pose-sparkle"
+    ]
+  },
+  {
+    "q": "がっつぽーず",
+    "expected": [
+      "gattsu-pose-plain",
+      "gattsu-pose-sparkle",
+      "gattsu-pose-impact",
+      "gattsu-pose-quiet",
+      "gattsu-pose-accent",
+      "gattsu-pose-framed",
+      "gattsu-pose-guh",
+      "gattsu-pose-yoshi"
+    ]
+  },
+  {
+    "q": "ＧＡＴＴＳＵ ＰＯＳＥ",
+    "expected": [
+      "gattsu-pose-plain"
+    ]
+  },
+  {
+    "q": "  EXCITED  ",
+    "expected": [
+      "gattsu-pose-sparkle"
+    ]
+  },
+  {
+    "q": "Sincere acknowledgement",
+    "expected": [
+      "caret-smile"
+    ]
+  },
+  {
+    "q": "やや気まずい相づち",
+    "expected": [
+      "sweat-smile"
+    ]
+  },
+  {
+    "q": "no-such-meaning-xyz",
+    "expected": [],
+    "empty": true
+  }
+]

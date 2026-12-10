@@ -8,6 +8,7 @@
 
 [[entry]]
 "id" = "gattsu-pose-plain"
+yomi = ["がっつぽーず", "gattsu pose"]
 "compose" = []
 "glyph" = "( •̀ᴗ•́ )و"
 "codepoints" = "0028 0020 2022 0300 1D17 2022 0301 0020 0029 0648"
@@ -20,6 +21,9 @@
 
 [[entry]]
 "id" = "gattsu-pose-sparkle"
+yomi = ["がっつぽーず", "gattsu pose"]
+mimetic = ["きらきら"]
+gloss = { en = "excited", ja = "うれしい" }
 "compose" = ["trail", "sparkle"]
 "performance" = "pump-spark"
 "glyph" = "( •̀ᴗ•́ )و彡✧"
@@ -33,6 +37,7 @@
 
 [[entry]]
 "id" = "gattsu-pose-impact"
+yomi = ["がっつぽーず", "gattsu pose"]
 "compose" = ["hit"]
 "glyph" = "( •̀ᴗ•́ )و≡✦"
 "codepoints" = "0028 0020 2022 0300 1D17 2022 0301 0020 0029 0648 2261 2726"
@@ -45,6 +50,7 @@
 
 [[entry]]
 "id" = "gattsu-pose-quiet"
+yomi = ["がっつぽーず", "gattsu pose"]
 "compose" = ["soft"]
 "glyph" = "( •̀ᴗ•́ )و ̑̑✧"
 "codepoints" = "0028 0020 2022 0300 1D17 2022 0301 0020 0029 0648 0020 0311 0311 2727"
@@ -57,6 +63,7 @@
 
 [[entry]]
 "id" = "gattsu-pose-accent"
+yomi = ["がっつぽーず", "gattsu pose"]
 "compose" = ["accent"]
 "glyph" = "( •̀ᴗ•́ )و ˎˊ˗"
 "codepoints" = "0028 0020 2022 0300 1D17 2022 0301 0020 0029 0648 0020 02CE 02CA 02D7"
@@ -69,6 +76,7 @@
 
 [[entry]]
 "id" = "gattsu-pose-framed"
+yomi = ["がっつぽーず", "gattsu pose"]
 "compose" = ["frame", "accent"]
 "glyph" = "˗ˏˋ ( •̀ᴗ•́ )و ˎˊ˗"
 "codepoints" = "02D7 02CF 02CB 0020 0028 0020 2022 0300 1D17 2022 0301 0020 0029 0648 0020 02CE 02CA 02D7"
@@ -81,6 +89,8 @@
 
 [[entry]]
 "id" = "gattsu-pose-guh"
+yomi = ["がっつぽーず", "gattsu pose", "ぐっ", "gu"]
+mimetic = ["ぐっ"]
 "compose" = ["guh"]
 "glyph" = "( •̀ᴗ•́ )و ̑̑ ｸﾞｯ"
 "codepoints" = "0028 0020 2022 0300 1D17 2022 0301 0020 0029 0648 0020 0311 0311 0020 FF78 FF9E FF6F"
@@ -93,6 +103,8 @@
 
 [[entry]]
 "id" = "gattsu-pose-yoshi"
+yomi = ["がっつぽーず", "gattsu pose", "よしっ", "yoshi"]
+gloss = { en = "excited", ja = "うれしい" }
 "compose" = ["yoshi"]
 "glyph" = "( •̀ᴗ•́ )و ﾖｼｯ"
 "codepoints" = "0028 0020 2022 0300 1D17 2022 0301 0020 0029 0648 0020 FF96 FF7C FF6F"

@@ -50,6 +50,17 @@ const direction=/[\u200e\u200f\u202a-\u202e\u2066-\u2069]/;
   assert((await page.locator('[name=effect] option[value=sparkle]').textContent()).includes('(2)'));
   await page.locator('[name=provenance]').selectOption('original');assert.equal(await page.locator('.dictionary .entry:visible').count(),1);
   await page.locator('[type=reset]').click();await page.waitForTimeout(30);
+  for(const test of JSON.parse(fs.readFileSync('tests/search-queries.json','utf8'))){
+   await page.locator('[name=q]').fill(test.q);
+   const ids=await page.locator('.dictionary .entry:visible').evaluateAll(nodes=>nodes.map(n=>n.dataset.id));
+   for(const id of test.expected)assert(ids.includes(id),`${lang}: ${test.q} missing ${id}`);
+   for(const id of test.excluded||[])assert(!ids.includes(id),`${lang}: ${test.q} unexpected ${id}`);
+   if(test.empty)assert.equal(ids.length,0);
+  }
+  await ready(`/${lang}/?q=excited&gesture=pause`);assert.equal(await page.locator('.dictionary .entry:visible').count(),0);
+  await ready(`/${lang}/?q=excited`);assert(await page.locator('#gattsu-pose-sparkle').isVisible());
+  await page.locator('[data-language]').click();await page.waitForFunction(()=>document.body.dataset.ready==='true');
+  assert.equal(new URL(page.url()).searchParams.get('q'),'excited');assert(await page.locator('#gattsu-pose-sparkle').isVisible());
   for(const query of ['Fist pump, combining','結合文字','ｸﾞｯ','( •̀ᴗ•́ )و彡✧']){await page.locator('[name=q]').fill(query);assert(await page.locator('.dictionary .entry:visible').count()>0);}
   await ready(`/${lang}/entry/gattsu-pose-sparkle/`);assert.equal(new URL(page.url()).hash,'#gattsu-pose-sparkle');assert(await page.locator('#gattsu-pose-sparkle').evaluate(n=>n.open));
   await ready(`/${lang}/family/gattsu-pose/`);assert.equal(new URL(page.url()).hash,'#gattsu-pose');
