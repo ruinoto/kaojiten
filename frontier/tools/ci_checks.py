@@ -24,6 +24,8 @@ def latest_runs(runs):
     latest = {}
     ambiguous = []
     for run in runs:
+        if (run.get("app") or {}).get("slug") == "github-actions" and run.get("name", "").startswith("advisory-"):
+            continue
         key = (run.get("app") or {}).get("id"), run.get("name")
         order = run.get("id")
         # GitHub IDs order creation; a newer queued attempt has no started_at.
