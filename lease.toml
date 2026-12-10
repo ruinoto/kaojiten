@@ -7,4 +7,4 @@ expires = "2026-12-10T22:48:24+00:00"
 owned_paths = ["test_build.py", "build.py", "feelings.py", "data/feelings.toml", "tests/test_feelings.py", "tests/browser.cjs", ".agents/skills/kaojiten-feeling-vocabulary/SKILL.md"]
 mechanisms = ["feeling-search-concepts"]
 base = "340f6fddc761b9e48cb3a0adb03bb1625b4398d9"
-released = false
+released = true
