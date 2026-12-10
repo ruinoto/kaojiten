@@ -7,4 +7,4 @@ expires = "2026-12-10T21:59:02+00:00"
 owned_paths = ["data/families/bracketed-caret-smile.toml", "tests/test_bracketed_caret.py", "research/lexicon-and-evidence/bracketed-caret-smile/"]
 mechanisms = ["bracketed-caret-smile-entry"]
 base = "94e85ad90ad7de407acb08611d06264c98b18c80"
-released = false
+released = true
