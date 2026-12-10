@@ -4,7 +4,7 @@ kind = "probe"
 zone = "smooth"
 needs = ["shell"]
 priority = 1
-status = "done"
+status = "open"
 programme = false
 owned_paths = ["research/lexicon-and-evidence/journal-coverage/"]
 mechanisms = []
@@ -17,3 +17,5 @@ premises = ["docs/journal/README.md"]
 links = ["frontier/claims/journal-face-mining.toml", "frontier/claims/personas-and-rituals.toml", "frontier/claims/descriptive-search.toml"]
 
 # Audit record only; product gaps remain with their covering claims.
+
+# Reopened for bounded refresh: concurrent persona integration landed before audit publication.
