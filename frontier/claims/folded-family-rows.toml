@@ -1,0 +1,17 @@
+id = "folded-family-rows"
+title = "Fold each family into one row: the base face once, its variants cycling or chosen in place"
+kind = "build"
+zone = "smooth"
+needs = ["shell"]
+priority = 1
+status = "open"
+programme = false
+owned_paths = ["build.py", "assets/", "data/", "tests/", "test_build.py", ".agents/skills/"]
+mechanisms = ["dense-views", "performances"]
+needs_louis = ""
+question = "Can a family render as one row, with the base face drawn once at a fixed x and only its prefix/suffix slots changing (autoplay cycle, scrub along intensity, or tap a variant chip), instead of repeating the same base face once per variant?"
+why = "Owner, 2026-12-10 14:52: the live list is redundant (gattsu-pose repeats ( •̀ᴗ•́ )و eight times); animate between the variants or the matrix levels, by SMIL or otherwise. Folding also serves the scale constraint: thousands of entries without sprawl."
+stop_test = "Each family row shows the base once; the affix slots step discretely between variants (no glyph tweening; base never moves, measured within 1px); a compact strip of variant chips is always visible and choosing one fixes that variant; the matrix's intensity axis can be scrubbed in the same slot. Copy copies exactly the variant shown, from data. Reduced motion: no autoplay, chips only. Every entry anchor (#entry-id) still resolves, opening the folded row with that variant selected; an unfold control restores the full list. Search and filters select the matching variant. Reuse the existing prefix/base/suffix split and, if SMIL is used, the performance machinery; otherwise CSS steps or the Web Animations API. Density tests updated: rows per screen rise."
+done_when = "Integrate at the exact PR head; raise a publish flag; leave a delta and depart."
+premises = ["frontier/claims/dense-views.toml", "frontier/claims/family-matrices.toml"]
+links = ["frontier/claims/performances.toml", "frontier/claims/string-frame-performance.toml"]
