@@ -27,7 +27,7 @@ const server=spawn('python3',['tests/serve.py','3141'],{stdio:'ignore'});
     await row.locator('summary').click();assert(await row.evaluate(n=>n.open));await width();await row.locator('summary').click();
    }
   }
-  await width();await page.locator('[data-fold]').click();assert.equal(await page.locator('.dictionary .entry:visible').count(),data.entries.length);
+  await width();const foldedHeight=(await page.locator('.dictionary').boundingBox()).height;await page.locator('[data-fold]').click();assert.equal(await page.locator('.dictionary .entry:visible').count(),data.entries.length);assert(foldedHeight<(await page.locator('.dictionary').boundingBox()).height,'folded families should use less vertical space');
   await page.locator('[data-fold]').click();assert.equal(await page.locator('.dictionary .entry:visible').count(),families.size);
   await page.reload();await page.waitForFunction(()=>document.body.dataset.ready==='true');assert(await page.locator('body').evaluate(n=>n.classList.contains('folded')));
   await page.locator('[data-language]').click();await page.waitForFunction(()=>document.body.dataset.ready==='true');assert.equal(new URL(page.url()).searchParams.get('view'),'family');
