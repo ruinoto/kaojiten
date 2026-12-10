@@ -12,4 +12,4 @@ gesture = "response"
 effect = "plain"
 name = { en = "Grave-accent face", ja = "半角アクセントの顔" }
 usage = { en = "Compare the final accent with the full-width form.", ja = "末尾のアクセントを全角の形と比較。" }
-provenance = { kind = "sourced", source = "unknown", note = { en = "Exact spelling; origin and use unverified.", ja = "文字列を保存。起源と用法は未確認。" } }
+provenance = { kind = "sourced", source = "unknown", note = { en = "Exact spelling; origin and use unverified.", ja = "文字列を保存していますが、起源と用法は未確認です。" } }
