@@ -1,7 +1,9 @@
 claim: effect-composition
 by: codex
-outcome: handed off before acquisition
+outcome: dropped
 evidence: frontier/claims/effect-composition.toml; .agents/skills/kaojiten-compose-variants/scripts/compose.py
+
+**Outcome note:** handed off before acquisition.
 
 **Scope:** Narrowed the unheld composition claim to its authoring skill/script
 and tests/test_composition_candidates.py; no catalogue data, browser assets,
