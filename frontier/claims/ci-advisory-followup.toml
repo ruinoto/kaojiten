@@ -1,0 +1,17 @@
+id = "ci-advisory-followup"
+title = "Preserve advisory coverage after fast-gate reuse"
+kind = "build"
+zone = "smooth"
+needs = ["shell"]
+priority = 1
+status = "open"
+programme = false
+owned_paths = [".github/ci/plan.py", ".github/ci/test_plan.py", ".github/workflows/frontier.yml"]
+mechanisms = ["build-and-verification"]
+needs_louis = ""
+question = "Do fast-gate reuse and path selection preserve advisory browser, font and frontier coverage?"
+why = "Independent integration review of PR16 found frontier/tools excluded before regression selection and heavy jobs skipped by fast-gate reuse."
+stop_test = "Correct the two predicates, validate relevant planner and gate checks locally, and integrate without CI waits."
+done_when = "Predicates retain advisory coverage with a local validation receipt."
+premises = []
+links = ["frontier/claims/ci-no-wait.toml"]
