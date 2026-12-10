@@ -3,6 +3,7 @@
 family = "JP"
 weight = "100 900"
 [notosans]
+exclude = ["notosansjp"]
 family = "Latin"
 weight = "100 900"
 [notosansarabic]

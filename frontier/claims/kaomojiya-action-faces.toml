@@ -1,0 +1,17 @@
+id = "kaomojiya-action-faces"
+title = "Add sourced apology, celebration, flustered, sleepy and farewell faces"
+kind = "build"
+zone = "striated"
+needs = ["shell"]
+priority = 3
+status = "open"
+programme = false
+owned_paths = ["data/families/kaomojiya-fluster-1.toml", "data/families/kaomojiya-fluster-4.toml", "data/families/kaomojiya-fluster-6.toml", "data/families/kaomojiya-fluster-9.toml", "data/families/kaomojiya-fluster-10.toml", "data/families/kaomojiya-fluster-12.toml", "data/families/kaomojiya-fluster-16.toml", "data/families/kaomojiya-fluster-17.toml", "data/families/kaomojiya-cheer-12.toml", "data/families/kaomojiya-cheer-13.toml", "data/families/kaomojiya-cheer-14.toml", "data/families/kaomojiya-cheer-15.toml", "data/families/kaomojiya-cheer-16.toml", "data/families/kaomojiya-cheer-17.toml", "data/families/kaomojiya-cheer-18.toml", "data/families/kaomojiya-cheer-20.toml", "data/families/kaomojiya-yawn-1.toml", "data/families/kaomojiya-yawn-2.toml", "data/families/kaomojiya-yawn-3.toml", "data/families/kaomojiya-yawn-4.toml", "data/families/kaomojiya-yawn-6.toml", "data/families/kaomojiya-yawn-9.toml", "data/families/kaomojiya-yawn-10.toml", "data/families/kaomojiya-yawn-15.toml", "data/families/kaomojiya-apology-7.toml", "data/families/kaomojiya-apology-12.toml", "data/families/kaomojiya-apology-13.toml", "data/families/kaomojiya-apology-16.toml", "data/families/kaomojiya-apology-17.toml", "data/families/kaomojiya-apology-18.toml", "data/families/kaomojiya-apology-19.toml", "data/families/kaomojiya-apology-30.toml", "data/families/kaomojiya-farewell-1.toml", "data/families/kaomojiya-farewell-2.toml", "data/families/kaomojiya-farewell-3.toml", "data/families/kaomojiya-farewell-4.toml", "data/families/kaomojiya-farewell-5.toml", "data/families/kaomojiya-farewell-8.toml", "data/families/kaomojiya-farewell-9.toml", "data/families/kaomojiya-farewell-12.toml", "research/lexicon-and-evidence/kaomojiya-action-faces/"]
+mechanisms = ["kaomojiya-action-faces"]
+needs_louis = ""
+question = "Which short action faces in the journal-named publisher’s independently hosted category files can expand the catalogue?"
+why = "Owner requested catalogue growth from named Japanese sources, in data-only batches."
+stop_test = "Within 45 minutes add 40 selected short faces across five category families from publisher commit 2ca1b394345a437bbec9e9b9445d1dd75ae3f7d4. Preserve exact source strings and line locators, distinguish editorial readings and feelings, verify existing build checks. This finite batch is not a catalogue-size limit."
+done_when = "Land the batch and publish flag without waiting for CI or adding tests; leave a source record and delta."
+premises = ["docs/journal/2026-12-10-kaomoji-in-context.md"]
+links = ["https://github.com/kaomojiya-collection/kaomoji-collection"]

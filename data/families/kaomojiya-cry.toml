@@ -1,0 +1,17 @@
+id = "kaomojiya-cry"
+name = { en = "Crying face", ja = "泣き顔" }
+short = { en = "Crying face", ja = "泣き顔" }
+note = { en = "Category specimen from the Kaomojiya publisher repository.", ja = "顔文字屋の配布資料にある分類の見本。" }
+base = "(T_T)"
+
+[[entry]]
+id = "kaomojiya-cry"
+glyph = "(T_T)"
+codepoints = "0028 0054 005F 0054 0029"
+gesture = "response"
+effect = "plain"
+name = { en = "Crying face", ja = "泣き顔" }
+usage = { en = "Listed as a cry specimen by Kaomojiya.", ja = "顔文字屋の cry 分類の見本。" }
+yomi = ["なく", "かなしい"]
+gloss = { en = "sadness, tears", ja = "悲しい・涙" }
+provenance = { kind = "sourced", source = "GitHub kaomojiya-collection / kaomoji-collection; revision 2ca1b394345a437bbec9e9b9445d1dd75ae3f7d4; README.md line 59", note = { en = "This face is attested in the publisher repository under cry. Readings and feeling words are editorial search aids; origin unknown.", ja = "配布元の資料の cry 分類に掲載される。読みと気持ちの語は検索用の編集語です。起源不明。" } }

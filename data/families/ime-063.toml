@@ -1,0 +1,17 @@
+id = "ime-063"
+name = { en = "Serious omega", ja = "顔文字「きりっ」" }
+short = { en = "Serious omega", ja = "顔文字「きりっ」" }
+note = { en = "A candidate from tiwanari’s Japanese IME dictionary.", ja = "tiwanariの日本語IME辞書にある候補。" }
+base = "（｀・ω・´）"
+
+[[entry]]
+id = "ime-063"
+glyph = "（｀・ω・´）"
+codepoints = "FF08 FF40 30FB 03C9 30FB 00B4 FF09"
+yomi = ["@きりっ", "きりっ"]
+gloss = { en = "confident", ja = "きりっ" }
+gesture = "response"
+effect = "plain"
+name = { en = "Serious omega", ja = "顔文字「きりっ」" }
+usage = { en = "Listed under @きりっ in the source dictionary.", ja = "出典辞書では「@きりっ」の候補。" }
+provenance = { kind = "sourced", source = "tiwanari/emoticon 3df8debd54ea source.txt:63", note = { en = "Exact IME candidate; feeling gloss and unprefixed reading are editorial aids. Origin unknown.", ja = "IMEの候補を原文どおり掲載しています。感情語と接頭辞なしの読みは検索用の編集情報です。起源は不明です。" } }

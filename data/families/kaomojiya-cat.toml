@@ -1,0 +1,17 @@
+id = "kaomojiya-cat"
+name = { en = "Cat face", ja = "猫の顔" }
+short = { en = "Cat face", ja = "猫の顔" }
+note = { en = "Category specimen from the Kaomojiya publisher repository.", ja = "顔文字屋の配布資料にある分類の見本。" }
+base = "(=^・ω・^=)"
+
+[[entry]]
+id = "kaomojiya-cat"
+glyph = "(=^・ω・^=)"
+codepoints = "0028 003D 005E 30FB 03C9 30FB 005E 003D 0029"
+gesture = "response"
+effect = "plain"
+name = { en = "Cat face", ja = "猫の顔" }
+usage = { en = "Listed as a cat specimen by Kaomojiya.", ja = "顔文字屋の cat 分類の見本。" }
+yomi = ["ねこ", "にゃん"]
+gloss = { en = "affection, playfulness", ja = "親しみ・遊び心" }
+provenance = { kind = "sourced", source = "GitHub kaomojiya-collection / kaomoji-collection; revision 2ca1b394345a437bbec9e9b9445d1dd75ae3f7d4; README.md line 56", note = { en = "This face is attested in the publisher repository under cat. Readings and feeling words are editorial search aids; origin unknown.", ja = "配布元の資料の cat 分類に掲載される。読みと気持ちの語は検索用の編集語です。起源不明。" } }

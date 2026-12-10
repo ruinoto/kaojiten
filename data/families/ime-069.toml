@@ -1,0 +1,17 @@
+id = "ime-069"
+name = { en = "Angry triangle mouth", ja = "顔文字「けっ」" }
+short = { en = "Angry triangle mouth", ja = "顔文字「けっ」" }
+note = { en = "A candidate from tiwanari’s Japanese IME dictionary.", ja = "tiwanariの日本語IME辞書にある候補。" }
+base = "（｀Δ´）"
+
+[[entry]]
+id = "ime-069"
+glyph = "（｀Δ´）"
+codepoints = "FF08 FF40 0394 00B4 FF09"
+yomi = ["@けっ", "けっ"]
+gloss = { en = "angry", ja = "おこる" }
+gesture = "response"
+effect = "plain"
+name = { en = "Angry triangle mouth", ja = "顔文字「けっ」" }
+usage = { en = "Listed under @けっ in the source dictionary.", ja = "出典辞書では「@けっ」の候補。" }
+provenance = { kind = "sourced", source = "tiwanari/emoticon 3df8debd54ea source.txt:69", note = { en = "Exact IME candidate; feeling gloss and unprefixed reading are editorial aids. Origin unknown.", ja = "IMEの候補を原文どおり掲載しています。感情語と接頭辞なしの読みは検索用の編集情報です。起源は不明です。" } }

@@ -1,0 +1,17 @@
+id = "ime-009"
+name = { en = "Raised-arm cheer", ja = "顔文字「うぇい」" }
+short = { en = "Raised-arm cheer", ja = "顔文字「うぇい」" }
+note = { en = "A candidate from tiwanari’s Japanese IME dictionary.", ja = "tiwanariの日本語IME辞書にある候補。" }
+base = "∩(,,Ò‿Ó,,)∩"
+
+[[entry]]
+id = "ime-009"
+glyph = "∩(,,Ò‿Ó,,)∩"
+codepoints = "2229 0028 002C 002C 00D2 203F 00D3 002C 002C 0029 2229"
+yomi = ["@うぇい", "うぇい"]
+gloss = { en = "cheerful", ja = "うれしい" }
+gesture = "response"
+effect = "plain"
+name = { en = "Raised-arm cheer", ja = "顔文字「うぇい」" }
+usage = { en = "Listed under @うぇい in the source dictionary.", ja = "出典辞書では「@うぇい」の候補。" }
+provenance = { kind = "sourced", source = "tiwanari/emoticon 3df8debd54ea source.txt:9", note = { en = "Exact IME candidate; feeling gloss and unprefixed reading are editorial aids. Origin unknown.", ja = "IMEの候補を原文どおり掲載しています。感情語と接頭辞なしの読みは検索用の編集情報です。起源は不明です。" } }

@@ -1,0 +1,17 @@
+id = "ime-133"
+name = { en = "Sweaty surprise", ja = "顔文字「びっくり」" }
+short = { en = "Sweaty surprise", ja = "顔文字「びっくり」" }
+note = { en = "A candidate from tiwanari’s Japanese IME dictionary.", ja = "tiwanariの日本語IME辞書にある候補。" }
+base = "！(◎_◎;)"
+
+[[entry]]
+id = "ime-133"
+glyph = "！(◎_◎;)"
+codepoints = "FF01 0028 25CE 005F 25CE 003B 0029"
+yomi = ["@びっくり", "びっくり"]
+gloss = { en = "surprised", ja = "びっくり" }
+gesture = "response"
+effect = "plain"
+name = { en = "Sweaty surprise", ja = "顔文字「びっくり」" }
+usage = { en = "Listed under @びっくり in the source dictionary.", ja = "出典辞書では「@びっくり」の候補。" }
+provenance = { kind = "sourced", source = "tiwanari/emoticon 3df8debd54ea source.txt:133", note = { en = "Exact IME candidate; feeling gloss and unprefixed reading are editorial aids. Origin unknown.", ja = "IMEの候補を原文どおり掲載しています。感情語と接頭辞なしの読みは検索用の編集情報です。起源は不明です。" } }

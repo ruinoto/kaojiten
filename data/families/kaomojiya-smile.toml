@@ -1,0 +1,17 @@
+id = "kaomojiya-smile"
+name = { en = "Smiling face", ja = "笑顔" }
+short = { en = "Smiling face", ja = "笑顔" }
+note = { en = "Category specimen from the Kaomojiya publisher repository.", ja = "顔文字屋の配布資料にある分類の見本。" }
+base = "(╹◡╹)"
+
+[[entry]]
+id = "kaomojiya-smile"
+glyph = "(╹◡╹)"
+codepoints = "0028 2579 25E1 2579 0029"
+gesture = "response"
+effect = "plain"
+name = { en = "Smiling face", ja = "笑顔" }
+usage = { en = "Listed as a smile specimen by Kaomojiya.", ja = "顔文字屋の smile 分類の見本。" }
+yomi = ["えがお", "にこにこ"]
+gloss = { en = "smile, pleasure", ja = "笑顔・うれしい" }
+provenance = { kind = "sourced", source = "GitHub kaomojiya-collection / kaomoji-collection; revision 2ca1b394345a437bbec9e9b9445d1dd75ae3f7d4; README.md line 55", note = { en = "This face is attested in the publisher repository under smile. Readings and feeling words are editorial search aids; origin unknown.", ja = "配布元の資料の smile 分類に掲載される。読みと気持ちの語は検索用の編集語です。起源不明。" } }

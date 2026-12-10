@@ -1,0 +1,17 @@
+id = "ime-103"
+name = { en = "Trembling tears", ja = "顔文字「なき」" }
+short = { en = "Trembling tears", ja = "顔文字「なき」" }
+note = { en = "A candidate from tiwanari’s Japanese IME dictionary.", ja = "tiwanariの日本語IME辞書にある候補。" }
+base = ":;(∩´﹏`∩);:"
+
+[[entry]]
+id = "ime-103"
+glyph = ":;(∩´﹏`∩);:"
+codepoints = "003A 003B 0028 2229 00B4 FE4F 0060 2229 0029 003B 003A"
+yomi = ["@なき", "なき"]
+gloss = { en = "tearful", ja = "かなしい" }
+gesture = "response"
+effect = "plain"
+name = { en = "Trembling tears", ja = "顔文字「なき」" }
+usage = { en = "Listed under @なき in the source dictionary.", ja = "出典辞書では「@なき」の候補。" }
+provenance = { kind = "sourced", source = "tiwanari/emoticon 3df8debd54ea source.txt:103", note = { en = "Exact IME candidate; feeling gloss and unprefixed reading are editorial aids. Origin unknown.", ja = "IMEの候補を原文どおり掲載しています。感情語と接頭辞なしの読みは検索用の編集情報です。起源は不明です。" } }

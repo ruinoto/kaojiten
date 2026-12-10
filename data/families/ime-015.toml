@@ -1,0 +1,17 @@
+id = "ime-015"
+name = { en = "Covered-eye tears", ja = "顔文字「うえーん」" }
+short = { en = "Covered-eye tears", ja = "顔文字「うえーん」" }
+note = { en = "A candidate from tiwanari’s Japanese IME dictionary.", ja = "tiwanariの日本語IME辞書にある候補。" }
+base = "｡ﾟ(ﾟ∩´﹏`∩ﾟ)ﾟ｡"
+
+[[entry]]
+id = "ime-015"
+glyph = "｡ﾟ(ﾟ∩´﹏`∩ﾟ)ﾟ｡"
+codepoints = "FF61 FF9F 0028 FF9F 2229 00B4 FE4F 0060 2229 FF9F 0029 FF9F FF61"
+yomi = ["@うえーん", "うえーん"]
+gloss = { en = "tearful", ja = "かなしい" }
+gesture = "response"
+effect = "plain"
+name = { en = "Covered-eye tears", ja = "顔文字「うえーん」" }
+usage = { en = "Listed under @うえーん in the source dictionary.", ja = "出典辞書では「@うえーん」の候補。" }
+provenance = { kind = "sourced", source = "tiwanari/emoticon 3df8debd54ea source.txt:15", note = { en = "Exact IME candidate; feeling gloss and unprefixed reading are editorial aids. Origin unknown.", ja = "IMEの候補を原文どおり掲載しています。感情語と接頭辞なしの読みは検索用の編集情報です。起源は不明です。" } }
