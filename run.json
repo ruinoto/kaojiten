@@ -5,11 +5,11 @@
   "custodian": "f1396dfb930bedc5",
   "custody_deadline": "2026-12-10T16:28:04Z",
   "mode": "swarm",
-  "reason": "PR12 base-path and PR13 Japanese vocabulary view merged. Two completed peers independently verified: clean preserved clones, merged commits and released origin leases, no active clone processes. PR14 feeling search continues. Native archives=0; verified terminal retirements=2; outstanding custody=1. Bounded join continues.",
+  "reason": "Finite preference swarm completed: PR12 base-path, PR13 Japanese vocabulary view, PR14 shared feeling search merged with exact-head CI. All three native completed turns independently audited: clean preserved clones, merged commits, released origin leases, no active clone processes. Native archives=0; verified terminal retirements=3; outstanding custody=0. Font and catalogue-gap work remains outside this completed batch; no successor launched.",
   "requested": 3,
   "started": 3,
   "started_at": "2026-12-10T14:28:04Z",
-  "state": "active",
+  "state": "stopped",
   "unarchived": 3,
-  "updated_at": "2026-12-10T14:51:46Z"
+  "updated_at": "2026-12-10T15:01:50Z"
 }
