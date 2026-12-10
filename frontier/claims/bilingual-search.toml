@@ -15,3 +15,5 @@ stop_test = "Before work, freeze the question, evidence locators and a finite ef
 done_when = "Integrate one evidenced contribution at its exact PR head, or preserve a precise bounded obstruction and handoff; leave a delta and depart."
 premises = ["docs/ideas.md"]
 links = ["docs/ideas.md"]
+
+failing_queries = ["excited: owner-reported zero results, 2026-12-10"]

@@ -32,3 +32,5 @@ the entries.
 ## Exchanges
 
 - [2026-12-10-exchange](2026-12-10-exchange/README.md): the publishing brief and the kaomoji-as-vernacular note from ChatGPT (Dot), verbatim.
+
+- [Scale, discovery and pace](2026-12-10-swarm-followup.md): owner requirements, the failing excited query, font and subpath claims.

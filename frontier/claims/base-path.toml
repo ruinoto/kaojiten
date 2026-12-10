@@ -1,0 +1,17 @@
+id = "base-path"
+title = "Support --base for subpath deployment"
+kind = "build"
+zone = "smooth"
+needs = ["shell"]
+priority = 3
+status = "open"
+programme = false
+owned_paths = ["reference.py", "copy_lint.py", "font_assets.py", ".agents/skills/", "build.py", "data/", "assets/", "tests/", "test_build.py"]
+mechanisms = ["base-path"]
+needs_louis = ""
+question = "Add build.py --base /kaojiten/ so Claude can deploy at https://noto.spin.systems/kaojiten/. Preserve root deployment as the default."
+why = "Advance the evidence-first bilingual specimen; verify existing shipped claims as well as proposals."
+stop_test = "Freeze a one-session slice before work. Build at / and /kaojiten/; verify assets, locale links, anchors, search URL state and clipboard in both locales. Reject unsafe base paths. No deployment."
+done_when = "Integrate --base with deterministic offline builds, tests and reusable build skill instructions; raise a publish flag with the SHA for Claude."
+premises = ["AGENTS.md", "docs/RELEASING.md"]
+links = ["docs/RELEASING.md"]
