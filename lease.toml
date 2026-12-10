@@ -7,4 +7,4 @@ expires = "2026-12-10T22:01:49+00:00"
 owned_paths = ["data/families/omega-face.toml", "data/families/slashed-omega-face.toml"]
 mechanisms = ["internal-cheek-specimens"]
 base = "58868abbc05b9d5084dddc6e982176e81ed27490"
-released = false
+released = true
