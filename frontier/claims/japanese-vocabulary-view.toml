@@ -1,12 +1,13 @@
 id = "japanese-vocabulary-view"
 title = "Teach the Japanese names for faces: a navigable vocabulary view in both locales"
 kind = "build"
-zone = "smooth"
+zone = "striated"
 needs = ["shell"]
 priority = 1
-status = "open"
+status = "done"
+pr = 13
 programme = false
-owned_paths = ["data/", "build.py", "assets/", "tests/", "test_build.py", ".agents/skills/"]
+owned_paths = ["views.py", "vocabulary.py", "data/vocabulary.toml", "data/ui.toml", "assets/app.js", "assets/style.css", "tests/test_vocabulary.py", "tests/vocabulary.cjs", "docs/ideas.md", ".github/workflows/frontier.yml", ".github/workflows/check.yml"]
 mechanisms = ["bilingual-search", "readings-and-ime"]
 needs_louis = ""
 question = "Can the site mould the reader's vocabulary rather than offer a universal interface: mine the Japanese words people use for faces (呼び方 such as しょぼーん, キリッ, ほっこり, スヤァ, ぺこり, ちらっ) and expose them as a navigable view keyed by the Japanese word, with kana, romanisation and a translated gloss, in /en/ as well as /ja/?"

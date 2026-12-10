@@ -1,0 +1,17 @@
+id = "portable-deploy"
+title = "Make deploying a publish flag a skill any GitLab-capable agent or the owner can perform"
+kind = "build"
+zone = "smooth"
+needs = ["shell"]
+priority = 2
+status = "open"
+programme = false
+owned_paths = [".agents/skills/", "frontier/flags/README.md", "AGENTS.md", "tests/", "test_build.py"]
+mechanisms = ["build-and-verification"]
+needs_louis = ""
+question = "Can a publish flag carry everything needed to deploy it, so that any agent with GitLab access, or the owner in GitLab's web UI, can deploy without polling and without Claude?"
+why = "Owner, 2026-12-10 14:31: no polling for deploys; Claude may do it on request, but a backup any other agent can do is wanted. Deployment today: qu-noto/qu-noto.gitlab.io pins KAOJITEN_COMMIT and KAOJITEN_DIGEST in .gitlab-ci.yml on branches www and master; its pages job (image python:3.13) clones kaojiten at the commit, runs build.py, and refuses to deploy unless sha256 over the sorted _site tree (LC_ALL=C find . -type f -print0 | sort -z | xargs -0 sha256sum | sha256sum) equals the digest. GitHub must never receive a GitLab token."
+stop_test = "Publish flags record the commit, the digest computed exactly as above under Python 3.13, and whether visible output changed since the deployed commit. A new skill kaojiten-deploy documents: (a) agents with GitLab access update both variables on both branches (master commit message ends [skip ci]), then confirm the www pipeline and the live source.json; (b) the owner's no-agent fallback is GitLab → qu-noto → Build → Run pipeline on www with the two variables from the flag (pipeline variables override the YAML), followed later by (a) so the pin persists. AGENTS.md says agents without GitLab access raise the flag and stop. A test checks that every open publish flag has a well-formed commit and digest."
+done_when = "Integrate at the exact PR head; leave a delta and depart."
+premises = ["frontier/flags/README.md"]
+links = ["frontier/claims/base-path.toml"]

@@ -3,6 +3,7 @@
 import argparse, hashlib, html, json, pathlib, re, shutil, subprocess, tomllib, unicodedata
 from catalog import prepare
 import reference
+import feelings
 from font_assets import verify as verify_fonts, page_characters, source_characters
 ROOT=pathlib.Path(__file__).resolve().parent
 OUT=ROOT/'_site'
@@ -63,12 +64,19 @@ def load():
   for row in example['row']:entries[row['entry']]['search']+=' '+key(' '.join(row['reading'].values()))
  for effect in effects.values():
   assert not any(ord(c) in DIRECTION or unicodedata.category(c) in ('Cc','Cf') for c in effect['glyph'])
+ feelings.expand(families,feelings.load(),paired,key)
  return ui,tags,families
 
 def load_examples():
  return [read(p) for p in sorted((ROOT/'data/examples').glob('*.toml'))]
 
-def build(dev=False):
+def deployment_base(value):
+ if not re.fullmatch(r'/(?:[A-Za-z0-9_-]+/)*',value):
+  raise argparse.ArgumentTypeError('Base must be / or an absolute directory path such as /kaojiten/ (letters, digits, _ and - only).')
+ return value
+
+def build(dev=False,base='/'):
+ base=deployment_base(base)
  status=subprocess.check_output(['git','status','--porcelain','--untracked-files=all'],cwd=ROOT,text=True)
  if status and not dev: raise SystemExit('Refusing dirty working tree. Commit changes or use --dev.')
  commit=subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip()
@@ -77,7 +85,7 @@ def build(dev=False):
  (OUT/'assets').mkdir(parents=True)
  def asset(name,data):
   p=pathlib.Path(name); filename=p.stem+'.'+hashlib.sha256(data).hexdigest()[:16]+p.suffix
-  (OUT/'assets'/filename).write_bytes(data);return '/assets/'+filename
+  (OUT/'assets'/filename).write_bytes(data);return base+'assets/'+filename
  fonts={p.stem:asset(p.name,p.read_bytes()) for p in sorted((ROOT/'assets/fonts').glob('*.woff2'))}
  for p in sorted((ROOT/'assets/fonts').glob('*.txt')): shutil.copyfile(p,OUT/'assets'/p.name)
  css=(ROOT/'assets/style.css').read_text()
@@ -96,7 +104,7 @@ def build(dev=False):
  byid={e['id']:e for e in entries}
  for f in families:f['entry']=[byid[e['id']] for e in f['entry']]
  examples=load_examples()
- payload={'entries':entries,'ui':ui,'fold':fold,'intensity':tags['intensity']}
+ payload={'entries':entries,'ui':ui,'fold':fold,'intensity':tags['intensity'],'feelings':feelings.load()}
  dataurl=asset('catalog.json',(json.dumps(payload,ensure_ascii=False,sort_keys=True,separators=(',',':'))+'\n').encode())
  def write(path,body):
   target=OUT/path;target.parent.mkdir(parents=True,exist_ok=True);target.write_text(body,encoding='utf-8')
@@ -105,20 +113,21 @@ def build(dev=False):
  for lang in LANGS:
   other='ja' if lang=='en' else 'en'
   body=views.render(lang,ui,tags,families,examples,read(ROOT/'data/performances.toml'))
-  alternates=''.join(f'<link rel="alternate" hreflang="{l}" href="/{l}/">' for l in LANGS)
-  page=f'''<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(ui['title'][lang])}</title>{alternates}<link rel="stylesheet" href="{cssurl}"><script src="{jsurl}" defer></script></head><body data-catalog="{dataurl}"><header><h1>{esc(ui['brand'][lang])} <span>{esc(ui['wordmark'][lang])}</span></h1><a href="#{examples[0]['id']}">{esc(ui['examples'][lang])}</a><a data-language="{other}" href="/{other}/" lang="{other}">{esc(ui['switch_'+other][lang])}</a></header><main>{body}</main><footer><a href="/source.json">ruinoto/kaojiten · {commit[:7]}</a></footer></body></html>'''
+  body=re.sub(r'href="/(?!/)',lambda _: 'href="'+base,body)
+  alternates=''.join(f'<link rel="alternate" hreflang="{l}" href="{base}{l}/">' for l in LANGS)
+  page=f'''<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(ui['title'][lang])}</title>{alternates}<link rel="stylesheet" href="{cssurl}"><script src="{jsurl}" defer></script></head><body data-catalog="{dataurl}"><header><h1>{esc(ui['brand'][lang])} <span>{esc(ui['wordmark'][lang])}</span></h1><a href="#{examples[0]['id']}">{esc(ui['examples'][lang])}</a><a data-language="{other}" href="{base}{other}/" lang="{other}">{esc(ui['switch_'+other][lang])}</a></header><main>{body}</main><footer><a href="{base}source.json">ruinoto/kaojiten · {commit[:7]}</a></footer></body></html>'''
   write(f'{lang}/index.html',page)
   for f in families:
    anchor=f['id'] if f['id'] not in byid else 'family-'+f['id']
-   for ending in ('','/','/index.html'):redirects.append(f'/{lang}/family/{f["id"]}{ending} /{lang}/#{anchor} 301')
+   for ending in ('','/','/index.html'):redirects.append(f'{base}{lang}/family/{f["id"]}{ending} {base}{lang}/#{anchor} 301')
   for e in entries:
-   for ending in ('','/','/index.html'):redirects.append(f'/{lang}/entry/{e["id"]}{ending} /{lang}/#{e["id"]} 301')
-   for sense in e.get('sense',[]):redirects.append(f'/{lang}/entry/{e["id"]}/sense/{sense["id"]}/ /{lang}/#{e["id"]}--{sense["id"]} 301')
+   for ending in ('','/','/index.html'):redirects.append(f'{base}{lang}/entry/{e["id"]}{ending} {base}{lang}/#{e["id"]} 301')
+   for sense in e.get('sense',[]):redirects.append(f'{base}{lang}/entry/{e["id"]}/sense/{sense["id"]}/ {base}{lang}/#{e["id"]}--{sense["id"]} 301')
  write('_redirects','\n'.join(sorted(redirects))+'\n')
- write('index.html',f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(ui['title']['en'])} / {esc(ui['title']['ja'])}</title><script src="{rootjs}" defer></script></head><body><a href="/en/">{esc(ui['switch_en']['en'])}</a> / <a href="/ja/">{esc(ui['switch_ja']['ja'])}</a><noscript><a href="/en/">{esc(ui['switch_en']['en'])}</a> / <a href="/ja/">{esc(ui['switch_ja']['ja'])}</a></noscript></body></html>''')
+ write('index.html',f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(ui['title']['en'])} / {esc(ui['title']['ja'])}</title><script src="{rootjs}" defer></script></head><body><a lang="en" href="{base}en/">{esc(ui['switch_en']['en'])}</a> / <a lang="ja" href="{base}ja/">{esc(ui['switch_ja']['ja'])}</a><noscript><a lang="en" href="{base}en/">{esc(ui['switch_en']['en'])}</a> / <a lang="ja" href="{base}ja/">{esc(ui['switch_ja']['ja'])}</a></noscript></body></html>''')
  write('source.json',json.dumps({'repo':'ruinoto/kaojiten','commit':commit},sort_keys=True)+'\n')
  assert {str(p.relative_to(OUT/'en')) for p in (OUT/'en').rglob('*.html')}=={str(p.relative_to(OUT/'ja')) for p in (OUT/'ja').rglob('*.html')}
  verify_fonts(OUT/'assets',page_characters(OUT)|source_characters())
  print(f'Built {len(entries)} entries in two languages at {commit}')
 if __name__=='__main__':
- parser=argparse.ArgumentParser();parser.add_argument('--dev',action='store_true');build(parser.parse_args().dev)
+ parser=argparse.ArgumentParser();parser.add_argument('--dev',action='store_true');parser.add_argument('--base',type=deployment_base,default='/',help='Deployment directory, for example /kaojiten/ (default: /)');args=parser.parse_args();build(args.dev,args.base)

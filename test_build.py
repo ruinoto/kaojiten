@@ -76,7 +76,7 @@ class BuildTests(unittest.TestCase):
    with patch.object(build,'read',side_effect=changed):
     with self.assertRaises(AssertionError,msg=mutation):build.load()
  def test_skills(self):
-  skills=list((ROOT/'.agents/skills').glob('*/SKILL.md'));self.assertEqual(len(skills),14)
+  skills=list((ROOT/'.agents/skills').glob('*/SKILL.md'));self.assertEqual(len(skills),15)
   for path in skills:
    text=path.read_text();m=re.match(r'---\nname: ([a-z-]+)\ndescription: (.+)\n---\n',text)
    self.assertIsNotNone(m,path);self.assertEqual(m[1],path.parent.name);self.assertIn('Use when',m[2]);self.assertIn('Not when',m[2])
@@ -93,7 +93,7 @@ class BuildTests(unittest.TestCase):
   with tempfile.TemporaryDirectory() as directory:
    root=pathlib.Path(directory)
    for name in ('data','.agents'):shutil.copytree(ROOT/name,root/name)
-   for name in ('build.py','catalog.py','font_assets.py','reference.py'):shutil.copyfile(ROOT/name,root/name)
+   for name in ('build.py','catalog.py','font_assets.py','reference.py','feelings.py'):shutil.copyfile(ROOT/name,root/name)
    command=['python3',str(root/'.agents/skills/kaojiten-compose-variants/scripts/compose.py'),'gattsu-pose','--choose','sparkle','--id','chosen-test','--name','Test sparkle','試作のきらめき','--usage','A test.','試作。','--note','Original arrangement.','独自の組み合わせ。','--gesture','fist-pump','--effect','sparkle','--intensity','2']
    subprocess.run(command,check=True,capture_output=True)
    data=build.read(root/'data/families/gattsu-pose.toml');entry=data['entry'][-1]
@@ -125,6 +125,30 @@ class BuildTests(unittest.TestCase):
      self.assertIn(hashlib.sha256(asset.read_bytes()).hexdigest()[:16],url)
   css=next((build.OUT/'assets').glob('*.css')).read_text()
   for url in re.findall(r"url\('([^']+)'\)",css):self.assertRegex(url,r'\.[a-f0-9]{16}\.woff2$');self.assertTrue((build.OUT/url.lstrip('/')).exists())
+ def test_deployment_base(self):
+  for value in ('', 'kaojiten/', '/kaojiten', '//', '/a//b/', '/../', '/a/../', '/./', '/a?b/', '/a#b/', '/a%2fb/', '/a\\b/', '/a b/', 'https://example.org/', '/顔/'):
+   with self.subTest(value=value),self.assertRaises(build.argparse.ArgumentTypeError):build.deployment_base(value)
+  with tempfile.TemporaryDirectory() as directory,patch.object(build,'OUT',pathlib.Path(directory)/'site'):
+   for base in ('/', '/kaojiten/', '/preview/v2/'):
+    build.build(dev=True,base=base)
+    first={str(p.relative_to(build.OUT)):p.read_bytes() for p in build.OUT.rglob('*') if p.is_file()}
+    build.build(dev=True,base=base)
+    self.assertEqual(first,{str(p.relative_to(build.OUT)):p.read_bytes() for p in build.OUT.rglob('*') if p.is_file()})
+    for name in ('index.html','en/index.html','ja/index.html'):
+     page=(build.OUT/name).read_text()
+     for url in re.findall(r'(?:href|src|data-catalog)="(/[^"]+)"',page):
+      self.assertTrue(url.startswith(base),url)
+      target=build.OUT/url[len(base):].split('#',1)[0]
+      self.assertTrue(target.exists(),url)
+    for lang in build.LANGS:
+     page=(build.OUT/lang/'index.html').read_text()
+     self.assertIn('href="'+base+'source.json"',page)
+     self.assertIn('href="#sounanda"',page)
+    css=next((build.OUT/'assets').glob('*.css')).read_text()
+    for url in re.findall(r"url\('([^']+)'\)",css):
+     self.assertTrue(url.startswith(base+'assets/'));self.assertTrue((build.OUT/url[len(base):]).exists())
+    for line in (build.OUT/'_redirects').read_text().splitlines():
+     source,target,status=line.split();self.assertTrue(source.startswith(base));self.assertTrue(target.startswith(base));self.assertEqual(status,'301')
  def test_font_subsets(self):
   build.build(dev=True)
   required=font_assets.page_characters(build.OUT)|font_assets.source_characters()
