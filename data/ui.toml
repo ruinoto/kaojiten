@@ -56,3 +56,6 @@
 
 "vocabulary" = { "en" = "Japanese words", "ja" = "日本語の語句索引" }
 "vocabulary_note" = { "en" = "Editorial lookup words, not evidence of usage.", "ja" = "検索用の語句。使用を示す資料ではない。" }
+
+"fold_families" = { "en" = "Fold families", "ja" = "ファミリー表示" }
+"unfold_families" = { "en" = "Unfold families", "ja" = "一覧表示" }
