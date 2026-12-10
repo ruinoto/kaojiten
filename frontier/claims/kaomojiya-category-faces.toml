@@ -1,0 +1,17 @@
+id = "kaomojiya-category-faces"
+title = "Add attested category specimens from the Kaomojiya publisher repository"
+kind = "build"
+zone = "striated"
+needs = ["shell"]
+priority = 3
+status = "open"
+programme = false
+owned_paths = ["data/families/kaomojiya-", "research/lexicon-and-evidence/kaomojiya-category-faces/"]
+mechanisms = ["kaomojiya-category-faces"]
+needs_louis = ""
+question = "Which exact category examples in Kaomojiya's publisher repository can extend the catalogue with located attestations?"
+why = "Grow the catalogue from the journal-named Japanese source using its independently hosted publisher distribution."
+stop_test = "Within 45 minutes inspect the publisher README category examples at an immutable commit, select its ten short category examples, preserve exact glyphs and source locations, and distinguish editorial Japanese readings and feeling words from source labels. No origin or usage-frequency claims."
+done_when = "Land the data batch with local build verification and a source record; never wait for CI or add catalogue-size tests."
+premises = ["docs/journal/2026-12-10-kaomoji-in-context.md"]
+links = ["https://github.com/kaomojiya-collection/kaomoji-collection"]
