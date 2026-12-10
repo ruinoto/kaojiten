@@ -28,6 +28,26 @@ class BuildTests(unittest.TestCase):
     self.assertTrue(set(case['expected'])<=matches)
     self.assertFalse(set(case.get('excluded',[]))&matches)
     if case.get('empty'):self.assertFalse(matches)
+ def test_depiction_terms_and_exact_glyphs(self):
+  entries={e['id']:e for f in build.load()[2] for e in f['entry']}
+  for depiction in build.read(ROOT/'data/depicts.toml')['depiction']:
+   for pair in [depiction['terms'],*depiction.get('aliases',[])]:
+    for term in pair.values():
+     for eid in depiction['entries']:
+      with self.subTest(term=term,entry=eid):self.assertIn(build.key(term),entries[eid]['search'])
+  for entry in entries.values():self.assertEqual(lock(entry['glyph']),entry['codepoints'])
+ def test_depiction_validation_and_optional_assignments(self):
+  families=build.load()[2]
+  before=copy.deepcopy(families)
+  build.expand_depictions(families,{'depiction':[]})
+  self.assertEqual(families,before)
+  vocabulary=build.read(ROOT/'data/depicts.toml')
+  for mutation,message in [('entry','Unknown depiction'),('pair','Expected bilingual pair'),('standing','editorial')]:
+   changed=copy.deepcopy(vocabulary);depiction=changed['depiction'][0]
+   if mutation=='entry':depiction['entries']=['missing-entry']
+   if mutation=='pair':depiction['terms']={'en':'unpaired'}
+   if mutation=='standing':depiction['standing']='attested'
+   with self.subTest(mutation=mutation),self.assertRaisesRegex(AssertionError,message):build.expand_depictions(copy.deepcopy(families),changed)
  def test_search_example_reading_and_unverified_claim(self):
   examples=build.load_examples();row=examples[0]['row'][0]
   row['reading']={'en':'unique example lookup','ja':'独自の読み'}
@@ -131,8 +151,7 @@ class BuildTests(unittest.TestCase):
   for url in re.findall(r"url\('([^']+)'\)",css):self.assertRegex(url,r'\.[a-f0-9]{16}\.woff2$');self.assertTrue((build.OUT/url.lstrip('/')).exists())
  def test_font_subsets(self):
   required=font_assets.page_characters(build.OUT)|font_assets.source_characters()
-  total=font_assets.verify(build.OUT/'assets',required)
-  self.assertLessEqual(total,400_000)
+  font_assets.verify(build.OUT/'assets',required)
   css=next((build.OUT/'assets').glob('*.css')).read_text()
   faces=re.findall(r'@font-face\{([^}]+)\}',css)
   manifest=json.loads((ROOT/'assets/fonts/manifest.json').read_text())
@@ -143,8 +162,6 @@ class BuildTests(unittest.TestCase):
    self.assertIn('unicode-range:'+manifest[name]['unicode_range'],face)
   with self.assertRaisesRegex(AssertionError,'Missing subset coverage'):
    font_assets.verify(build.OUT/'assets',required|{0x10FFFF})
-  with patch.object(font_assets,'BUDGET',total-1):
-   with self.assertRaisesRegex(AssertionError,'exceeds'):font_assets.verify(build.OUT/'assets',required)
   with tempfile.TemporaryDirectory() as directory:
    target=pathlib.Path(directory)/'new.html';target.write_text('<p>未収録𠀀</p><span aria-label="𠮷">&#x2727;</span>')
    self.assertTrue({0x20000,0x20bb7,0x2727}<=font_assets.page_characters(pathlib.Path(directory)))

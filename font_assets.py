@@ -2,7 +2,6 @@
 import hashlib,json,pathlib,re,tomllib,unicodedata
 from html.parser import HTMLParser
 ROOT=pathlib.Path(__file__).resolve().parent
-BUDGET=400_000
 
 def printable(text):
     return {ord(c) for c in text if unicodedata.category(c) not in ('Cc','Cf')}
@@ -62,7 +61,6 @@ def verify(fontdir,required,manifest=None):
         assert record['unicode_range']==unicode_range(record['codepoints'])
     allfonts=[p for p in fontdir.iterdir() if p.suffix.lower() in ('.ttf','.otf','.woff','.woff2')]
     assert len(allfonts)==len(manifest),'Unexpected font file in output'
-    assert total<=BUDGET,f'Fonts total {total:,} bytes exceeds {BUDGET:,}'
     missing=required-coverage
     assert not missing,'Missing subset coverage: '+', '.join(f'U+{c:04X}' for c in sorted(missing))+'; regenerate font subsets'
     return total

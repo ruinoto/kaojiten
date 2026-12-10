@@ -16,6 +16,22 @@ def paired(value):
  assert all(isinstance(s,str) and s.strip() for s in value.values()), f'Empty translation: {value}'
 def key(s):
  return ''.join(chr(ord(c)-0x60) if 'ァ'<=c<='ヶ' else c for c in unicodedata.normalize('NFKC',s).casefold())
+def expand_depictions(families,vocabulary):
+ """Add editorial depiction terms to search only; assignments are optional."""
+ entries={e['id']:e for f in families for e in f['entry']};ids=set()
+ for depiction in vocabulary['depiction']:
+  ident=depiction['id']
+  assert re.fullmatch('[a-z0-9-]+',ident) and ident not in ids, f'Duplicate or invalid depiction: {ident}'
+  ids.add(ident)
+  assert depiction['standing']=='editorial', 'Depictions are editorial retrieval aids'
+  pairs=[depiction['terms'],*depiction.get('aliases',[])]
+  for pair in pairs:paired(pair)
+  targets=depiction['entries']
+  assert isinstance(targets,list) and targets and len(set(targets))==len(targets), f'Invalid depiction assignments: {ident}'
+  assert set(targets)<=entries.keys(), f'Unknown depiction entries: {ident}'
+  terms=key(' '.join(term for pair in pairs for term in pair.values()))
+  for target in targets:entries[target]['search']+=' '+terms
+
 def load():
  ui=read(ROOT/'data/ui.toml'); tags=read(ROOT/'data/tags.toml')
  for v in ui.values(): paired(v)
@@ -65,6 +81,7 @@ def load():
  for effect in effects.values():
   assert not any(ord(c) in DIRECTION or unicodedata.category(c) in ('Cc','Cf') for c in effect['glyph'])
  feelings.expand(families,feelings.load(),paired,key)
+ expand_depictions(families,read(ROOT/'data/depicts.toml'))
  return ui,tags,families
 
 def load_examples():
