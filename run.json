@@ -5,11 +5,11 @@
   "custodian": "3d134ef0ba56bdc5",
   "custody_deadline": "2026-12-10T21:02:16Z",
   "mode": "swarm",
-  "reason": "PR20/23 and PR21 merged; first two completed peers independently verified preserved with released leases. Native archives=0; verified terminal retirements=2; outstanding custody=1. PR24 adds final forty faces; local checks running, no CI waits.",
+  "reason": "All three peers completed; independent clone departure checks confirm preserved work and released leases. Native archives=0; verified terminal retirements=3; outstanding custody=0. Added93 faces via PR20/21/24 with correction PR23, total112. Final Python562 tests with11 skips, browser, fonts and clean build pass; no CI waits. Blocked direct forum/Vector access; eleven exact IME candidates preserved for missing fonts.",
   "requested": 3,
   "started": 3,
   "started_at": "2026-12-10T19:02:16Z",
-  "state": "active",
+  "state": "stopped",
   "unarchived": 3,
-  "updated_at": "2026-12-10T19:16:44Z"
+  "updated_at": "2026-12-10T19:21:16Z"
 }
