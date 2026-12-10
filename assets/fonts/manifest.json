@@ -216,6 +216,8 @@
       727,
       728,
       748,
+      768,
+      769,
       785,
       811,
       860,
@@ -228,8 +230,8 @@
       8248,
       8255
     ],
-    "sha256": "960d000712e28a69fc1181303c772b1c41e92764208ab052145876e290c33047",
-    "unicode_range": "U+2CE-2CF,U+2D7-2D8,U+2EC,U+311,U+32B,U+35C,U+384,U+1D17,U+1D25,U+1DBB,U+1DC4-1DC5,U+2038,U+203F"
+    "sha256": "abdb0a806eefcfbd01a536cd2715bcdc9231f9660653e9627cf0354ff910f317",
+    "unicode_range": "U+2CE-2CF,U+2D7-2D8,U+2EC,U+300-301,U+311,U+32B,U+35C,U+384,U+1D17,U+1D25,U+1DBB,U+1DC4-1DC5,U+2038,U+203F"
   },
   "notosansarabic": {
     "codepoints": [
