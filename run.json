@@ -1,15 +1,15 @@
 {
   "archived": 0,
   "attempts": 0,
-  "blocked": 0,
+  "blocked": 3,
   "custodian": "7f4005a14c18bd2c",
   "custody_deadline": "2026-12-10T16:55:39Z",
   "mode": "swarm",
-  "reason": "All three preference peers admitted after first independent clone verified. Preference: dense folded family rows and feeling/Japanese vocabulary; land small and fast. Native archives=0; verified terminal retirements=0; outstanding custody=3. Finite bounded join.",
+  "reason": "Requested folded-family claim refused by overlapping live holds; two peer narrow acquisitions also refused because live-hold budget is full. Peers preparing bounded read-only findings and departure. Native archives=0; verified terminal retirements=0; outstanding custody=3. Finite bounded join; no refill.",
   "requested": 3,
   "started": 3,
   "started_at": "2026-12-10T14:55:39Z",
-  "state": "active",
+  "state": "draining",
   "unarchived": 3,
-  "updated_at": "2026-12-10T14:56:54Z"
+  "updated_at": "2026-12-10T14:58:26Z"
 }
