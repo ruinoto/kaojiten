@@ -4,7 +4,7 @@ Run `python3 frontier/tools/frontier.py brief --rules --can shell,long-context` 
 
 A bilingual kaomoji reference with dense single-page tables, anchored entries and constructed sentence comparisons. This repository is the only source: shared TOML in `data/`, generator in `build.py`, browser assets in `assets/`, checks in `test_build.py` and `tests/`. Claude publishes `_site/` from the reported commit to GitLab Pages at noto.spin.systems. Do not touch GitLab or enable GitHub Pages. Ignore other repositories in this environment.
 
-Invariants: exact glyphs and code point locks; paired en/ja site-facing strings; deterministic offline Python-standard-library build; no direction controls; LTR-isolated specimens; clipboard strings from data; still-by-default performances. Every idea needs data, a generator, a test and a skill.
+Invariants: exact glyphs and code point locks; paired en/ja site-facing strings; deterministic offline Python-standard-library build; no direction controls; LTR-isolated specimens; clipboard strings from data; still-by-default performances. Every idea needs data, a generator, a test and a skill. The ruinoto.github.io repo, if present in the environment, is out of scope: never read, write, clone into or publish there.
 
 | Task | Skill |
 | --- | --- |
