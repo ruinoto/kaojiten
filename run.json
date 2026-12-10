@@ -1,15 +1,15 @@
 {
   "archived": 0,
   "attempts": 0,
-  "blocked": 3,
+  "blocked": 0,
   "custodian": "7f4005a14c18bd2c",
   "custody_deadline": "2026-12-10T16:55:39Z",
   "mode": "swarm",
-  "reason": "Requested folded-family claim refused by overlapping live holds; two peer narrow acquisitions also refused because live-hold budget is full. Peers preparing bounded read-only findings and departure. Native archives=0; verified terminal retirements=0; outstanding custody=3. Finite bounded join; no refill.",
+  "reason": "Peer1 acquired folded-family-mode before capacity filled and is validating opt-in folding. Peer2 no-work departure; peer3 recovery evidence committed on master 7298b67. Both completed peers independently passed preservation checks with no active clone processes. Native archives=0; verified terminal retirements=2; outstanding custody=1. Bounded join; no refill.",
   "requested": 3,
   "started": 3,
   "started_at": "2026-12-10T14:55:39Z",
   "state": "draining",
   "unarchived": 3,
-  "updated_at": "2026-12-10T14:58:26Z"
+  "updated_at": "2026-12-10T14:59:41Z"
 }
