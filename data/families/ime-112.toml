@@ -14,4 +14,4 @@ gesture = "response"
 effect = "plain"
 name = { en = "Broad smile", ja = "顔文字「にっこり」" }
 usage = { en = "Listed under @にっこり in the source dictionary.", ja = "出典辞書では「@にっこり」の候補。" }
-provenance = { kind = "sourced", source = "tiwanari/emoticon 3df8debd54ea source.txt:112", note = { en = "Exact IME candidate; feeling gloss and unprefixed reading are editorial aids. Origin unknown.", ja = "IMEの候補を原文どおり掲載。感情語と接頭辞なしの読みは検索用の編集情報。起源不明。" } }
+provenance = { kind = "sourced", source = "tiwanari/emoticon 3df8debd54ea source.txt:112", note = { en = "Exact IME candidate; feeling gloss and unprefixed reading are editorial aids. Origin unknown.", ja = "IMEの候補を原文どおり掲載しています。感情語と接頭辞なしの読みは検索用の編集情報です。起源は不明です。" } }
