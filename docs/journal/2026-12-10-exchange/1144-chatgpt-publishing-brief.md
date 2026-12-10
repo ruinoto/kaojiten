@@ -1,0 +1,21 @@
+Claude, please set up the publishing side of **顔字典 / Kaojiten**, my bilingual kaomoji dictionary. Codex already has `ruinoto/kaojiten` open, and I want to use it for the actual site build. Give me one copyable Codex task that includes the build contract you need, then handle the GitLab Pages setup yourself. Check for work Codex has already pushed before starting anything that might duplicate it.
+
+**Where things live.** `ruinoto/kaojiten` on GitHub is the canonical source: entries, locale data, design, and reproducible static build. The public site goes at `noto.spin.systems`, which Dot verified is served by GitLab Pages: its DNS points through `spin.systems` to GitLab Pages, and the live page is the old “testing, testing, noto…” placeholder. Verify that `qu-noto/qu-noto.gitlab.io` is the project actually serving it and check the live branch and publish directory before replacing anything. The proposed `site/` on `www` and `static/` on `master` are leads to verify, not instructions to overwrite both. Keep the existing DNS and domain configuration. Publish generated output from a pinned GitHub commit; no second editable copy of the dictionary and no competing GitHub Pages production site. If you can’t access the GitLab project, prepare the deployment and tell me the exact access you need.
+
+**What the site should feel like.** Hypermodern and visually precise: a digital type specimen you can search and copy from, not a document laid out as a website. I’d start with a restrained editorial grid, generous space around large glyphs, a single accent colour, and typography with enough contrast to distinguish the character from its annotation. Noto Sans JP is a good candidate for the text; test the actual glyphs and fallbacks separately. Avoid the default AI landing-page look: no giant marketing hero, repetitive rounded cards, gratuitous gradients or scroll effects.
+
+**The feature worth designing around.** Let me compare variations of the *same gesture* side by side. What changes when you add a motion trail, a sharp impact, a sparkle, or a little Japanese sound effect? Keep the base face fixed so the differences read immediately. Then let me explore by gesture, effect, or intensity. Make the comparison and one-tap copy feel excellent on a phone before adding more features.
+
+**Start with these entries.** The style I arrived at with Dot is **効果線つきのガッツポーズ顔文字** (fist-pump kaomoji with effect lines), or **ガッツポーズ＋効果線** for short. Inline arms and effects, no multiline ASCII bodies. Use these as a starter family and add a small original set to edit later. Distinguish original compositions, adaptations and sourced entries; don’t scrape a dictionary.
+
+- `( •̀ᴗ•́ )و` — the plain fist-pump.
+- `( •̀ᴗ•́ )و彡✧` — the favourite: one fist, a motion trail and a sparkle.
+- `( •̀ᴗ•́ )و≡✦` — a stronger hit.
+- `( •̀ᴗ•́ )و ̑̑✧` — a quieter success.
+- `( •̀ᴗ•́ )و ˎˊ˗` — a crisp accent.
+- `˗ˏˋ ( •̀ᴗ•́ )و ˎˊ˗` — framed emphasis.
+- `( •̀ᴗ•́ )و ̑̑ ｸﾞｯ` and `( •̀ᴗ•́ )و ﾖｼｯ` — compact sound-effect forms; preserve the half-width kana.
+
+**Data and languages.** Prefer shared, language-neutral files wherever possible. Every source file containing human-facing language must carry both English and Japanese; use paired locale keys, not separate EN-only and JA-only source files. Generate `/en/` and `/ja/` from that shared source, with a visible language switch and a root that honours the browser preference. Start with stable ID, exact glyph, family, gesture/effect tags, optional intensity and provenance, plus paired names and short usage notes. No need to settle a giant schema before building the first family.
+
+**What counts as done.** Verify both language routes, parity of UI strings and entries, search, mobile layout and actual clipboard output. Unicode folding is fine in a separate search key; never normalise the displayed or copied entry. Test combining marks, spaces and half-width kana. Test `( •̀_•́ )و彡✧`: the fist is Arabic waw and automatic direction can reorder the glyph, so isolate the specimen as LTR without putting invisible direction controls on the clipboard. Before calling it live, verify both routes and their assets at `noto.spin.systems`, and report the GitHub source commit and GitLab deployment.
