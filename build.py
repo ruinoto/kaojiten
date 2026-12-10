@@ -3,6 +3,7 @@
 import argparse, hashlib, html, json, pathlib, re, shutil, subprocess, tomllib, unicodedata
 from catalog import prepare
 import reference
+import feelings
 from font_assets import verify as verify_fonts, page_characters, source_characters
 ROOT=pathlib.Path(__file__).resolve().parent
 OUT=ROOT/'_site'
@@ -63,6 +64,7 @@ def load():
   for row in example['row']:entries[row['entry']]['search']+=' '+key(' '.join(row['reading'].values()))
  for effect in effects.values():
   assert not any(ord(c) in DIRECTION or unicodedata.category(c) in ('Cc','Cf') for c in effect['glyph'])
+ feelings.expand(families,feelings.load(),paired,key)
  return ui,tags,families
 
 def load_examples():
@@ -102,7 +104,7 @@ def build(dev=False,base='/'):
  byid={e['id']:e for e in entries}
  for f in families:f['entry']=[byid[e['id']] for e in f['entry']]
  examples=load_examples()
- payload={'entries':entries,'ui':ui,'fold':fold,'intensity':tags['intensity']}
+ payload={'entries':entries,'ui':ui,'fold':fold,'intensity':tags['intensity'],'feelings':feelings.load()}
  dataurl=asset('catalog.json',(json.dumps(payload,ensure_ascii=False,sort_keys=True,separators=(',',':'))+'\n').encode())
  def write(path,body):
   target=OUT/path;target.parent.mkdir(parents=True,exist_ok=True);target.write_text(body,encoding='utf-8')

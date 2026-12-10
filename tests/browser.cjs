@@ -57,6 +57,16 @@ const direction=/[\u200e\u200f\u202a-\u202e\u2066-\u2069]/;
    for(const id of test.excluded||[])assert(!ids.includes(id),`${lang}: ${test.q} unexpected ${id}`);
    if(test.empty)assert.equal(ids.length,0);
   }
+  for(const concept of data.feelings.concept){
+   const expected=data.entries.filter(e=>e.feelings.includes(concept.id)).map(e=>e.id);
+   assert(expected.length,`feeling without faces: ${concept.id}`);
+   const terms=[...Object.values(concept.label),...(concept.aliases||[]).flatMap(Object.values)];
+   for(const term of terms){
+    await page.locator('[name=q]').fill(term);
+    const ids=await page.locator('.dictionary .entry:visible').evaluateAll(nodes=>nodes.map(n=>n.dataset.id));
+    for(const id of expected)assert(ids.includes(id),`${lang}: feeling ${concept.id} / ${term} missing ${id}`);
+   }
+  }
   await ready(`/${lang}/?q=excited&gesture=pause`);assert.equal(await page.locator('.dictionary .entry:visible').count(),0);
   await ready(`/${lang}/?q=excited`);assert(await page.locator('#gattsu-pose-sparkle').isVisible());
   await page.locator('[data-language]').click();await page.waitForFunction(()=>document.body.dataset.ready==='true');
