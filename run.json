@@ -5,11 +5,11 @@
   "custodian": "d6919a883b9102f1",
   "custody_deadline": "2026-12-10T17:19:35Z",
   "mode": "swarm",
-  "reason": "Two peers terminally retired after independent preservation checks: clean trees, no stashes, one worktree, remote-preserved admission receipts, no acquired holds. Native archives 0; verified terminal retirements 2; outstanding custody 1. No CI waits.",
+  "reason": "Finite preference swarm complete. Native archives 0; verified terminal retirements 3; outstanding custody 0. All clones independently verified clean and remotely preserved, no active processes; sole integration hold yielded. Folded-family PR15 locally validated but handed off for existing fixture failure; two acquisitions refused at full hold capacity. No site changes, no CI waits. Feedback checkpoint reports no origin cursor; no historical feedback presumed read.",
   "requested": 3,
   "started": 3,
   "started_at": "2026-12-10T15:19:35Z",
-  "state": "draining",
-  "unarchived": 1,
-  "updated_at": "2026-12-10T15:23:39Z"
+  "state": "stopped",
+  "unarchived": 0,
+  "updated_at": "2026-12-10T15:24:13Z"
 }
