@@ -13,3 +13,10 @@ supported; width/alignment and reported linguistic interpretations remain unknow
 **Standing:** Provisional observations only; no checked lexicon or site claims.
 **Validation:** Probe reproduced observations.json; frontier check passed.
 **Incidents:** none.
+
+**Integration:** PR #6 merged at exact head
+64db432e2cf1f6f9f9bfc32dc86d782809b5252e as
+9ce2432b18223a72caf856979aa04dc5f5c5167d; all applicable CI passed.
+A case-sensitive PR header was corrected; current master supplied the existing
+transfer-fixture fix before the successful run. Exact-head pre/post gates passed.
+Continuation completed and investigation hold released; programme remains open.
