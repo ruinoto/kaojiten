@@ -1,6 +1,6 @@
 id = "journal-coverage-audit"
 title = "Account for everything the journal records against what the site shows"
-kind = "research"
+kind = "probe"
 zone = "smooth"
 needs = ["shell"]
 priority = 1
