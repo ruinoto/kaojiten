@@ -5,11 +5,11 @@
   "custodian": "bbe8e023eef07637",
   "custody_deadline": "2026-12-10T15:16:45Z",
   "mode": "swarm",
-  "reason": "PR 6 merged and completed peer independently verified preserved with released origin hold and no active process. Native archives=0; verified terminal retirements=1; outstanding custody=2. Bounded join continues.",
+  "reason": "Finite batch complete: PRs 5, 6 and 7 merged after CI; all three native turns completed, independent depart checks passed, origin leases released, no active peer processes. Native archives=0; verified terminal retirements=3; outstanding custody=0. Clones preserved; excluded repository untouched; no site publication.",
   "requested": 3,
   "started": 3,
   "started_at": "2026-12-10T13:16:45Z",
-  "state": "active",
+  "state": "stopped",
   "unarchived": 3,
-  "updated_at": "2026-12-10T13:35:45Z"
+  "updated_at": "2026-12-10T13:39:55Z"
 }
