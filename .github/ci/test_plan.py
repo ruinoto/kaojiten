@@ -1,5 +1,8 @@
 import importlib.util
 import unittest
+import json
+import os
+import tempfile
 from unittest.mock import patch
 from pathlib import Path
 spec=importlib.util.spec_from_file_location('plan',Path(__file__).with_name('plan.py'))
@@ -23,6 +26,27 @@ class PlanTests(unittest.TestCase):
         for field,value in [('head_sha','b'*40),('conclusion','skipped'),('status','in_progress'),('app',{'slug':'other'})]:
             self.assertFalse(check([{**run,field:value}]),field)
         self.assertFalse(check([run,{**run,'id':2,'status':'queued','conclusion':None}]))
+
+    def test_reused_fast_gate_keeps_advisory_jobs(self):
+        with tempfile.TemporaryDirectory() as directory:
+            event = Path(directory) / 'event.json'
+            output = Path(directory) / 'output.txt'
+            event.write_text(json.dumps({'before': 'a' * 40}))
+            environment = dict(GITHUB_EVENT_PATH=str(event), GITHUB_OUTPUT=str(output),
+                               GITHUB_REPOSITORY='owner/repo', GITHUB_SHA='b' * 40,
+                               GITHUB_EVENT_NAME='push')
+            pr = {'merged_at': '2026-12-10', 'base': {'ref': 'master'},
+                  'head': {'sha': 'c' * 40}, 'number': 16}
+            with patch.dict(os.environ, environment), \
+                 patch.object(plan, 'git', side_effect=['tree', 'build.py']), \
+                 patch.object(plan, 'pages', return_value=[pr]), \
+                 patch.object(plan, 'api', return_value={'tree': {'sha': 'tree'}}), \
+                 patch.object(plan, 'successful', return_value=True):
+                plan.main()
+            values = dict(line.split('=', 1) for line in output.read_text().splitlines())
+            self.assertEqual(values['site'], 'false')
+            self.assertEqual(values['browser'], 'true')
+            self.assertEqual(values['fonts'], 'true')
 
     def test_pagination(self):
         with patch.object(plan,'api',side_effect=[[{}]*100,[{'filename':'build.py'}]]):
