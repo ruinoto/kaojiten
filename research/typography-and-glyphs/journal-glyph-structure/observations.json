@@ -1,0 +1,52 @@
+{
+  "source_pin": "d8db0b70cff008b7b9bf779757aa372287f9c0c3",
+  "families": 7,
+  "entries": 16,
+  "cheek_form_contains_unmarked_base": 0,
+  "candidates": [
+    {
+      "glyph": "(´ω｀)",
+      "exact_entry_present": false,
+      "codepoints": "0028 00B4 03C9 FF40 0029",
+      "combining_marks": []
+    },
+    {
+      "glyph": "(///´ω｀)",
+      "exact_entry_present": false,
+      "codepoints": "0028 002F 002F 002F 00B4 03C9 FF40 0029",
+      "combining_marks": []
+    },
+    {
+      "glyph": "(  ･᷅-･᷄ )",
+      "exact_entry_present": false,
+      "codepoints": "0028 0020 0020 FF65 1DC5 002D FF65 1DC4 0020 0029",
+      "combining_marks": [
+        {
+          "index": 4,
+          "codepoint": "1DC5",
+          "name": "COMBINING GRAVE-MACRON",
+          "canonical_combining_class": 230
+        },
+        {
+          "index": 7,
+          "codepoint": "1DC4",
+          "name": "COMBINING MACRON-ACUTE",
+          "canonical_combining_class": 230
+        }
+      ]
+    },
+    {
+      "glyph": "⌒ ͜ ⌒",
+      "exact_entry_present": false,
+      "codepoints": "2312 0020 035C 0020 2312",
+      "combining_marks": [
+        {
+          "index": 2,
+          "codepoint": "035C",
+          "name": "COMBINING DOUBLE BREVE BELOW",
+          "canonical_combining_class": 233
+        }
+      ]
+    }
+  ]
+}
