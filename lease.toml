@@ -7,4 +7,4 @@ expires = "2026-12-10T22:52:37+00:00"
 owned_paths = [".github/workflows/frontier.yml", "test_build.py", "build.py", "feelings.py", "data/feelings.toml", "tests/test_feelings.py", "tests/browser.cjs", ".agents/skills/kaojiten-feeling-vocabulary/SKILL.md"]
 mechanisms = ["feeling-search-concepts"]
 base = "364a79f319dc08ffc3bd0741079a8162fa337b48"
-released = false
+released = true
