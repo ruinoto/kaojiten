@@ -76,7 +76,7 @@ class BuildTests(unittest.TestCase):
    with patch.object(build,'read',side_effect=changed):
     with self.assertRaises(AssertionError,msg=mutation):build.load()
  def test_skills(self):
-  skills=list((ROOT/'.agents/skills').glob('*/SKILL.md'));self.assertEqual(len(skills),14)
+  skills=list((ROOT/'.agents/skills').glob('*/SKILL.md'));self.assertEqual(len(skills),15)
   for path in skills:
    text=path.read_text();m=re.match(r'---\nname: ([a-z-]+)\ndescription: (.+)\n---\n',text)
    self.assertIsNotNone(m,path);self.assertEqual(m[1],path.parent.name);self.assertIn('Use when',m[2]);self.assertIn('Not when',m[2])
@@ -93,7 +93,7 @@ class BuildTests(unittest.TestCase):
   with tempfile.TemporaryDirectory() as directory:
    root=pathlib.Path(directory)
    for name in ('data','.agents'):shutil.copytree(ROOT/name,root/name)
-   for name in ('build.py','catalog.py','font_assets.py','reference.py'):shutil.copyfile(ROOT/name,root/name)
+   for name in ('build.py','catalog.py','font_assets.py','reference.py','feelings.py'):shutil.copyfile(ROOT/name,root/name)
    command=['python3',str(root/'.agents/skills/kaojiten-compose-variants/scripts/compose.py'),'gattsu-pose','--choose','sparkle','--id','chosen-test','--name','Test sparkle','試作のきらめき','--usage','A test.','試作。','--note','Original arrangement.','独自の組み合わせ。','--gesture','fist-pump','--effect','sparkle','--intensity','2']
    subprocess.run(command,check=True,capture_output=True)
    data=build.read(root/'data/families/gattsu-pose.toml');entry=data['entry'][-1]

@@ -13,8 +13,8 @@ families = ["downcast"]
 
 [[concept]]
 id = "sorry"
-label = { en = "Sorry", ja = "気まずい" }
-aliases = [{ en = "apologetic", ja = "あやまり" }, { en = "awkward", ja = "やや気まずい" }]
+label = { en = "Awkwardness or apology", ja = "気まずさ・あやまり" }
+aliases = [{ en = "sorry", ja = "あやまる" }, { en = "awkward", ja = "気まずい" }]
 families = ["sweat-smile"]
 
 [[concept]]
