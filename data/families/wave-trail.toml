@@ -1,0 +1,17 @@
+id = "wave-trail"
+name = { en = "Wave with a trail", ja = "動きの線と手を振る顔" }
+short = { en = "Wave with a trail", ja = "動きの線と手を振る顔" }
+note = { en = "Exact form recorded in the journal.", ja = "日誌に記録された表記。" }
+base = "~~~ヾ(＾∇＾)"
+
+[[entry]]
+id = "wave-trail"
+glyph = "~~~ヾ(＾∇＾)"
+codepoints = "007E 007E 007E 30FE 0028 FF3E 2207 FF3E 0029"
+gesture = "response"
+effect = "plain"
+yomi = ["おはよう"]
+gloss = { en = "Greeting", ja = "挨拶" }
+name = { en = "Wave with a trail", ja = "動きの線と手を振る顔" }
+usage = { en = "A journal specimen; the reading is an editorial lookup label.", ja = "日誌に記録された表記で、読みは編集上の検索語である。" }
+provenance = { kind = "sourced", source = "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md:244", note = { en = "Transcribed from the journal; origin and reported community use are unverified.", ja = "日誌から転記した表記で、起源および記載された共同体での使用は未検証である。" } }

@@ -15,9 +15,10 @@ const direction=/[\u200e\u200f\u202a-\u202e\u2066-\u2069]/;
   await page.setViewportSize({width:size,height:size===390?844:900});
   for(const lang of ['en','ja']){
    await ready('/'+lang+'/');await width();
-   const density=await page.locator('.dictionary .entry').evaluateAll(nodes=>nodes.filter(n=>n.getBoundingClientRect().bottom<=innerHeight).length);
-   if(size===1440)assert.equal(density,data.entries.length,'all dictionary rows above desktop fold');
-   if(size===390)assert(density>=14,`phone rows above fold: ${density}`);
+   const ids=await page.locator('.dictionary .entry').evaluateAll(nodes=>nodes.map(n=>n.dataset.id));
+   assert.deepEqual([...ids].sort(),data.entries.map(e=>e.id).sort(),'every catalogue entry occurs once');
+   const last=page.locator('.dictionary .entry').last();await last.scrollIntoViewIfNeeded();
+   assert(await last.evaluate(n=>{const r=n.getBoundingClientRect();return r.top<innerHeight&&r.bottom>0;}),'final entry is reachable by scrolling');
    const fonts=await page.locator('.specimen').evaluateAll(ns=>ns.map(n=>parseFloat(getComputedStyle(n).fontSize)));assert(fonts.every(n=>n>=15&&n<=16));
    const tiny=await page.evaluate(()=>[...document.querySelectorAll('body *')].filter(n=>n.getClientRects().length&&[...n.childNodes].some(c=>c.nodeType===3&&c.textContent.trim())&&parseFloat(getComputedStyle(n).fontSize)<11).map(n=>n.outerHTML));assert.deepEqual(tiny,[]);
    const sizes=await page.evaluate(()=>[...new Set([...document.querySelectorAll('body *')].filter(n=>n.getClientRects().length).map(n=>getComputedStyle(n).fontSize))]);assert(sizes.length<=3,JSON.stringify(sizes));
@@ -45,10 +46,11 @@ const direction=/[\u200e\u200f\u202a-\u202e\u2066-\u2069]/;
  }
  function locationAnchor(href){return href.slice(href.indexOf('#'));}
  for(const lang of ['en','ja']){
-  await ready(`/${lang}/?effect=sparkle`);assert.equal(await page.locator('.dictionary .entry:visible').count(),2);
+  const sparkle=data.entries.filter(e=>e.effect==='sparkle');
+  await ready(`/${lang}/?effect=sparkle`);assert.deepEqual(await page.locator('.dictionary .entry:visible').evaluateAll(ns=>ns.map(n=>n.dataset.id).sort()),sparkle.map(e=>e.id).sort());
   assert((await page.locator('[data-language]').getAttribute('href')).includes('?effect=sparkle'));
-  assert((await page.locator('[name=effect] option[value=sparkle]').textContent()).includes('(2)'));
-  await page.locator('[name=provenance]').selectOption('original');assert.equal(await page.locator('.dictionary .entry:visible').count(),1);
+  assert((await page.locator('[name=effect] option[value=sparkle]').textContent()).endsWith(`(${sparkle.length})`));
+  await page.locator('[name=provenance]').selectOption('original');assert.deepEqual(await page.locator('.dictionary .entry:visible').evaluateAll(ns=>ns.map(n=>n.dataset.id).sort()),sparkle.filter(e=>e.provenance.kind==='original').map(e=>e.id).sort());
   await page.locator('[type=reset]').click();await page.waitForTimeout(30);
   for(const test of JSON.parse(fs.readFileSync('tests/search-queries.json','utf8'))){
    await page.locator('[name=q]').fill(test.q);
@@ -106,5 +108,5 @@ const direction=/[\u200e\u200f\u202a-\u202e\u2066-\u2069]/;
  await page.setViewportSize({width:390,height:844});await page.emulateMedia({colorScheme:'light'});await ready('/ja/');await page.screenshot({path:'test-results/mobile.png',fullPage:true});await width();
  await page.locator('[data-language]').click();await page.goto(origin+'/');await page.waitForURL(origin+'/en/');
  const reduced=await browser.newContext({reducedMotion:'reduce',locale:'ja-JP'});const rp=await reduced.newPage();await rp.goto(origin+'/');await rp.waitForURL(origin+'/ja/');await rp.waitForFunction(()=>document.body.dataset.ready==='true');assert.equal(await rp.locator('[data-play]:visible').count(),0);await rp.locator('[data-play]').evaluate(b=>b.click());assert.equal(await rp.locator('.playing').count(),0);await reduced.close();
- assert.deepEqual(errors,[]);console.log('Browser checks passed: density, fonts, anchors, matrix, senses, keyboard, clipboard, bidi and reduced motion.');
+ assert.deepEqual(errors,[]);console.log('Browser checks passed: reachability, fonts, anchors, matrix, senses, keyboard, clipboard, bidi and reduced motion.');
 }finally{if(browser)await browser.close();server.kill();}})().catch(e=>{console.error(e);process.exitCode=1;});

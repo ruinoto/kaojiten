@@ -69,3 +69,7 @@ folded-row base-position checks when available. Recompute the subset budget
 against the then-current catalogue, and test a located reference AA separately.
 This audit proves neither reference-AA alignment nor any density gain; those
 remain unknown. No site change or deployment is included.
+
+## Independent reproduction — 10 December 2026
+
+The integration reader reproduced `metrics.json` byte-for-byte using fonttools 4.61.1 and brotli 1.2.0 with the pinned source and upstream files. The initial system interpreter lacked Brotli; an isolated dependency directory resolved it. This verifies the recorded font-table observations only. Browser shaping, reference-AA alignment and density gains remain unknown.

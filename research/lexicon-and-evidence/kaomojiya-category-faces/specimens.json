@@ -1,0 +1,62 @@
+[
+  {
+    "id": "kaomojiya-smile",
+    "glyph": "(╹◡╹)",
+    "source": "https://github.com/kaomojiya-collection/kaomoji-collection/blob/2ca1b394345a437bbec9e9b9445d1dd75ae3f7d4/README.md#L55",
+    "source_category": "smile"
+  },
+  {
+    "id": "kaomojiya-cat",
+    "glyph": "(=^・ω・^=)",
+    "source": "https://github.com/kaomojiya-collection/kaomoji-collection/blob/2ca1b394345a437bbec9e9b9445d1dd75ae3f7d4/README.md#L56",
+    "source_category": "cat"
+  },
+  {
+    "id": "kaomojiya-dog",
+    "glyph": "▼・ᴥ・▼",
+    "source": "https://github.com/kaomojiya-collection/kaomoji-collection/blob/2ca1b394345a437bbec9e9b9445d1dd75ae3f7d4/README.md#L57",
+    "source_category": "dog"
+  },
+  {
+    "id": "kaomojiya-angry",
+    "glyph": "(╬ Ò﹏Ó)",
+    "source": "https://github.com/kaomojiya-collection/kaomoji-collection/blob/2ca1b394345a437bbec9e9b9445d1dd75ae3f7d4/README.md#L58",
+    "source_category": "angry"
+  },
+  {
+    "id": "kaomojiya-cry",
+    "glyph": "(T_T)",
+    "source": "https://github.com/kaomojiya-collection/kaomoji-collection/blob/2ca1b394345a437bbec9e9b9445d1dd75ae3f7d4/README.md#L59",
+    "source_category": "cry"
+  },
+  {
+    "id": "kaomojiya-love",
+    "glyph": "(♡˙︶˙♡)",
+    "source": "https://github.com/kaomojiya-collection/kaomoji-collection/blob/2ca1b394345a437bbec9e9b9445d1dd75ae3f7d4/README.md#L60",
+    "source_category": "love"
+  },
+  {
+    "id": "kaomojiya-shy",
+    "glyph": "(*/ω＼*)",
+    "source": "https://github.com/kaomojiya-collection/kaomoji-collection/blob/2ca1b394345a437bbec9e9b9445d1dd75ae3f7d4/README.md#L61",
+    "source_category": "shy"
+  },
+  {
+    "id": "kaomojiya-cute",
+    "glyph": "(◕‿◕✿)",
+    "source": "https://github.com/kaomojiya-collection/kaomoji-collection/blob/2ca1b394345a437bbec9e9b9445d1dd75ae3f7d4/README.md#L62",
+    "source_category": "cute"
+  },
+  {
+    "id": "kaomojiya-happy",
+    "glyph": "ヽ(>∀<☆)ノ",
+    "source": "https://github.com/kaomojiya-collection/kaomoji-collection/blob/2ca1b394345a437bbec9e9b9445d1dd75ae3f7d4/README.md#L63",
+    "source_category": "happy"
+  },
+  {
+    "id": "kaomojiya-surprise",
+    "glyph": "Σ(°△°)",
+    "source": "https://github.com/kaomojiya-collection/kaomoji-collection/blob/2ca1b394345a437bbec9e9b9445d1dd75ae3f7d4/README.md#L64",
+    "source_category": "surprise"
+  }
+]

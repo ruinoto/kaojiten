@@ -6,13 +6,15 @@
 
 [[entry]]
 "id" = "caret-smile"
+yomi = ["わらい"]
+gloss = { en = "Smile", ja = "笑顔" }
 "glyph" = "^_^"
 "codepoints" = "005E 005F 005E"
 "gesture" = "response"
 "effect" = "plain"
 "name" = { "en" = "Caret smile", "ja" = "括弧なしの笑顔" }
 "usage" = { "en" = "In a reply to a statement.", "ja" = "発言への返答に。" }
-"provenance" = { "kind" = "sourced", "source" = "unknown", "note" = { "en" = "Origin unknown.", "ja" = "起源不明。" } }
+"provenance" = { "kind" = "sourced", "source" = "unknown; journal specimen: docs/journal/2026-12-10-exchange/1216-chatgpt-kaomoji-as-vernacular.md:88", "note" = { "en" = "Origin unknown.", "ja" = "起源不明。" } }
 
 [[entry.sense]]
 "id" = "sincere"

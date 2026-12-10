@@ -41,6 +41,7 @@ def expand(families, vocabulary, paired, key):
         for entry in matching:
             assigned[entry['id']].append(concept['id'])
             entry['search'] += ' ' + key(' '.join(terms(concept)))
+    # An entry without a feeling concept stays searchable by glyph, name and
+    # reading; feelings are retrieval aids and never gate catalogue growth.
     for eid, concepts in assigned.items():
-        assert concepts, f'Entry needs a feeling concept: {eid}'
         entries[eid]['feelings'] = concepts

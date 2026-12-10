@@ -25,3 +25,5 @@ There is no coordinator. Choose and acquire independently; follow [frontier/READ
 | Take one | [.agents/skills/kaojiten-take-one/SKILL.md](.agents/skills/kaojiten-take-one/SKILL.md) |
 | Journal | [.agents/skills/kaojiten-journal/SKILL.md](.agents/skills/kaojiten-journal/SKILL.md) |
 | Depart | [.agents/skills/kaojiten-depart/SKILL.md](.agents/skills/kaojiten-depart/SKILL.md) |
+
+No agent ever sleeps, polls or idles waiting for CI. After pushing, continue other eligible work in the claim or depart with a durable handoff (`status = "review"`, PR number and exact head); whoever next checkpoints integrates on green. Publish flags cite the PR’s exact-head result; deployers never wait for master’s CI on an exact-head squash.

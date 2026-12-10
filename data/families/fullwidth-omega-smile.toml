@@ -1,0 +1,17 @@
+id = "fullwidth-omega-smile"
+name = { en = "Full-width omega smile", ja = "全角のωの笑顔" }
+short = { en = "Full-width omega smile", ja = "全角のωの笑顔" }
+note = { en = "Exact form recorded in the journal.", ja = "日誌に記録された表記。" }
+base = "（＾ω＾）"
+
+[[entry]]
+id = "fullwidth-omega-smile"
+glyph = "（＾ω＾）"
+codepoints = "FF08 FF3E 03C9 FF3E FF09"
+gesture = "response"
+effect = "plain"
+yomi = ["わらい"]
+gloss = { en = "Smiling", ja = "笑顔" }
+name = { en = "Full-width omega smile", ja = "全角のωの笑顔" }
+usage = { en = "A journal specimen; the reading is an editorial lookup label.", ja = "日誌に記録された表記で、読みは編集上の検索語である。" }
+provenance = { kind = "sourced", source = "docs/journal/2026-12-10-exchange/1216-chatgpt-kaomoji-as-vernacular.md:52", note = { en = "Transcribed from the journal; origin and reported community use are unverified.", ja = "日誌から転記した表記で、起源および記載された共同体での使用は未検証である。" } }

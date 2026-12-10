@@ -11,3 +11,5 @@ evidence: source 4d80f25decc032b6810bf6886ecccf7a4775d5c2; research/typography-a
 **Sensed:** Production paths unavailable; used a disjoint programme investigation. The initial system Python lacked Brotli; pinned editing dependencies in an isolated environment resolved it.
 **Incidents:** none
 **Utility:** 2 | identifies exact incompatible font assertions and pins an accessible candidate for the existing migration.
+
+Integration follow-up: independent reproduction matched metrics.json byte-for-byte with pinned dependencies. Owner-directed integration proceeds without waiting on CI; no production font change is included.

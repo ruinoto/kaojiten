@@ -1,0 +1,17 @@
+id = "squeezed-eyes-laugh"
+name = { en = "Squeezed-eye laugh", ja = "目を細めた笑い" }
+short = { en = "Squeezed-eye laugh", ja = "目を細めた笑い" }
+note = { en = "Exact form recorded in the journal.", ja = "日誌に記録された表記。" }
+base = "(≧▽≦)"
+
+[[entry]]
+id = "squeezed-eyes-laugh"
+glyph = "(≧▽≦)"
+codepoints = "0028 2267 25BD 2266 0029"
+gesture = "response"
+effect = "plain"
+yomi = ["わらい"]
+gloss = { en = "Joy", ja = "喜び" }
+name = { en = "Squeezed-eye laugh", ja = "目を細めた笑い" }
+usage = { en = "A journal specimen; the reading is an editorial lookup label.", ja = "日誌に記録された表記で、読みは編集上の検索語である。" }
+provenance = { kind = "sourced", source = "docs/journal/2026-12-10-exchange/1216-chatgpt-kaomoji-as-vernacular.md:62", note = { en = "Transcribed from the journal; origin and reported community use are unverified.", ja = "日誌から転記した表記で、起源および記載された共同体での使用は未検証である。" } }

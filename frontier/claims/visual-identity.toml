@@ -1,0 +1,17 @@
+id = "visual-identity"
+title = "Replace the office-table look with a hypermodern specimen field"
+kind = "build"
+zone = "smooth"
+needs = ["shell"]
+priority = 1
+status = "open"
+programme = false
+owned_paths = ["assets/", "build.py", ".agents/skills/kaojiten-design/", "tests/", "docs/decisions/"]
+mechanisms = ["dense-views"]
+needs_louis = ""
+question = "Can the page stop reading as a word-processor table (grey header bands, filled row stripes, boxed cells, form-control chrome) and read as a hypermodern, hyperdense specimen field, at least as dense as now?"
+why = "Owner, 2026-12-10 15:20: the site looks like a Microsoft Word document; it has the same table colouring Word tables have. Asked for hypermodern and hyperdense from the start (journal 2026-12-10-hyperdensity: a single plane of faces as material, monospaced cell grid made visible, least effective difference, Ikeda-style precision, Japanese as data never ornament; no hero, no cards, no gradients)."
+stop_test = "No background fills on headers or rows, no zebra striping, no cell borders or boxes, no default-styled selects or buttons; separation by alignment, a faint cell ruler and type weight only; family headers are inline labels in the field, not bands. Specimens dominate the visual weight; annotation recedes. Density does not fall (rows per screen at 390 and 1440 at least today's). A grayscale screenshot test shows variation through the least effective difference. Before/after screenshots at 390 and 1440 recorded in the delta and the decision record; update kaojiten-design's do-not list with these anti-patterns."
+done_when = "Integrate at the exact PR head; raise a publish flag; leave a delta and depart."
+premises = ["docs/journal/2026-12-10-hyperdensity.md"]
+links = ["frontier/claims/dense-views.toml", "frontier/claims/grayscale-variation.toml", "frontier/claims/empty-frame.toml", "frontier/claims/folded-family-rows.toml"]

@@ -1,0 +1,17 @@
+id = "kaomojiya-surprise"
+name = { en = "Surprised face", ja = "驚いた顔" }
+short = { en = "Surprised face", ja = "驚いた顔" }
+note = { en = "Category specimen from the Kaomojiya publisher repository.", ja = "顔文字屋の配布資料にある分類の見本。" }
+base = "Σ(°△°)"
+
+[[entry]]
+id = "kaomojiya-surprise"
+glyph = "Σ(°△°)"
+codepoints = "03A3 0028 00B0 25B3 00B0 0029"
+gesture = "response"
+effect = "plain"
+name = { en = "Surprised face", ja = "驚いた顔" }
+usage = { en = "Listed as a surprise specimen by Kaomojiya.", ja = "顔文字屋の surprise 分類の見本。" }
+yomi = ["びっくり", "おどろく"]
+gloss = { en = "surprise, astonishment", ja = "驚き・びっくり" }
+provenance = { kind = "sourced", source = "GitHub kaomojiya-collection / kaomoji-collection; revision 2ca1b394345a437bbec9e9b9445d1dd75ae3f7d4; README.md line 64", note = { en = "This face is attested in the publisher repository under surprise. Readings and feeling words are editorial search aids; origin unknown.", ja = "配布元の資料の surprise 分類に掲載される。読みと気持ちの語は検索用の編集語です。起源不明。" } }

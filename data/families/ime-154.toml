@@ -1,0 +1,17 @@
+id = "ime-154"
+name = { en = "Vacant stare", ja = "顔文字「ぼー」" }
+short = { en = "Vacant stare", ja = "顔文字「ぼー」" }
+note = { en = "A candidate from tiwanari’s Japanese IME dictionary.", ja = "tiwanariの日本語IME辞書にある候補。" }
+base = "( ´◔ ‸◔`)"
+
+[[entry]]
+id = "ime-154"
+glyph = "( ´◔ ‸◔`)"
+codepoints = "0028 0020 00B4 25D4 0020 2038 25D4 0060 0029"
+yomi = ["@ぼー", "ぼー"]
+gloss = { en = "absent-minded", ja = "ぼんやり" }
+gesture = "response"
+effect = "plain"
+name = { en = "Vacant stare", ja = "顔文字「ぼー」" }
+usage = { en = "Listed under @ぼー in the source dictionary.", ja = "出典辞書では「@ぼー」の候補。" }
+provenance = { kind = "sourced", source = "tiwanari/emoticon 3df8debd54ea source.txt:154", note = { en = "Exact IME candidate; feeling gloss and unprefixed reading are editorial aids. Origin unknown.", ja = "IMEの候補を原文どおり掲載しています。感情語と接頭辞なしの読みは検索用の編集情報です。起源は不明です。" } }

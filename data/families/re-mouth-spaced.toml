@@ -1,0 +1,17 @@
+id = "re-mouth-spaced"
+name = { en = "Re-mouth face with a space", ja = "空白つきのﾚの口の顔" }
+short = { en = "Re-mouth face with a space", ja = "空白つきのﾚの口の顔" }
+note = { en = "Exact form recorded in the journal.", ja = "日誌に記録された表記。" }
+base = "(ﾟﾚﾟ )"
+
+[[entry]]
+id = "re-mouth-spaced"
+glyph = "(ﾟﾚﾟ )"
+codepoints = "0028 FF9F FF9A FF9F 0020 0029"
+gesture = "response"
+effect = "plain"
+yomi = ["はい"]
+gloss = { en = "Response", ja = "応答" }
+name = { en = "Re-mouth face with a space", ja = "空白つきのﾚの口の顔" }
+usage = { en = "A journal specimen; the reading is an editorial lookup label.", ja = "日誌に記録された表記で、読みは編集上の検索語である。" }
+provenance = { kind = "sourced", source = "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md:365", note = { en = "Transcribed from the journal; origin and reported community use are unverified.", ja = "日誌から転記した表記で、起源および記載された共同体での使用は未検証である。" } }

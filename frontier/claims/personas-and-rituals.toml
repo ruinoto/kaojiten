@@ -1,0 +1,17 @@
+id = "personas-and-rituals"
+title = "Put the journal's personas, identities and reply rituals on the site"
+kind = "build"
+zone = "smooth"
+needs = ["shell"]
+priority = 1
+status = "open"
+programme = false
+owned_paths = ["reference.py", "views.py", "tests/test_reference.py", "data/examples/"]
+mechanisms = ["construction-persona", "expected-replies"]
+needs_louis = ""
+question = "Can a sense carry a persona, a construction (position and accompanying words) and an expected reply, so that the identities and rituals the journal records are visible and searchable on the site in English and Japanese?"
+why = "Owner, 2026-12-10 19:41: searching for pig finds nothing, although the context exchange records that the same face is read as several identities by its position and wording (a pig persona, a bar host, plain dejection), a shipping ritual with an expected protest, idol members mapped to faces in a fandom dictionary, a face adopted as an autograph, and fandom seasonal scenes. None of this reaches the site. Read docs/journal/2026-12-10-kaomoji-in-context.md, the 1240 exchange and research/senses-and-constructions/ in full. Try the freely available primary logs first; where a primary source cannot be read, publish the sense anyway with its standing visibly marked as relayed and unverified and its exchange line as provenance (owner direction, 19:41), rather than leaving it off the site. Data first: senses, personas and turns live in TOML and are rendered by the generator; English and Japanese glosses (for example pig and ぶた) must make them findable by search."
+stop_test = "Within one session: the sense schema accepts optional persona, construction (position, accompanying words) and expected reply; every persona, identity-by-construction and ritual named in the journal and both exchanges is a sense on an existing or new entry, each with paired en/ja glosses, standing (primary-verified or relayed-unverified) and provenance; turn sequences render as ordered exchanges; searching pig, ぶた, らんらん and 出荷 in both locales returns the right entry. Existing exact copy and reachability checks pass."
+done_when = "Integrate at the exact PR head, raise a publish flag, leave a delta and depart."
+premises = ["docs/journal/2026-12-10-kaomoji-in-context.md", "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md"]
+links = ["frontier/claims/construction-persona.toml", "frontier/claims/expected-replies.toml", "frontier/claims/journal-face-mining.toml"]

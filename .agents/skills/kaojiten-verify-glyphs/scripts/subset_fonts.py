@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Offline reproducible WOFF2 generation; --check verifies actual subset cmaps."""
-import argparse,hashlib,json,pathlib,sys,tempfile,tomllib
+import argparse,hashlib,json,pathlib,sys,tempfile,tomllib,unicodedata
 ROOT=pathlib.Path(__file__).resolve().parents[4];sys.path.insert(0,str(ROOT))
 from font_assets import source_characters,page_characters,unicode_range,verify
 from fontTools import subset
@@ -22,12 +22,16 @@ def generate(destination):
             wanted&=specimen
         for excluded in config[name].get('exclude',[]):
             wanted-=set(TTFont(ROOT/'vendor/fonts'/f'{excluded}.ttf').getBestCmap())
+        # Keep marks with fallback-only bases so browsers can shape whole clusters.
+        if config[name].get('retain_marks'):
+            wanted|={c for c in required&available if unicodedata.category(chr(c)).startswith('M')}
         options=subset.Options();options.flavor='woff2';options.recalc_timestamp=False
         options.layout_features=['*'];options.name_IDs=['*'];options.name_legacy=True;options.name_languages=['*']
         sub=subset.Subsetter(options=options);sub.populate(unicodes=wanted);sub.subset(font)
         font.flavor='woff2';target=destination/f'{name}.woff2';font.save(target,reorderTables=True)
         # Derive the manifest from the saved output, not the requested inputs.
-        output=TTFont(target);actual=sorted(output.getBestCmap());assert set(actual)==wanted
+        # Layout closure may retain mapped companions (BIZ U+300C retains U+300D).
+        output=TTFont(target);actual=sorted(output.getBestCmap());assert wanted<=set(actual), f'Missing requested cmap entries: {name}'
         manifest[name]={'codepoints':actual,'unicode_range':unicode_range(actual),'sha256':hashlib.sha256(target.read_bytes()).hexdigest()}
     verify(destination,required,manifest)
     (destination/'manifest.json').write_text(json.dumps(manifest,sort_keys=True,indent=2)+'\n')

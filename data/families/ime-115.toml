@@ -1,0 +1,17 @@
+id = "ime-115"
+name = { en = "Calling for attention", ja = "顔文字「ねぇねぇ」" }
+short = { en = "Calling for attention", ja = "顔文字「ねぇねぇ」" }
+note = { en = "A candidate from tiwanari’s Japanese IME dictionary.", ja = "tiwanariの日本語IME辞書にある候補。" }
+base = "ねぇねぇ( ノ・ω・)ノ"
+
+[[entry]]
+id = "ime-115"
+glyph = "ねぇねぇ( ノ・ω・)ノ"
+codepoints = "306D 3047 306D 3047 0028 0020 30CE 30FB 03C9 30FB 0029 30CE"
+yomi = ["@ねぇねぇ", "ねぇねぇ"]
+gloss = { en = "eager", ja = "きづいて" }
+gesture = "response"
+effect = "plain"
+name = { en = "Calling for attention", ja = "顔文字「ねぇねぇ」" }
+usage = { en = "Listed under @ねぇねぇ in the source dictionary.", ja = "出典辞書では「@ねぇねぇ」の候補。" }
+provenance = { kind = "sourced", source = "tiwanari/emoticon 3df8debd54ea source.txt:115", note = { en = "Exact IME candidate; feeling gloss and unprefixed reading are editorial aids. Origin unknown.", ja = "IMEの候補を原文どおり掲載しています。感情語と接頭辞なしの読みは検索用の編集情報です。起源は不明です。" } }

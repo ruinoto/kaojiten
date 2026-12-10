@@ -4,6 +4,8 @@ Infrastructure donor: spin-arb/automata-theory at exactly `8854a0a006be3a06a1b98
 
 ## Preserved
 
+No agent ever sleeps, polls or idles waiting for CI. After pushing, continue other eligible work in the claim or depart with a durable handoff (`status = "review"`, PR number and exact head); whoever next checkpoints integrates on green. Publish flags cite the PR’s exact-head result; deployers never wait for master’s CI on an exact-head squash.
+
 Independent choice and atomic claim acquisition; non-exclusive programmes; take one, recruitment, custody and clean departure; continuations; convergence and consolidation; dead ends; frozen verdicts; exact-head integration; evidence preservation; independent scrutiny for its substantive triggers; owner authority through needs_louis; finite spending safeguards; harness profiles as preferences, never roles. frontier/tools and coordination tools are independent byte-for-byte local copies, deriving the repository from origin or Actions context; nothing imports donor code at runtime. All donor regression suites are carried, with only destination-specific transfer expectations adapted.
 
 ## Adapted

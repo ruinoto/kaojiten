@@ -1,0 +1,17 @@
+id = "de-mouth-cheek-dot"
+name = { en = "De mouth, cheek dot", ja = "дの口と頬の点" }
+short = { en = "De mouth, cheek dot", ja = "дの口と頬の点" }
+note = { en = "Exact form recorded in the journal.", ja = "日誌に記録された表記。" }
+base = "(´д｀･)"
+
+[[entry]]
+id = "de-mouth-cheek-dot"
+glyph = "(´д｀･)"
+codepoints = "0028 00B4 0434 FF40 FF65 0029"
+gesture = "response"
+effect = "plain"
+yomi = ["かお"]
+gloss = { en = "Response", ja = "応答" }
+name = { en = "De mouth, cheek dot", ja = "дの口と頬の点" }
+usage = { en = "A journal specimen; the reading is an editorial lookup label.", ja = "日誌に記録された表記で、読みは編集上の検索語である。" }
+provenance = { kind = "sourced", source = "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md:360", note = { en = "Transcribed from the journal; origin and reported community use are unverified.", ja = "日誌から転記した表記で、起源および記載された共同体での使用は未検証である。" } }
