@@ -9,6 +9,6 @@ description: Use when verifying and publishing a completed source revision. Not 
 4. Run checks again against the clean revision and confirm deterministic output and source.json.
 5. Integrate functional changes through a PR with CI, exact-head checks and an explicit squash message (frontier/OPERATIONS.md). Raise a publish flag naming the releasable master SHA and material changes. Claude publishes that revision to GitLab Pages. Never emit CNAME or a GitLab CI file.
 
-Touches: `ime_export.py`, `tests/test_ime_export.py`, `build.py`, `test_build.py`, `tests/browser.cjs`, `.github/workflows/check.yml`, `README.md`.
+Touches: `ime_export.py`, `build.py`, `test_build.py`, `tests/browser.cjs`, `.github/workflows/check.yml`, `README.md`.
 
 Verification: `test_build.py`, `tests/browser.cjs`; run `python3 test_build.py` and, when applicable, `node tests/browser.cjs`.
