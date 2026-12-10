@@ -1,10 +1,10 @@
 id = "feeling-search-concepts"
 holder = "codex"
 instance = "419f45aca197797a"
-session = "3f55ae7956d4"
-claimed_at = "2026-12-10T14:48:24+00:00"
-expires = "2026-12-10T22:48:24+00:00"
-owned_paths = ["test_build.py", "build.py", "feelings.py", "data/feelings.toml", "tests/test_feelings.py", "tests/browser.cjs", ".agents/skills/kaojiten-feeling-vocabulary/SKILL.md"]
+session = "104d950374e0"
+claimed_at = "2026-12-10T14:52:37+00:00"
+expires = "2026-12-10T22:52:37+00:00"
+owned_paths = [".github/workflows/frontier.yml", "test_build.py", "build.py", "feelings.py", "data/feelings.toml", "tests/test_feelings.py", "tests/browser.cjs", ".agents/skills/kaojiten-feeling-vocabulary/SKILL.md"]
 mechanisms = ["feeling-search-concepts"]
-base = "340f6fddc761b9e48cb3a0adb03bb1625b4398d9"
-released = true
+base = "364a79f319dc08ffc3bd0741079a8162fa337b48"
+released = false
