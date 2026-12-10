@@ -1,3 +1,8 @@
+claim: historical-ime-faces
+by: codex
+outcome: done
+evidence: research/lexicon-and-evidence/historical-ime-faces/README.md
+
 # Historical IME faces: 43 exact candidates
 
 **Claim:** historical-ime-faces
