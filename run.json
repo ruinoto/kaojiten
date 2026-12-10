@@ -5,11 +5,11 @@
   "custodian": "7f4005a14c18bd2c",
   "custody_deadline": "2026-12-10T16:55:39Z",
   "mode": "swarm",
-  "reason": "Peer1 acquired folded-family-mode before capacity filled and is validating opt-in folding. Peer2 no-work departure; peer3 recovery evidence committed on master 7298b67. Both completed peers independently passed preservation checks with no active clone processes. Native archives=0; verified terminal retirements=2; outstanding custody=1. Bounded join; no refill.",
+  "reason": "All three peers completed and independently passed own-clone preservation checks; no active clone processes. PR15 folded-family mode handed off at dde172f5a67d481852beac5beb1026b9ec4fe718; upstream transfer fixture obstruction recorded on master 255fc6d. Peer2 no-work departure; peer3 recovery evidence 7298b67. Native archives=0; verified terminal retirements=3; outstanding custody=0. No refill.",
   "requested": 3,
   "started": 3,
   "started_at": "2026-12-10T14:55:39Z",
-  "state": "draining",
+  "state": "stopped",
   "unarchived": 3,
-  "updated_at": "2026-12-10T14:59:41Z"
+  "updated_at": "2026-12-10T15:13:50Z"
 }
