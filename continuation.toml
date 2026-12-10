@@ -9,3 +9,6 @@ key = "typography-and-glyphs--journal-glyph-structure--merge-preflight"
 next = "Verify the live investigation lease, exact PR head and all checks, squash PR 6 with an explicit message, verify the merged head, record disposition and release."
 priority = 3
 state = "waiting"
+waiter_holder = "codex"
+waiter_session = "3dd62ad177f6"
+waiter_until = 1796910100
