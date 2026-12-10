@@ -1,0 +1,17 @@
+id = "journal-reply-25"
+name = { en = "Acknowledgement with caret smile", ja = "相づちと山形の笑顔" }
+short = { en = "Acknowledgement with caret smile", ja = "相づちと山形の笑顔" }
+note = { en = "Exact form recorded in the journal.", ja = "日誌に記録された表記。" }
+base = "そうなんだ^_^"
+
+[[entry]]
+id = "journal-reply-25"
+glyph = "そうなんだ^_^"
+codepoints = "305D 3046 306A 3093 3060 005E 005F 005E"
+gesture = "response"
+effect = "plain"
+yomi = ["わらい"]
+gloss = { en = "Smile", ja = "笑顔" }
+name = { en = "Acknowledgement with caret smile", ja = "相づちと山形の笑顔" }
+usage = { en = "A journal specimen; the reading is an editorial lookup label.", ja = "日誌に記録された表記で、読みは編集上の検索語である。" }
+provenance = { kind = "sourced", source = "docs/journal/2026-12-10-exchange/1216-chatgpt-kaomoji-as-vernacular.md:111", note = { en = "Transcribed from the journal; origin and reported community use are unverified.", ja = "日誌から転記した表記で、起源および記載された共同体での使用は未検証である。" } }

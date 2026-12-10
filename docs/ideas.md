@@ -34,3 +34,15 @@ anchors preserve their existing behaviour. Every catalogue entry and every Japan
 Checks: `python3 test_build.py`, `node tests/browser.cjs`, `node tests/vocabulary.cjs`.
 The dedicated tests derive all word-to-face associations from the data and check
 expanded layout at 320, 390 and 1440 pixels.
+
+## Folded family view
+
+Status: skill. An optional `view=family` mode draws one entry per family, with
+numbered chips named from the paired entry labels. Existing entry data supplies
+the specimen and exact clipboard value. Filtering chooses a matching variant;
+entry and sense anchors select it in place. Unfold restores the complete list.
+No automatic motion is introduced. Default folding, cycling and intensity
+scrubbing remain separate follow-on work under `folded-family-rows`.
+
+Skill: [Fold families](../.agents/skills/kaojiten-design/SKILL.md).
+Test: [Every variant in both locales](../tests/folded.cjs).

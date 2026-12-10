@@ -1,0 +1,17 @@
+id = "kaomojiya-farewell-8"
+name = { en = "Farewell wave 8", ja = "別れの手振り 8" }
+short = { en = "Farewell wave 8", ja = "別れの手振り 8" }
+note = { en = "Selected faces from Kaomojiya’s byebye category.", ja = "顔文字屋のbyebye分類から選んだ顔文字。" }
+base = "(･_･)ノ"
+
+[[entry]]
+id = "kaomojiya-farewell-8"
+glyph = "(･_･)ノ"
+codepoints = "0028 FF65 005F FF65 0029 30CE"
+gesture = "response"
+effect = "plain"
+name = { en = "Farewell wave 8", ja = "別れの手振り 8" }
+usage = { en = "Listed in the source’s byebye category.", ja = "出典のbyebye分類に掲載。" }
+yomi = ["ばいばい", "さようなら"]
+gloss = { en = "friendly", ja = "親しみ" }
+provenance = { kind = "sourced", source = "kaomoji-collection 2ca1b394 / categories/byebye.json / line 9", note = { en = "Attested in the publisher’s category file. Readings and feeling words are editorial search aids; origin unknown.", ja = "公開元の分類ファイルに掲載されています。読みと気持ちの語は検索用の編集情報です。起源は不明です。" } }

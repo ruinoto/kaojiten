@@ -6,15 +6,29 @@
 
 [[entry]]
 "id" = "smile-eyes"
+yomi = ["にこにこ"]
+gloss = { en = "Smile", ja = "笑顔" }
 "glyph" = "(^^)"
 "codepoints" = "0028 005E 005E 0029"
 "gesture" = "response"
 "effect" = "plain"
 "name" = { "en" = "Smiling eyes", "ja" = "笑顔" }
 "usage" = { "en" = "In a reply to a statement.", "ja" = "発言への返答に。" }
-"provenance" = { "kind" = "sourced", "source" = "unknown", "note" = { "en" = "Origin unknown.", "ja" = "起源不明。" } }
+"provenance" = { "kind" = "sourced", "source" = "unknown; journal specimen: docs/journal/2026-12-10-exchange/1216-chatgpt-kaomoji-as-vernacular.md:108", "note" = { "en" = "Origin unknown.", "ja" = "起源不明。" } }
 
 [[entry.sense]]
 "id" = "warm"
 "gloss" = { "en" = "Warm acknowledgement", "ja" = "親しみのある相づち" }
 "note" = { "en" = "A possible reading of the constructed reply.", "ja" = "作例の返答から読み取れる解釈。" }
+
+[[entry]]
+id = "journal-reply-22"
+glyph = "そうなんだ(^^)"
+codepoints = "305D 3046 306A 3093 3060 0028 005E 005E 0029"
+gesture = "response"
+effect = "sound"
+yomi = ["にこにこ"]
+gloss = { en = "Smile", ja = "笑顔" }
+name = { en = "Acknowledgement with bare caret eyes", ja = "相づちと山形の両目" }
+usage = { en = "A journal specimen; the reading is an editorial lookup label.", ja = "日誌に記録された表記で、読みは編集上の検索語である。" }
+provenance = { kind = "sourced", source = "docs/journal/2026-12-10-exchange/1216-chatgpt-kaomoji-as-vernacular.md:108", note = { en = "Transcribed from the journal; origin and reported community use are unverified.", ja = "日誌から転記した表記で、起源および記載された共同体での使用は未検証である。" } }

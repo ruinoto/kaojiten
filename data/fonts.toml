@@ -3,6 +3,8 @@
 family = "JP"
 weight = "100 900"
 [notosans]
+exclude = ["notosansjp"]
+retain_marks = true
 family = "Latin"
 weight = "100 900"
 [notosansarabic]
@@ -21,3 +23,53 @@ weight = "100 900"
 scope = "specimen"
 family = "BIZ"
 weight = "400"
+
+[notosansarmenian]
+family = "Symbols"
+weight = "400"
+exclude = ["bizudgothic", "notosansjp", "notosans", "notosansarabic", "notosanssymbols"]
+
+[notosansnko]
+family = "Symbols"
+weight = "400"
+exclude = ["bizudgothic", "notosansjp", "notosans", "notosansarabic", "notosanssymbols"]
+
+[notosansgujarati]
+family = "Symbols"
+weight = "400"
+exclude = ["bizudgothic", "notosansjp", "notosans", "notosansarabic", "notosanssymbols"]
+
+[notosanstelugu]
+family = "Symbols"
+weight = "400"
+exclude = ["bizudgothic", "notosansjp", "notosans", "notosansarabic", "notosanssymbols"]
+
+[notosanskannada]
+family = "Symbols"
+weight = "400"
+exclude = ["bizudgothic", "notosansjp", "notosans", "notosansarabic", "notosanssymbols"]
+
+[notosansthai]
+family = "Symbols"
+weight = "400"
+exclude = ["bizudgothic", "notosansjp", "notosans", "notosansarabic", "notosanssymbols"]
+
+[notosansgeorgian]
+family = "Symbols"
+weight = "400"
+exclude = ["bizudgothic", "notosansjp", "notosans", "notosansarabic", "notosanssymbols"]
+
+[notosanscanadianaboriginal]
+family = "Symbols"
+weight = "400"
+exclude = ["bizudgothic", "notosansjp", "notosans", "notosansarabic", "notosanssymbols"]
+
+[notosansyi]
+family = "Symbols"
+weight = "400"
+exclude = ["bizudgothic", "notosansjp", "notosans", "notosansarabic", "notosanssymbols"]
+
+[notoemoji]
+family = "Symbols"
+weight = "400"
+exclude = ["bizudgothic", "notosansjp", "notosans", "notosansarabic", "notosanssymbols"]

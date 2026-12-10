@@ -1,0 +1,17 @@
+id = "descriptive-search"
+title = "Find faces by what they depict, in English and Japanese"
+kind = "build"
+zone = "smooth"
+needs = ["shell"]
+priority = 1
+status = "open"
+programme = false
+owned_paths = ["build.py", "data/depicts.toml", "tests/search-queries.json"]
+mechanisms = ["bilingual-search"]
+needs_louis = ""
+question = "Can every entry be found by the things it shows (animals, body parts, actions, objects, symbols) as well as by feeling and reading, so an English reader who types pig, cat, bear, bow, table flip, sleep or wave finds the faces?"
+why = "Owner, 2026-12-10 19:41: searching pig returns nothing. Search keys today come from names, usage, readings and feelings only. With 200+ entries the catalogue needs a depiction vocabulary: a shared data/depicts.toml of paired en/ja terms (pig/ぶた, cat/ねこ, bear/くま, bow/おじぎ, table flip/ちゃぶ台返し, sleep/ねる …) with exact entry ids, added to search keys by the generator. Editorial retrieval aids, marked as such; never claims of usage."
+stop_test = "Within one session: data/depicts.toml assigns depiction terms to every entry where something is depicted; the generator adds them to search keys in both locales; tests/search-queries.json gains at least 30 depiction queries in English and Japanese, each returning a non-empty, correct result set; no test requires every entry to have a depiction. Exact copy and reachability checks pass."
+done_when = "Integrate at the exact PR head, raise a publish flag, leave a delta and depart."
+premises = ["docs/journal/2026-12-10-swarm-followup.md"]
+links = ["frontier/claims/feeling-vocabulary.toml", "frontier/claims/catalogue-growth.toml"]

@@ -1,0 +1,17 @@
+"id" = "omega-face"
+"name" = { "en" = "Omega face", "ja" = "ωの顔文字" }
+"short" = { "en" = "Omega face", "ja" = "ωの顔文字" }
+"note" = { "en" = "Response face with an omega.", "ja" = "ωを使った応答の顔文字。" }
+"base" = "(´ω｀)"
+
+[[entry]]
+"id" = "omega-face"
+yomi = ["ほっこり"]
+gloss = { en = "Contentment", ja = "ほっこり" }
+"glyph" = "(´ω｀)"
+"codepoints" = "0028 00B4 03C9 FF40 0029"
+"gesture" = "response"
+"effect" = "plain"
+"name" = { "en" = "Omega face", "ja" = "ωの顔文字" }
+"usage" = { "en" = "In a reply to a statement.", "ja" = "発言への返答に。" }
+"provenance" = { "kind" = "sourced", "source" = "unknown; journal specimen: docs/journal/2026-12-10-exchange/1216-chatgpt-kaomoji-as-vernacular.md:58", "note" = { "en" = "Origin unknown.", "ja" = "起源不明。" } }
