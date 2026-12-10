@@ -1,0 +1,17 @@
+id = "ascii-grave-downcast"
+title = "Add the ASCII-grave downcast spelling attested by Microsoft IME"
+kind = "build"
+zone = "striated"
+needs = ["shell"]
+priority = 3
+status = "open"
+programme = false
+owned_paths = ["data/families/ascii-grave-downcast.toml", "tests/test_ascii_grave_downcast.py", "research/lexicon-and-evidence/ascii-grave-downcast/"]
+mechanisms = ["ascii-grave-downcast-entry"]
+needs_louis = ""
+question = "Does the Microsoft IME article attest the exact ASCII-grave downcast spelling and readings?"
+why = "Turn the journal's exact-spelling gap into an additional catalogue family without conflating U+0060 and U+FF40 or copying a dictionary collection."
+stop_test = "Within 45 minutes read the complete cited Microsoft Japan IME article once, preserve its digest and located paraphrases, admit only the exact observed spelling and explicitly described readings. Do not infer origin, community persona or reply rituals. If the spelling is absent, stop that candidate. Run existing offline and browser checks."
+done_when = "One exact-head merged entry and family with source evidence, delta and publish flag, or a precise evidenced obstruction."
+premises = ["docs/journal/2026-12-10-journal-face-gaps.md", "docs/journal/2026-12-10-hyperdensity.md"]
+links = ["https://blogs.windows.com/japan/2017/03/13/jpimetips5/"]

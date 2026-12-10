@@ -1,0 +1,17 @@
+id = "internal-cheek-specimens"
+title = "Catalogue the two exact internal-cheek comparison specimens"
+kind = "build"
+zone = "striated"
+needs = ["shell"]
+priority = 3
+status = "open"
+programme = false
+owned_paths = ["data/families/omega-face.toml", "data/families/slashed-omega-face.toml", "assets/fonts/bizudgothic.woff2", "assets/fonts/manifest.json"]
+mechanisms = ["internal-cheek-specimens"]
+needs_louis = ""
+question = "Can the exact (´ω｀) and (///´ω｀) specimens be shipped as separate intact families without claiming an unverified interpretation?"
+why = "Resolve a recorded repertoire gap using the existing full-base representation, preserving the internal slashes and avoiding schema work."
+stop_test = "Within 45 minutes add only the two literal specimens already measured in journal-glyph-structure, descriptive bilingual labels and unknown-origin provenance. Do not assert conventional blush meaning or a thesis-backed semantic distinction. Preserve the complete glyphs as separate bases. Existing standard-library, browser and font checks must pass before integration; no new inferred senses or source claims."
+done_when = "The two entries and families are merged at an exact checked head, with a delta and publish flag, or a precise bounded obstruction is preserved."
+premises = ["research/typography-and-glyphs/journal-glyph-structure/README.md", "docs/journal/2026-12-10-exchange/1240-chatgpt-kaomoji-in-context.md"]
+links = []

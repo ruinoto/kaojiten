@@ -1,0 +1,17 @@
+id = "catalogue-fixture-paths"
+title = "Keep transfer test fixtures complete as catalogue evidence grows"
+kind = "build"
+zone = "striated"
+needs = ["shell"]
+priority = 1
+status = "open"
+programme = false
+owned_paths = ["tests/test_transfer.py"]
+mechanisms = ["catalogue-fixture-paths"]
+needs_louis = ""
+question = "Can transfer fixtures retain all existing premise files and validate each surface evidence locator?"
+why = "Current static-site verification fails on research and search-query premises absent from its partial fixture and on multiple surface evidence paths."
+stop_test = "At most 20 minutes. Preserve all existing assertions; copy tracked premise files and check each explicit surface evidence locator. Do not relax ownership or admission gates. Run the transfer suite and complete site checks."
+done_when = "Exact-head merged fixture repair unblocks catalogue verification, or an exact obstruction is recorded."
+premises = ["docs/REMIT.md"]
+links = []
