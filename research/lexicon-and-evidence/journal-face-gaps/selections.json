@@ -1,0 +1,912 @@
+[
+  {
+    "source": "vernacular",
+    "line": 13,
+    "slice": [
+      0,
+      5
+    ],
+    "kind": "face",
+    "expected": "(^_^)"
+  },
+  {
+    "source": "vernacular",
+    "line": 38,
+    "slice": [
+      0,
+      6
+    ],
+    "kind": "face",
+    "expected": "(^_^;)"
+  },
+  {
+    "source": "vernacular",
+    "line": 40,
+    "slice": [
+      0,
+      7
+    ],
+    "kind": "face",
+    "expected": "m(_ _)m"
+  },
+  {
+    "source": "vernacular",
+    "line": 42,
+    "slice": [
+      0,
+      4
+    ],
+    "kind": "face",
+    "expected": "(^^ゞ"
+  },
+  {
+    "source": "vernacular",
+    "line": 48,
+    "slice": [
+      0,
+      5
+    ],
+    "kind": "face",
+    "expected": "(ﾟДﾟ)"
+  },
+  {
+    "source": "vernacular",
+    "line": 50,
+    "slice": [
+      0,
+      5
+    ],
+    "kind": "face",
+    "expected": "(・∀・)"
+  },
+  {
+    "source": "vernacular",
+    "line": 52,
+    "slice": [
+      0,
+      5
+    ],
+    "kind": "face",
+    "expected": "（＾ω＾）"
+  },
+  {
+    "source": "vernacular",
+    "line": 58,
+    "slice": [
+      0,
+      5
+    ],
+    "kind": "face",
+    "expected": "(´ω｀)"
+  },
+  {
+    "source": "vernacular",
+    "line": 60,
+    "slice": [
+      0,
+      6
+    ],
+    "kind": "face",
+    "expected": "(*´艸｀)"
+  },
+  {
+    "source": "vernacular",
+    "line": 62,
+    "slice": [
+      0,
+      5
+    ],
+    "kind": "face",
+    "expected": "(≧▽≦)"
+  },
+  {
+    "source": "vernacular",
+    "line": 68,
+    "slice": [
+      0,
+      7
+    ],
+    "kind": "face",
+    "expected": "( ˘ω˘ )"
+  },
+  {
+    "source": "vernacular",
+    "line": 70,
+    "slice": [
+      0,
+      6
+    ],
+    "kind": "face",
+    "expected": "(┐「ε:)"
+  },
+  {
+    "source": "vernacular",
+    "line": 72,
+    "slice": [
+      0,
+      7
+    ],
+    "kind": "face",
+    "expected": "(:3____"
+  },
+  {
+    "source": "vernacular",
+    "line": 78,
+    "slice": [
+      0,
+      9
+    ],
+    "kind": "face",
+    "expected": "૮ . ̫ . ა"
+  },
+  {
+    "source": "vernacular",
+    "line": 80,
+    "slice": [
+      0,
+      7
+    ],
+    "kind": "face",
+    "expected": "(ᐡ ̫ ᐡ)"
+  },
+  {
+    "source": "vernacular",
+    "line": 82,
+    "slice": [
+      0,
+      7
+    ],
+    "kind": "face",
+    "expected": "( ߹꒳߹ )"
+  },
+  {
+    "source": "vernacular",
+    "line": 88,
+    "slice": [
+      0,
+      3
+    ],
+    "kind": "face",
+    "expected": "^_^"
+  },
+  {
+    "source": "vernacular",
+    "line": 90,
+    "slice": [
+      0,
+      2
+    ],
+    "kind": "face",
+    "expected": "^^"
+  },
+  {
+    "source": "vernacular",
+    "line": 92,
+    "slice": [
+      0,
+      5
+    ],
+    "kind": "face",
+    "expected": "(^-^)"
+  },
+  {
+    "source": "vernacular",
+    "line": 156,
+    "slice": [
+      0,
+      3
+    ],
+    "kind": "face",
+    "expected": "^_^"
+  },
+  {
+    "source": "vernacular",
+    "line": 252,
+    "slice": [
+      0,
+      7
+    ],
+    "kind": "face",
+    "expected": "(´・ω・｀)"
+  },
+  {
+    "source": "vernacular",
+    "line": 258,
+    "slice": [
+      0,
+      7
+    ],
+    "kind": "face",
+    "expected": "(｀・ω・´)"
+  },
+  {
+    "source": "vernacular",
+    "line": 264,
+    "slice": [
+      0,
+      5
+    ],
+    "kind": "face",
+    "expected": "(´ω｀)"
+  },
+  {
+    "source": "vernacular",
+    "line": 270,
+    "slice": [
+      0,
+      5
+    ],
+    "kind": "face",
+    "expected": "(；ω；)"
+  },
+  {
+    "source": "vernacular",
+    "line": 294,
+    "slice": [
+      0,
+      7
+    ],
+    "kind": "face",
+    "expected": "( ˘ω˘ )"
+  },
+  {
+    "source": "vernacular",
+    "line": 326,
+    "slice": [
+      0,
+      7
+    ],
+    "kind": "face",
+    "expected": "(:3____"
+  },
+  {
+    "source": "vernacular",
+    "line": 108,
+    "slice": [
+      0,
+      9
+    ],
+    "kind": "construction",
+    "expected": "そうなんだ(^^)"
+  },
+  {
+    "source": "vernacular",
+    "line": 109,
+    "slice": [
+      0,
+      11
+    ],
+    "kind": "construction",
+    "expected": "そうなんだ(^_^;)"
+  },
+  {
+    "source": "vernacular",
+    "line": 110,
+    "slice": [
+      0,
+      12
+    ],
+    "kind": "construction",
+    "expected": "そうなんだ(´・ω・｀)"
+  },
+  {
+    "source": "vernacular",
+    "line": 111,
+    "slice": [
+      0,
+      8
+    ],
+    "kind": "construction",
+    "expected": "そうなんだ^_^"
+  },
+  {
+    "source": "vernacular",
+    "line": 112,
+    "slice": [
+      0,
+      12
+    ],
+    "kind": "construction",
+    "expected": "そうなんだ( ˘ω˘ )"
+  },
+  {
+    "source": "vernacular",
+    "line": 316,
+    "slice": [
+      0,
+      20
+    ],
+    "kind": "construction",
+    "expected": "明日のことは明日考えよう ( ˘ω˘ )"
+  },
+  {
+    "source": "vernacular",
+    "line": 322,
+    "slice": [
+      0,
+      10
+    ],
+    "kind": "construction",
+    "expected": "( ˘ω˘ )ｽﾔｧ"
+  },
+  {
+    "source": "vernacular",
+    "line": 324,
+    "slice": [
+      0,
+      10
+    ],
+    "kind": "construction",
+    "expected": "( ˘ω˘ )ｽﾝ…"
+  },
+  {
+    "source": "context",
+    "line": 12,
+    "slice": [
+      38,
+      45
+    ],
+    "kind": "substring",
+    "expected": "(´・ω・｀)"
+  },
+  {
+    "source": "context",
+    "line": 23,
+    "slice": [
+      0,
+      9
+    ],
+    "kind": "construction",
+    "expected": "(´・ω・｀)……"
+  },
+  {
+    "source": "context",
+    "line": 24,
+    "slice": [
+      0,
+      10
+    ],
+    "kind": "construction",
+    "expected": "やぁ、(´・ω・｀)"
+  },
+  {
+    "source": "context",
+    "line": 25,
+    "slice": [
+      0,
+      9
+    ],
+    "kind": "construction",
+    "expected": "……(´・ω・｀)"
+  },
+  {
+    "source": "context",
+    "line": 40,
+    "slice": [
+      2,
+      19
+    ],
+    "kind": "construction",
+    "expected": "(´・ω・｀)顔は同じなのよねー。"
+  },
+  {
+    "source": "context",
+    "line": 42,
+    "slice": [
+      2,
+      14
+    ],
+    "kind": "construction",
+    "expected": "(´・ω・｀)そんなー。"
+  },
+  {
+    "source": "context",
+    "line": 81,
+    "slice": [
+      2,
+      9
+    ],
+    "kind": "construction",
+    "expected": "学校やだ＾ω＾"
+  },
+  {
+    "source": "context",
+    "line": 82,
+    "slice": [
+      2,
+      15
+    ],
+    "kind": "construction",
+    "expected": "ふぁいと!!（｀・ω・´）"
+  },
+  {
+    "source": "context",
+    "line": 83,
+    "slice": [
+      2,
+      10
+    ],
+    "kind": "construction",
+    "expected": "皆さん進学？＾＾"
+  },
+  {
+    "source": "context",
+    "line": 183,
+    "slice": [
+      4,
+      9
+    ],
+    "kind": "face",
+    "expected": "(;^;)"
+  },
+  {
+    "source": "context",
+    "line": 184,
+    "slice": [
+      10,
+      19
+    ],
+    "kind": "construction",
+    "expected": "(;^;)しくしく"
+  },
+  {
+    "source": "context",
+    "line": 185,
+    "slice": [
+      7,
+      15
+    ],
+    "kind": "construction",
+    "expected": "(;^;)怖い…"
+  },
+  {
+    "source": "context",
+    "line": 192,
+    "slice": [
+      0,
+      7
+    ],
+    "kind": "face",
+    "expected": "(´・ω・`)"
+  },
+  {
+    "source": "context",
+    "line": 194,
+    "slice": [
+      0,
+      12
+    ],
+    "kind": "construction",
+    "expected": "(´・ω・`) ドキドキ"
+  },
+  {
+    "source": "context",
+    "line": 239,
+    "slice": [
+      5,
+      30
+    ],
+    "kind": "construction",
+    "expected": "(ﾟдﾟ)(｡_｡)(ﾟдﾟ)(｡_｡) ｳﾝｳﾝ"
+  },
+  {
+    "source": "context",
+    "line": 240,
+    "slice": [
+      4,
+      14
+    ],
+    "kind": "construction",
+    "expected": "(*´σｰ｀)ｴﾍﾍ"
+  },
+  {
+    "source": "context",
+    "line": 241,
+    "slice": [
+      4,
+      13
+    ],
+    "kind": "construction",
+    "expected": "(｀ω´)ｸﾞﾌﾌ"
+  },
+  {
+    "source": "context",
+    "line": 242,
+    "slice": [
+      4,
+      12
+    ],
+    "kind": "construction",
+    "expected": "(￣ー￣)ﾆﾔﾘ"
+  },
+  {
+    "source": "context",
+    "line": 243,
+    "slice": [
+      5,
+      15
+    ],
+    "kind": "construction",
+    "expected": "(つ∀-)ｵﾔｽﾐｰ"
+  },
+  {
+    "source": "context",
+    "line": 244,
+    "slice": [
+      5,
+      19
+    ],
+    "kind": "construction",
+    "expected": "~~~ヾ(＾∇＾)おはよー♪"
+  },
+  {
+    "source": "context",
+    "line": 248,
+    "slice": [
+      0,
+      25
+    ],
+    "kind": "construction",
+    "expected": "よろしくお願いします(*- -)(*_ _)ペコリ"
+  },
+  {
+    "source": "context",
+    "line": 266,
+    "slice": [
+      0,
+      50
+    ],
+    "kind": "construction",
+    "expected": "ｷﾀ━━━（ﾟ∀ﾟ）━（　ﾟ∀）━（　ﾟ）━（　）━（ﾟ　）━（∀ﾟ　）━（ﾟ∀ﾟ）━━━!!!!!"
+  },
+  {
+    "source": "context",
+    "line": 272,
+    "slice": [
+      0,
+      49
+    ],
+    "kind": "construction",
+    "expected": "ｷﾀ━━━ヽ(∀ﾟ )人(ﾟ∀ﾟ)人( ﾟ∀)人(∀ﾟ )人(ﾟ∀ﾟ)人( ﾟ∀)ﾉ━━━ !!!"
+  },
+  {
+    "source": "context",
+    "line": 299,
+    "slice": [
+      0,
+      12
+    ],
+    "kind": "construction",
+    "expected": "すみません(´・ω・`)"
+  },
+  {
+    "source": "context",
+    "line": 310,
+    "slice": [
+      0,
+      11
+    ],
+    "kind": "construction",
+    "expected": "ごめんなさい(^_^)"
+  },
+  {
+    "source": "context",
+    "line": 311,
+    "slice": [
+      0,
+      11
+    ],
+    "kind": "construction",
+    "expected": "ごめんなさい(;_;)"
+  },
+  {
+    "source": "context",
+    "line": 312,
+    "slice": [
+      0,
+      13
+    ],
+    "kind": "construction",
+    "expected": "ごめんなさいm(_ _)m"
+  },
+  {
+    "source": "context",
+    "line": 330,
+    "slice": [
+      18,
+      25
+    ],
+    "kind": "substring",
+    "expected": "(´・ω・｀)"
+  },
+  {
+    "source": "context",
+    "line": 332,
+    "slice": [
+      110,
+      117
+    ],
+    "kind": "substring",
+    "expected": "(｀・ω・´)"
+  },
+  {
+    "source": "context",
+    "line": 342,
+    "slice": [
+      0,
+      39
+    ],
+    "kind": "construction",
+    "expected": "ｳﾜｰﾝ(ﾉ;ω;)ﾉ ┫:･'.::･┻┻:･'.::･🍦ｶﾞｯｼｬｰﾝ!!"
+  },
+  {
+    "source": "context",
+    "line": 355,
+    "slice": [
+      4,
+      9
+    ],
+    "kind": "face",
+    "expected": "(ﾟﾚ゜)"
+  },
+  {
+    "source": "context",
+    "line": 356,
+    "slice": [
+      6,
+      11
+    ],
+    "kind": "face",
+    "expected": "(･_･)"
+  },
+  {
+    "source": "context",
+    "line": 357,
+    "slice": [
+      5,
+      10
+    ],
+    "kind": "face",
+    "expected": "(´Д｀)"
+  },
+  {
+    "source": "context",
+    "line": 358,
+    "slice": [
+      5,
+      10
+    ],
+    "kind": "face",
+    "expected": "(´∀｀)"
+  },
+  {
+    "source": "context",
+    "line": 359,
+    "slice": [
+      5,
+      10
+    ],
+    "kind": "face",
+    "expected": "(｀д´)"
+  },
+  {
+    "source": "context",
+    "line": 360,
+    "slice": [
+      4,
+      10
+    ],
+    "kind": "face",
+    "expected": "(´д｀･)"
+  },
+  {
+    "source": "context",
+    "line": 361,
+    "slice": [
+      5,
+      10
+    ],
+    "kind": "face",
+    "expected": "(｀ヽ´)"
+  },
+  {
+    "source": "context",
+    "line": 365,
+    "slice": [
+      0,
+      23
+    ],
+    "kind": "construction",
+    "expected": "はい(´Д｀)人(･_･)人(ﾟﾚﾟ )！！！"
+  },
+  {
+    "source": "context",
+    "line": 371,
+    "slice": [
+      84,
+      91
+    ],
+    "kind": "substring",
+    "expected": "ﾉﾘ*´ｰ´ﾘ"
+  },
+  {
+    "source": "context",
+    "line": 372,
+    "slice": [
+      36,
+      45
+    ],
+    "kind": "substring",
+    "expected": "(΄◉◞౪◟◉｀)"
+  },
+  {
+    "source": "context",
+    "line": 377,
+    "slice": [
+      14,
+      23
+    ],
+    "kind": "substring",
+    "expected": "(c\" ತ,_ತ)"
+  },
+  {
+    "source": "context",
+    "line": 388,
+    "slice": [
+      0,
+      7
+    ],
+    "kind": "face",
+    "expected": "( .ˬ. )"
+  },
+  {
+    "source": "context",
+    "line": 389,
+    "slice": [
+      0,
+      10
+    ],
+    "kind": "face",
+    "expected": "(՞ . .՞)ﾉﾞ"
+  },
+  {
+    "source": "context",
+    "line": 390,
+    "slice": [
+      0,
+      8
+    ],
+    "kind": "face",
+    "expected": "(  . .)\""
+  },
+  {
+    "source": "context",
+    "line": 391,
+    "slice": [
+      0,
+      5
+    ],
+    "kind": "face",
+    "expected": "^.ˬ.^"
+  },
+  {
+    "source": "context",
+    "line": 397,
+    "slice": [
+      0,
+      10
+    ],
+    "kind": "face",
+    "expected": "(  ･᷅-･᷄ )"
+  },
+  {
+    "source": "context",
+    "line": 398,
+    "slice": [
+      0,
+      5
+    ],
+    "kind": "face",
+    "expected": "⌒ ͜ ⌒"
+  },
+  {
+    "source": "context",
+    "line": 399,
+    "slice": [
+      0,
+      5
+    ],
+    "kind": "face",
+    "expected": "(>ᴗ<)"
+  },
+  {
+    "source": "context",
+    "line": 400,
+    "slice": [
+      0,
+      5
+    ],
+    "kind": "face",
+    "expected": "(т т)"
+  },
+  {
+    "source": "context",
+    "line": 401,
+    "slice": [
+      0,
+      14
+    ],
+    "kind": "construction",
+    "expected": "ฅ( •ω• ฅ)ｶﾞｵ-♡"
+  },
+  {
+    "source": "context",
+    "line": 402,
+    "slice": [
+      0,
+      10
+    ],
+    "kind": "construction",
+    "expected": "(՞- -՞)ᶻᶻᶻ"
+  },
+  {
+    "source": "context",
+    "line": 408,
+    "slice": [
+      18,
+      31
+    ],
+    "kind": "substring",
+    "expected": "( ´∀｀)人(´∀｀ )"
+  },
+  {
+    "source": "context",
+    "line": 413,
+    "slice": [
+      0,
+      5
+    ],
+    "kind": "face",
+    "expected": "(・ω・)"
+  },
+  {
+    "source": "context",
+    "line": 414,
+    "slice": [
+      0,
+      5
+    ],
+    "kind": "face",
+    "expected": "(´ω｀)"
+  },
+  {
+    "source": "context",
+    "line": 415,
+    "slice": [
+      0,
+      8
+    ],
+    "kind": "face",
+    "expected": "(///´ω｀)"
+  },
+  {
+    "source": "context",
+    "line": 452,
+    "slice": [
+      11,
+      18
+    ],
+    "kind": "substring",
+    "expected": "(´・ω・｀)"
+  },
+  {
+    "source": "context",
+    "line": 453,
+    "slice": [
+      16,
+      21
+    ],
+    "kind": "substring",
+    "expected": "(・ω・)"
+  }
+]
