@@ -5,11 +5,11 @@
   "custodian": "b580a021703d8257",
   "custody_deadline": "2026-12-10T17:20:17Z",
   "mode": "swarm",
-  "reason": "Two peers completed; independent clean-clone preservation audits passed. Effect-composition scope narrowing and exact handoff are on master through 7bc4eb7; no functional work acquired by these two peers because reservation capacity was full. Native archives=0; verified terminal retirements=2; outstanding custody=1. First peer remains active; no CI waits.",
+  "reason": "Finite preference swarm complete. PR18 preserved at 495aaab5994d133d505874e420f70cc0fadfc2bb with exact integration handoff on master 107a505; no CI wait or merge. Two other peers blocked before acquisition; composition authoring scope narrowed and handoff preserved. All three native completed turns observed, own-clone departure audits pass, no active work processes remain. Native archives=0; verified terminal retirements=3; outstanding custody=0. No refill.",
   "requested": 3,
   "started": 3,
   "started_at": "2026-12-10T15:20:17Z",
-  "state": "active",
+  "state": "stopped",
   "unarchived": 3,
-  "updated_at": "2026-12-10T15:25:10Z"
+  "updated_at": "2026-12-10T15:33:46Z"
 }
