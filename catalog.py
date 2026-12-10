@@ -67,6 +67,7 @@ def prepare(families,effects,performances,paired):
             assert step['part'] not in previous, 'One animation per part per recipe'
             previous.add(step['part'])
     for f in families:
+        f.setdefault('face',f['base']);f.setdefault('arm','')
         assert f['face']+f['arm']==f['base'], 'Face + arm must equal base'
         for e in f['entry']:
             if 'compose' in e:

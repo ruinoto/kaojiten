@@ -44,7 +44,7 @@ class BuildTests(unittest.TestCase):
    with patch.object(build,'read',side_effect=changed):
     with self.assertRaises(AssertionError,msg=mutation):build.load()
  def test_skills(self):
-  skills=list((ROOT/'.agents/skills').glob('*/SKILL.md'));self.assertEqual(len(skills),10)
+  skills=list((ROOT/'.agents/skills').glob('*/SKILL.md'));self.assertEqual(len(skills),11)
   for path in skills:
    text=path.read_text();m=re.match(r'---\nname: ([a-z-]+)\ndescription: (.+)\n---\n',text)
    self.assertIsNotNone(m,path);self.assertEqual(m[1],path.parent.name);self.assertIn('Use when',m[2]);self.assertIn('Not when',m[2])
@@ -61,7 +61,7 @@ class BuildTests(unittest.TestCase):
   with tempfile.TemporaryDirectory() as directory:
    root=pathlib.Path(directory)
    for name in ('data','.agents'):shutil.copytree(ROOT/name,root/name)
-   for name in ('build.py','catalog.py','font_assets.py'):shutil.copyfile(ROOT/name,root/name)
+   for name in ('build.py','catalog.py','font_assets.py','reference.py'):shutil.copyfile(ROOT/name,root/name)
    command=['python3',str(root/'.agents/skills/kaojiten-compose-variants/scripts/compose.py'),'gattsu-pose','--choose','sparkle','--id','chosen-test','--name','Test sparkle','試作のきらめき','--usage','A test.','試作。','--note','Original arrangement.','独自の組み合わせ。','--gesture','fist-pump','--effect','sparkle','--intensity','2']
    subprocess.run(command,check=True,capture_output=True)
    data=build.read(root/'data/families/gattsu-pose.toml');entry=data['entry'][-1]
@@ -75,17 +75,15 @@ class BuildTests(unittest.TestCase):
   source=json.loads((build.OUT/'source.json').read_text());self.assertEqual(source,{'repo':'ruinoto/kaojiten','commit':subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip()})
   ui,tags,fs=build.load()
   for lang in build.LANGS:
+   page=(build.OUT/lang/'index.html').read_text()
    for f in fs:
-    page=(build.OUT/lang/'family'/f['id']/'index.html').read_text()
     for e in f['entry']:
      self.assertIn(build.esc(e['glyph']),page)
-     entry=(build.OUT/lang/'entry'/e['id']/'index.html').read_text()
-     self.assertEqual(entry.count('<tr>'),len(e['glyph'])+1)
-     self.assertIn('hreflang="ja"',entry);self.assertIn('hreflang="en"',entry)
-     self.assertIn('lang="ja" dir="ltr"',entry)
-     if 'performance' in e:
-      self.assertIn('begin="indefinite"',entry);self.assertIn('xml:space="preserve"',entry);self.assertIn('fill="remove"',entry)
-      ids=re.findall(r' id="([^"]+)"',entry);self.assertEqual(len(ids),len(set(ids)))
+     self.assertIn('id="'+e['id']+'"',page)
+     self.assertIn('lang="ja" dir="ltr"',page)
+   self.assertIn('hreflang="ja"',page);self.assertIn('hreflang="en"',page)
+   ids=re.findall(r' id="([^"]+)"',page);self.assertEqual(len(ids),len(set(ids)))
+   self.assertEqual(len(list((build.OUT/lang).rglob('*.html'))),1)
    for path in (build.OUT/lang).rglob('*.html'):
     text=path.read_text()
     self.assertFalse(any(ord(c) in build.DIRECTION for c in text))
@@ -121,4 +119,7 @@ class BuildTests(unittest.TestCase):
    result=subprocess.run(['python3','build.py'],cwd=ROOT,capture_output=True,text=True)
    self.assertNotEqual(result.returncode,0);self.assertIn('dirty',result.stderr)
   finally:probe.unlink()
-if __name__=='__main__':unittest.main()
+if __name__=='__main__':
+ suite=unittest.defaultTestLoader.loadTestsFromTestCase(BuildTests)
+ suite.addTests(unittest.defaultTestLoader.discover('tests',pattern='test_*.py'))
+ raise SystemExit(not unittest.TextTestRunner().run(suite).wasSuccessful())

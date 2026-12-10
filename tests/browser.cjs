@@ -1,91 +1,89 @@
-/* Repeatable browser checks. npm install; npx playwright install chromium; node tests/browser.cjs */
 const {chromium}=require('playwright');
 const {spawn,execFileSync}=require('node:child_process');
-const assert=require('node:assert/strict');
-const fs=require('node:fs');
-const path=require('node:path');
-const port=3137,origin=`http://127.0.0.1:${port}`;
-const server=spawn('python3',['-m','http.server',String(port),'--bind','127.0.0.1','--directory','_site'],{stdio:'ignore'});
+const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
+const origin='http://127.0.0.1:3137';const server=spawn('python3',['tests/serve.py','3137'],{stdio:'ignore'});
 const data=JSON.parse(fs.readFileSync(path.join('_site/assets',fs.readdirSync('_site/assets').find(f=>/^catalog\..*json$/.test(f)))));
-const controls=/[\u200e\u200f\u202a-\u202e\u2066-\u2069]/;
-(async()=>{
- let browser;
- try{
-  for(let n=0;n<60;n++){try{await fetch(origin);break;}catch{await new Promise(r=>setTimeout(r,100));}}
-  browser=await chromium.launch({headless:true,...(process.env.CHROMIUM_PATH?{executablePath:process.env.CHROMIUM_PATH}:{})});
-  const context=await browser.newContext({permissions:['clipboard-read','clipboard-write']});
-  const page=await context.newPage();const errors=[];page.on('pageerror',e=>errors.push(e.message));
-  async function ready(url){await page.goto(origin+url);await page.evaluate(()=>document.fonts.ready);await page.waitForFunction(()=>document.querySelector('.filters')?document.querySelector('[name=intensity]').getAttribute('aria-valuetext'):true);await page.waitForTimeout(150);}
-  async function width(){assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'horizontal overflow at '+page.url());}
-  for(const size of [320,390,1440]){
-   await page.setViewportSize({width:size,height:900});
-   for(const lang of ['en','ja']){
-    await ready(`/${lang}/`);await width();
-    for(const e of data.entries){
-     await page.locator(`[data-copy="${e.id}"]`).click();
-     const actual=await page.evaluate(()=>navigator.clipboard.readText());assert.equal(actual,e.glyph);assert(!controls.test(actual));
-    }
-    for(const family of new Set(data.entries.map(e=>e.family))){
-     await ready(`/${lang}/family/${family}/`);await width();
-     const xs=await page.locator('.base').evaluateAll(nodes=>nodes.map(n=>n.getBoundingClientRect().x));assert(Math.max(...xs)-Math.min(...xs)<1);
-     const original=xs[0];await page.locator('[name=intensity]').fill('2');
-     const after=await page.locator('.entry:visible .base').first().boundingBox();assert(Math.abs(after.x-original)<1);
-    }
-    for(const e of data.entries){await ready(`/${lang}/entry/${e.id}/`);await width();}
-   }
-  }
+const direction=/[\u200e\u200f\u202a-\u202e\u2066-\u2069]/;
+(async()=>{let browser;try{
+ for(let n=0;n<60;n++){try{await fetch(origin);break;}catch{await new Promise(r=>setTimeout(r,100));}}
+ browser=await chromium.launch({headless:true,...(process.env.CHROMIUM_PATH?{executablePath:process.env.CHROMIUM_PATH}:{})});
+ const context=await browser.newContext({permissions:['clipboard-read','clipboard-write']});const page=await context.newPage();const errors=[];page.on('pageerror',e=>errors.push(e.message));
+ async function ready(url){await page.goto(origin+url);await page.waitForFunction(()=>document.body.dataset.ready==='true');await page.evaluate(()=>document.fonts.ready);}
+ async function width(){assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'horizontal overflow: '+page.url());}
+ async function copy(locator,glyph){await locator.click();assert.equal(await page.evaluate(()=>navigator.clipboard.readText()),glyph);assert(!direction.test(glyph));}
+ for(const size of [320,390,1440]){
+  await page.setViewportSize({width:size,height:size===390?844:900});
   for(const lang of ['en','ja']){
-   await ready(`/${lang}/?effect=sparkle`);assert.equal(await page.locator('.entry:visible').count(),2);
-   assert((await page.locator('[data-language]').getAttribute('href')).endsWith('?effect=sparkle'));
-   await page.locator('button[type=reset]').click();await page.waitForTimeout(50);
-   for(const query of ['Quiet success','静かな成功','ｸﾞｯ','( •̀ᴗ•́ )و彡✧']){
-    await page.locator('[name=q]').fill(query);assert(await page.locator('.entry:visible').count()>0,query);
-    if(query.includes('彡'))assert.equal(await page.locator('.entry:visible').first().getAttribute('data-id'),'gattsu-pose-sparkle');
+   await ready('/'+lang+'/');await width();
+   const density=await page.locator('.dictionary .entry').evaluateAll(nodes=>nodes.filter(n=>n.getBoundingClientRect().bottom<=innerHeight).length);
+   if(size===1440)assert.equal(density,data.entries.length,'all dictionary rows above desktop fold');
+   if(size===390)assert(density>=14,`phone rows above fold: ${density}`);
+   const fonts=await page.locator('.specimen').evaluateAll(ns=>ns.map(n=>parseFloat(getComputedStyle(n).fontSize)));assert(fonts.every(n=>n>=15&&n<=16));
+   const tiny=await page.evaluate(()=>[...document.querySelectorAll('body *')].filter(n=>n.getClientRects().length&&[...n.childNodes].some(c=>c.nodeType===3&&c.textContent.trim())&&parseFloat(getComputedStyle(n).fontSize)<11).map(n=>n.outerHTML));assert.deepEqual(tiny,[]);
+   const sizes=await page.evaluate(()=>[...new Set([...document.querySelectorAll('body *')].filter(n=>n.getClientRects().length).map(n=>getComputedStyle(n).fontSize))]);assert(sizes.length<=3,JSON.stringify(sizes));
+   for(const e of data.entries){
+    const row=page.locator(`.dictionary [data-id="${e.id}"]`);assert((await row.boundingBox()).height>=32);
+    await copy(row.locator('[data-copy]'),e.glyph);assert.equal(await row.getAttribute('open'),null,'copy must not expand');
+    await row.locator('summary').click();assert.notEqual(await row.getAttribute('open'),null);await width();await row.locator('summary').click();
    }
+   const xs=await page.locator('#gattsu-pose .base').evaluateAll(ns=>ns.map(n=>n.getBoundingClientRect().x));assert(Math.max(...xs)-Math.min(...xs)<1);
+   await page.locator('[name=intensity]').selectOption('2');const x=await page.locator('#gattsu-pose .entry:visible .base').first().boundingBox();assert(Math.abs(x.x-xs[0])<1);
+   await page.locator('[type=reset]').click();await page.waitForTimeout(30);
+   await page.locator('[data-view]').click();assert(await page.locator('body').evaluate(n=>n.classList.contains('matrix')));await width();
+   assert(await page.locator('.matrix-cell[data-effect=sparkle][data-intensity="2"]').count());
+   await copy(page.locator('#gattsu-pose-sparkle [data-copy]'),data.entries.find(e=>e.id==='gattsu-pose-sparkle').glyph);
+   await page.locator('[data-view]').click();
+   const ex=page.locator('#sounanda');assert(await ex.locator('.example-kind').innerText().then(t=>t.includes('Constructed example')&&t.includes('作例')));
+   const starts=await ex.locator('.example-face').evaluateAll(ns=>ns.map(n=>n.getBoundingClientRect().x));assert(Math.max(...starts)-Math.min(...starts)<1);
+   for(const e of data.entries.filter(e=>e.sense)){
+    const row=ex.locator(`[data-example-entry="${e.id}"]`);assert.equal(await row.locator('.sentence-face').textContent(),'そうなんだ'+e.glyph);
+    await copy(row.locator('[data-copy]'),e.glyph);await row.locator('.reading').click();assert(await page.locator('#'+e.id).evaluate(n=>n.open));
+    await page.locator(locationAnchor(await row.locator('.reading').getAttribute('href'))+' .example-backlink').click();assert.equal(new URL(page.url()).hash,'#sounanda');
+   }
+   await width();
   }
-  await ready('/en/');
-  // Actual fallback coverage through browser font runs, not just document.fonts.check.
-  const session=await context.newCDPSession(page);await session.send('DOM.enable');await session.send('CSS.enable');
-  const doc=await session.send('DOM.getDocument');
-  const nodes=await session.send('DOM.querySelectorAll',{nodeId:doc.root.nodeId,selector:'.specimen [data-part]'});
-  const fontNames=new Set();for(const nodeId of nodes.nodeIds){const {fonts}=await session.send('CSS.getPlatformFontsForNode',{nodeId});for(const f of fonts){if(f.glyphCount){assert(f.isCustomFont,`unvendored font ${f.familyName}`);fontNames.add(f.familyName);}}}
-  assert([...fontNames].some(n=>n.includes('Arabic')));assert([...fontNames].some(n=>n.includes('Symbols')));
-  // Exercise the full page and dynamic-UI repertoire against the actual browser
-  // font stack, not only a manifest or document.fonts.check().
-  const corpus=JSON.parse(execFileSync('python3',['-c',"import json,font_assets;print(json.dumps(''.join(map(chr,sorted(font_assets.source_characters()|font_assets.page_characters(font_assets.ROOT/'_site'))))))"],{encoding:'utf8'}));
-  await page.evaluate(text=>{const probe=document.createElement('div');probe.id='font-coverage-probe';probe.style.cssText='font-family:JP,Latin,Arabic,Symbols,sans-serif;white-space:pre-wrap';probe.textContent=text;document.body.append(probe);},corpus);
-  await page.evaluate(()=>document.fonts.ready);
-  const probeNode=await session.send('DOM.querySelector',{nodeId:doc.root.nodeId,selector:'#font-coverage-probe'});
-  const probeFonts=await session.send('CSS.getPlatformFontsForNode',{nodeId:probeNode.nodeId});
-  assert(probeFonts.fonts.length);for(const f of probeFonts.fonts)if(f.glyphCount)assert(f.isCustomFont,`Page corpus fell back to ${f.familyName}`);
-  await page.locator('#font-coverage-probe').evaluate(n=>n.remove());
-  const order=await page.evaluate(()=>{
-   const fixture=document.createElement('bdi');fixture.dir='ltr';fixture.lang='ja';fixture.style.cssText='font-family:JP,Latin,Arabic,Symbols,sans-serif;font-size:40px;white-space:pre';fixture.textContent='( •̀_•́ )و彡✧';document.body.append(fixture);
-   const text=fixture.firstChild;const rect=c=>{const i=text.textContent.indexOf(c),r=document.createRange();r.setStart(text,i);r.setEnd(text,i+1);return r.getBoundingClientRect().x;};
-   const result=[rect(')'),rect('و'),rect('彡')];fixture.remove();return result;
-  });assert(order[0]<order[1]&&order[1]<order[2],JSON.stringify(order));
-  assert.equal(await page.locator('.play:visible').count(),data.entries.filter(e=>e.performance).length);
-  const row=page.locator('[data-id="gattsu-pose-sparkle"]');const svg=row.locator('svg');
-  const faceX=await row.locator('.specimen [data-part=face]').evaluate(n=>n.getBoundingClientRect().x);
-  await row.locator('.play').click();
-  await svg.evaluate(s=>{s.pauseAnimations();s.setCurrentTime(.18);});
-  const mid=await svg.evaluate(s=>{const arm=s.querySelector('[data-part=arm]'),face=s.querySelector('[data-part=face]');return {y:arm.transform.animVal.getItem(0).matrix.f,x:face.getBoundingClientRect().x};});
-  assert(mid.y < -2);assert(Math.abs(mid.x-faceX)<1,JSON.stringify({mid,faceX}));
-  await svg.evaluate(s=>s.setCurrentTime(1));
-  const rest=await svg.evaluate(s=>{const list=s.querySelector('[data-part=arm]').transform.animVal;return list.numberOfItems?list.getItem(0).matrix.f:0;});assert.equal(rest,0);
-  await row.locator('[data-copy]').click();assert.equal(await page.evaluate(()=>navigator.clipboard.readText()),data.entries.find(e=>e.id==='gattsu-pose-sparkle').glyph);
-  await row.locator('.play').click();
-  await page.emulateMedia({reducedMotion:'reduce'});
-  await page.waitForFunction(()=>[...document.querySelectorAll('.play')].every(b=>b.hidden));assert.equal(await page.locator('.play:visible').count(),0);assert.equal(await page.locator('.playing').count(),0);
-  assert(await svg.evaluate(s=>s.animationsPaused()));
-  await page.emulateMedia({reducedMotion:'no-preference'});await page.locator('.play').waitFor({state:'visible'});assert.equal(await page.locator('.play:visible').count(),1);
-  await page.emulateMedia({colorScheme:'dark'});await width();
-  fs.mkdirSync('test-results',{recursive:true});await page.screenshot({path:'test-results/desktop-dark.png',fullPage:true});
-  await page.setViewportSize({width:390,height:844});await page.emulateMedia({colorScheme:'light'});await ready('/ja/family/gattsu-pose/');await page.screenshot({path:'test-results/mobile.png',fullPage:true});
-  // Explicit language selection survives root navigation.
-  await page.locator('[data-language]').click();await page.goto(origin+'/');await page.waitForURL(origin+'/en/');
-  const ja=await browser.newContext({locale:'ja-JP'});const jp=await ja.newPage();await jp.goto(origin+'/');await jp.waitForURL(origin+'/ja/');await ja.close();
-  const reduced=await browser.newContext({reducedMotion:'reduce'});const rp=await reduced.newPage();await rp.goto(origin+'/en/');await rp.waitForTimeout(300);assert.equal(await rp.locator('.play:visible').count(),0);await rp.locator('.play').evaluate(b=>b.click());await rp.waitForTimeout(100);assert.equal(await rp.locator('.playing').count(),0);await reduced.close();
-  assert.deepEqual(errors,[]);console.log('Browser checks passed: exact clipboard, routes, search, widths, fonts, bidi and performances.');
- }finally{if(browser)await browser.close();server.kill();}
-})().catch(e=>{console.error(e);process.exitCode=1;});
+ }
+ function locationAnchor(href){return href.slice(href.indexOf('#'));}
+ for(const lang of ['en','ja']){
+  await ready(`/${lang}/?effect=sparkle`);assert.equal(await page.locator('.dictionary .entry:visible').count(),2);
+  assert((await page.locator('[data-language]').getAttribute('href')).includes('?effect=sparkle'));
+  assert((await page.locator('[name=effect] option[value=sparkle]').textContent()).includes('(2)'));
+  await page.locator('[name=provenance]').selectOption('original');assert.equal(await page.locator('.dictionary .entry:visible').count(),1);
+  await page.locator('[type=reset]').click();await page.waitForTimeout(30);
+  for(const query of ['Fist pump, combining','結合文字','ｸﾞｯ','( •̀ᴗ•́ )و彡✧']){await page.locator('[name=q]').fill(query);assert(await page.locator('.dictionary .entry:visible').count()>0);}
+  await ready(`/${lang}/entry/gattsu-pose-sparkle/`);assert.equal(new URL(page.url()).hash,'#gattsu-pose-sparkle');assert(await page.locator('#gattsu-pose-sparkle').evaluate(n=>n.open));
+  await ready(`/${lang}/family/gattsu-pose/`);assert.equal(new URL(page.url()).hash,'#gattsu-pose');
+ }
+ await ready('/en/');await page.keyboard.press('/');assert(await page.locator('[name=q]').evaluate(n=>n===document.activeElement));await page.keyboard.press('Escape');await page.locator('[name=q]').evaluate(n=>n.blur());
+ await page.keyboard.press('j');assert.equal(await page.locator('.selected').getAttribute('id'),'gattsu-pose-plain');await page.keyboard.press('c');assert.equal(await page.evaluate(()=>navigator.clipboard.readText()),data.entries[0].glyph);
+ await page.keyboard.press('Enter');assert(await page.locator('.selected').evaluate(n=>n.open));await page.keyboard.press('Enter');await page.keyboard.press('j');assert.equal(await page.locator('.selected').getAttribute('id'),'gattsu-pose-sparkle');await page.keyboard.press('k');assert.equal(await page.locator('.selected').getAttribute('id'),'gattsu-pose-plain');await page.keyboard.press('j');
+ const row=page.locator('#gattsu-pose-sparkle'),svg=row.locator('svg');const faceX=await row.locator('.specimen [data-part=face]').evaluate(n=>n.getBoundingClientRect().x);
+ await page.keyboard.press('p');await page.waitForFunction(()=>document.querySelector('#gattsu-pose-sparkle').classList.contains('playing'));
+ await svg.evaluate(s=>{s.pauseAnimations();s.setCurrentTime(.18);});const mid=await svg.evaluate(s=>({y:s.querySelector('[data-part=arm]').transform.animVal.getItem(0).matrix.f,x:s.querySelector('[data-part=face]').getBoundingClientRect().x}));assert(mid.y<-2);assert(Math.abs(mid.x-faceX)<1);
+ await svg.evaluate(s=>s.setCurrentTime(1));assert.equal(await svg.evaluate(s=>{const l=s.querySelector('[data-part=arm]').transform.animVal;return l.numberOfItems?l.getItem(0).matrix.f:0;}),0);
+ await copy(row.locator('[data-copy]'),data.entries.find(e=>e.id==='gattsu-pose-sparkle').glyph);
+ assert.equal(await page.locator('[data-play]').count(),data.entries.filter(e=>e.performance).length);
+ await row.locator('[data-play]').click();await page.emulateMedia({reducedMotion:'reduce'});await page.waitForFunction(()=>[...document.querySelectorAll('[data-play]')].every(n=>n.hidden));assert.equal(await page.locator('.playing').count(),0);assert(await svg.evaluate(s=>s.animationsPaused()));
+ await page.emulateMedia({reducedMotion:'no-preference'});await row.locator('[data-play]').waitFor({state:'visible'});
+ await ready('/en/');const session=await context.newCDPSession(page);await session.send('DOM.enable');await session.send('CSS.enable');const doc=await session.send('DOM.getDocument');
+ const chars=[...new Set(data.entries.map(e=>e.glyph).join(''))];const fontReport={};
+ for(let i=0;i<chars.length;i++){
+  const char=chars[i];await page.evaluate(({char,i})=>{const n=document.createElement('span');n.id='probe-'+i;n.className='specimen-inline';n.style.fontSize='16px';n.lang='ja';n.textContent=/\p{M}/u.test(char)?' '+char:char;document.body.append(n);},{char,i});
+  await page.evaluate(()=>document.fonts.ready);const node=await session.send('DOM.querySelector',{nodeId:doc.root.nodeId,selector:'#probe-'+i});const {fonts}=await session.send('CSS.getPlatformFontsForNode',{nodeId:node.nodeId});
+  fontReport['U+'+char.codePointAt(0).toString(16).toUpperCase()]=fonts.map(f=>f.familyName);for(const f of fonts)if(f.glyphCount)assert(f.isCustomFont,`unvendored ${char}: ${f.familyName}`);
+  if(char.trim()&&char.codePointAt(0)<128)assert(fonts.length&&fonts.every(f=>f.familyName.includes('BIZ UDGothic')),JSON.stringify({char,fonts}));
+  await page.locator('#probe-'+i).evaluate(n=>n.remove());
+ }
+ for(const char of ['ᴗ','و','✧'])assert(fontReport['U+'+char.codePointAt(0).toString(16).toUpperCase()].length);
+ const advances=await page.evaluate(()=>{const n=document.createElement('span');n.className='specimen-inline';n.style.cssText='font-size:16px;white-space:pre';n.textContent='(^_;)｀';document.body.append(n);const widths=Array.from(n.textContent,(_,i)=>{const r=document.createRange();r.setStart(n.firstChild,i);r.setEnd(n.firstChild,i+1);return r.getBoundingClientRect().width;});n.remove();return widths;});
+ assert(advances.slice(0,5).every(w=>Math.abs(w-advances[0])<.1));assert(Math.abs(advances[5]-2*advances[0])<.1);
+ const order=await page.evaluate(()=>{const n=document.createElement('bdi');n.dir='ltr';n.className='specimen-inline';n.lang='ja';n.style.fontSize='16px';n.textContent='( •̀_•́ )و彡✧';document.body.append(n);const r=c=>{const a=document.createRange(),i=n.textContent.indexOf(c);a.setStart(n.firstChild,i);a.setEnd(n.firstChild,i+1);return a.getBoundingClientRect().x;};const result=[r(')'),r('و'),r('彡')];n.remove();return result;});assert(order[0]<order[1]&&order[1]<order[2]);
+ const corpus=JSON.parse(execFileSync('python3',['-c',"import json,font_assets;print(json.dumps(''.join(map(chr,sorted(font_assets.source_characters()|font_assets.page_characters(font_assets.ROOT/'_site'))))))"],{encoding:'utf8'}));
+ await page.evaluate(text=>{const n=document.createElement('div');n.id='corpus';n.style.cssText='font-family:JP,Latin,Arabic,Symbols,sans-serif;white-space:pre-wrap';n.textContent=text;document.body.append(n);},corpus);await page.evaluate(()=>document.fonts.ready);const n=await session.send('DOM.querySelector',{nodeId:doc.root.nodeId,selector:'#corpus'});for(const f of(await session.send('CSS.getPlatformFontsForNode',{nodeId:n.nodeId})).fonts)if(f.glyphCount)assert(f.isCustomFont,f.familyName);await page.locator('#corpus').evaluate(n=>n.remove());
+ fs.mkdirSync('test-results',{recursive:true});fs.writeFileSync('test-results/font-runs.json',JSON.stringify(fontReport,null,2));
+ await page.setViewportSize({width:1440,height:900});await page.emulateMedia({colorScheme:'dark'});await ready('/en/');await page.screenshot({path:'test-results/desktop-dark.png',fullPage:true});
+ await page.setViewportSize({width:390,height:844});await page.emulateMedia({colorScheme:'light'});await ready('/ja/');await page.screenshot({path:'test-results/mobile.png',fullPage:true});await width();
+ await page.locator('[data-language]').click();await page.goto(origin+'/');await page.waitForURL(origin+'/en/');
+ const reduced=await browser.newContext({reducedMotion:'reduce',locale:'ja-JP'});const rp=await reduced.newPage();await rp.goto(origin+'/');await rp.waitForURL(origin+'/ja/');await rp.waitForFunction(()=>document.body.dataset.ready==='true');assert.equal(await rp.locator('[data-play]:visible').count(),0);await rp.locator('[data-play]').evaluate(b=>b.click());assert.equal(await rp.locator('.playing').count(),0);await reduced.close();
+ assert.deepEqual(errors,[]);console.log('Browser checks passed: density, fonts, anchors, matrix, senses, keyboard, clipboard, bidi and reduced motion.');
+}finally{if(browser)await browser.close();server.kill();}})().catch(e=>{console.error(e);process.exitCode=1;});

@@ -1,43 +1,43 @@
-id = "small-pause"
-name = { en = "A small pause", ja = "小さなひと休み" }
-note = { en = "An original study in quiet moments.", ja = "静かなひとときを表す、オリジナルの試作。" }
-short = { en = "Small pause", ja = "ひと休み" }
-base = "( ˘·˘ )"
-face = "( ˘·˘ )"
-arm = ""
+"id" = "small-pause"
+"name" = { "en" = "Resting face", "ja" = "休息の顔文字" }
+"note" = { "en" = "Original entries for a pause or rest.", "ja" = "休息を表すオリジナルの顔文字。" }
+"short" = { "en" = "Resting face", "ja" = "休息" }
+"base" = "( ˘·˘ )"
+"face" = "( ˘·˘ )"
+"arm" = ""
 
 [[entry]]
-id = "small-pause-plain"
-compose = []
-glyph = "( ˘·˘ )"
-codepoints = "0028 0020 02D8 00B7 02D8 0020 0029"
-gesture = "pause"
-effect = "plain"
-intensity = 0
-name = { en = "A moment to breathe", ja = "ひと息" }
-usage = { en = "Take a brief pause.", ja = "少しだけ、ひと休み。" }
-provenance = { kind = "original", source = "", note = { en = "Created for Kaojiten; open to revision.", ja = "顔字典のために制作。今後の編集用。" } }
+"id" = "small-pause-plain"
+"compose" = []
+"glyph" = "( ˘·˘ )"
+"codepoints" = "0028 0020 02D8 00B7 02D8 0020 0029"
+"gesture" = "pause"
+"effect" = "plain"
+"intensity" = 0
+"name" = { "en" = "Resting face", "ja" = "休息" }
+"usage" = { "en" = "During a break.", "ja" = "休憩時に。" }
+"provenance" = { "kind" = "original", "source" = "", "note" = { "en" = "Created for Kaojiten.", "ja" = "顔字典で制作。" } }
 
 [[entry]]
-id = "small-pause-sparkle"
-compose = ["pause-spark"]
-glyph = "( ˘·˘ ) ✧"
-codepoints = "0028 0020 02D8 00B7 02D8 0020 0029 0020 2727"
-gesture = "pause"
-effect = "sparkle"
-intensity = 1
-name = { en = "A bright pause", ja = "きらめく休息" }
-usage = { en = "Enjoy a small moment of calm.", ja = "穏やかな時間を楽しんで。" }
-provenance = { kind = "original", source = "", note = { en = "Created for Kaojiten; open to revision.", ja = "顔字典のために制作。今後の編集用。" } }
+"id" = "small-pause-sparkle"
+"compose" = ["pause-spark"]
+"glyph" = "( ˘·˘ ) ✧"
+"codepoints" = "0028 0020 02D8 00B7 02D8 0020 0029 0020 2727"
+"gesture" = "pause"
+"effect" = "sparkle"
+"intensity" = 1
+"name" = { "en" = "Resting face, sparkle", "ja" = "休息（きらめき）" }
+"usage" = { "en" = "During a break.", "ja" = "休憩時に。" }
+"provenance" = { "kind" = "original", "source" = "", "note" = { "en" = "Created for Kaojiten.", "ja" = "顔字典で制作。" } }
 
 [[entry]]
-id = "small-pause-framed"
-compose = ["pause-left", "pause-right"]
-glyph = "˗ ( ˘·˘ ) ˗"
-codepoints = "02D7 0020 0028 0020 02D8 00B7 02D8 0020 0029 0020 02D7"
-gesture = "pause"
-effect = "frame"
-intensity = 2
-name = { en = "Room to rest", ja = "休む余白" }
-usage = { en = "Make some room for yourself.", ja = "自分のための余白を。" }
-provenance = { kind = "original", source = "", note = { en = "Created for Kaojiten; open to revision.", ja = "顔字典のために制作。今後の編集用。" } }
+"id" = "small-pause-framed"
+"compose" = ["pause-left", "pause-right"]
+"glyph" = "˗ ( ˘·˘ ) ˗"
+"codepoints" = "02D7 0020 0028 0020 02D8 00B7 02D8 0020 0029 0020 02D7"
+"gesture" = "pause"
+"effect" = "frame"
+"intensity" = 2
+"name" = { "en" = "Resting face, framing marks", "ja" = "休息（囲み記号）" }
+"usage" = { "en" = "During a break.", "ja" = "休憩時に。" }
+"provenance" = { "kind" = "original", "source" = "", "note" = { "en" = "Created for Kaojiten.", "ja" = "顔字典で制作。" } }

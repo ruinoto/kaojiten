@@ -1,0 +1,38 @@
+"id" = "caret-smile"
+"name" = { "en" = "Caret smile", "ja" = "括弧なしの笑顔" }
+"short" = { "en" = "Caret smile", "ja" = "括弧なしの笑顔" }
+"note" = { "en" = "Response face.", "ja" = "応答の顔文字。" }
+"base" = "^_^"
+
+[[entry]]
+"id" = "caret-smile"
+"glyph" = "^_^"
+"codepoints" = "005E 005F 005E"
+"gesture" = "response"
+"effect" = "plain"
+"name" = { "en" = "Caret smile", "ja" = "括弧なしの笑顔" }
+"usage" = { "en" = "In a reply to a statement.", "ja" = "発言への返答に。" }
+"provenance" = { "kind" = "sourced", "source" = "unknown", "note" = { "en" = "Origin unknown.", "ja" = "起源不明。" } }
+
+[[entry.sense]]
+"id" = "sincere"
+"gloss" = { "en" = "Sincere acknowledgement", "ja" = "素直な相づち" }
+"note" = { "en" = "A smile accompanying agreement.", "ja" = "同意に添える笑顔という解釈。" }
+
+[[entry.sense]]
+"id" = "pointed"
+"gloss" = { "en" = "Sincere or pointed acknowledgement", "ja" = "素直にも含みにも読める相づち" }
+"note" = { "en" = "A possible reading of the constructed reply.", "ja" = "作例の返答から読み取れる解釈。" }
+
+[[entry.sense.claim]]
+"id" = "simeji-2025"
+"text" = { "en" = "Simeji’s 2025 survey ranked ^_^ first in Japan and described uses ranging from smiles and greetings to sarcasm or mild provocation, depending on context.", "ja" = "Simejiの2025年調査では^_^が日本の1位。笑顔や挨拶のほか、文脈によって皮肉や軽い挑発にもなると報じられた。" }
+"status" = "verified"
+"attribution" = { "en" = "Simeji, as reported by Web担当者Forum", "ja" = "Simejiの調査をWeb担当者Forumが紹介" }
+
+[[entry.sense.claim.evidence]]
+"source_title" = { "en" = "Web担当者Forum report on Simeji’s 2025 kaomoji survey", "ja" = "Simejiの2025年顔文字調査を紹介するWeb担当者Forumの記事" }
+"url" = "https://webtan.impress.co.jp/n/2025/10/17/50235"
+"date" = "2025-10-17"
+"paraphrase" = { "en" = "The report identifies ^_^ as Japan’s top-ranked face and notes that its smiling form can also convey sarcasm or mild provocation in context.", "ja" = "記事では^_^を日本の1位として紹介。笑顔の形でも、文脈によって皮肉や軽い挑発を含むと説明している。" }
+"survey" = { "method" = { "en" = "In-app questionnaire", "ja" = "アプリ内アンケート" }, "population" = { "en" = "Simeji users who responded", "ja" = "回答したSimejiユーザー" }, "start_date" = "2025-09-23", "end_date" = "2025-09-30", "responses" = 17982 }

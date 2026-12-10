@@ -12,6 +12,16 @@ def generate(destination):
     for name in sorted(config):
         font=TTFont(ROOT/'vendor/fonts'/f'{name}.ttf',recalcTimestamp=False)
         available=set(font.getBestCmap());wanted=required&available
+        if config[name].get('scope')=='ascii':wanted={c for c in wanted if 32<=c<127}
+        if config[name].get('scope')=='specimen':
+            specimen=set()
+            for path in (ROOT/'data/families').glob('*.toml'):
+                for entry in tomllib.loads(path.read_text())['entry']:specimen.update(map(ord,entry['glyph']))
+            for path in (ROOT/'data/examples').glob('*.toml'):
+                specimen.update(map(ord,tomllib.loads(path.read_text())['sentence']['ja']))
+            wanted&=specimen
+        for excluded in config[name].get('exclude',[]):
+            wanted-=set(TTFont(ROOT/'vendor/fonts'/f'{excluded}.ttf').getBestCmap())
         options=subset.Options();options.flavor='woff2';options.recalc_timestamp=False
         options.layout_features=['*'];options.name_IDs=['*'];options.name_legacy=True;options.name_languages=['*']
         sub=subset.Subsetter(options=options);sub.populate(unicodes=wanted);sub.subset(font)

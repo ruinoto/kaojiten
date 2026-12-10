@@ -21,7 +21,7 @@ def source_characters(root=ROOT):
     for path in sorted((root/'data').rglob('*.toml')):visit(tomllib.loads(path.read_text()))
     # Includes generated punctuation, dynamic copy confirmation, and markup's ASCII
     # repertoire (also needed for revision hashes and Unicode anatomy labels).
-    for path in [root/'build.py',*sorted((root/'assets').glob('*.js')),*sorted((root/'assets').glob('*.css'))]:
+    for path in [root/'build.py',root/'views.py',*sorted((root/'assets').glob('*.js')),*sorted((root/'assets').glob('*.css'))]:
         chars.update(printable(path.read_text()))
     return chars
 

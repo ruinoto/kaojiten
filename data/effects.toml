@@ -1,76 +1,11 @@
-[trail]
-glyph = "彡"
-codepoints = "5F61"
-side = "suffix"
-name = { en = "Motion trail", ja = "動きの線" }
-intensity = 2
-
-[sparkle]
-glyph = "✧"
-codepoints = "2727"
-side = "suffix"
-name = { en = "Sparkle", ja = "きらめき" }
-intensity = 2
-
-[hit]
-glyph = "≡✦"
-codepoints = "2261 2726"
-side = "suffix"
-name = { en = "Strong hit", ja = "強い一打" }
-intensity = 3
-
-[soft]
-glyph = " ̑̑✧"
-codepoints = "0020 0311 0311 2727"
-side = "suffix"
-name = { en = "Quiet sparkle", ja = "控えめなきらめき" }
-intensity = 0
-
-[accent]
-glyph = " ˎˊ˗"
-codepoints = "0020 02CE 02CA 02D7"
-side = "suffix"
-name = { en = "Crisp accent", ja = "きりっとしたアクセント" }
-intensity = 2
-
-[frame]
-glyph = "˗ˏˋ "
-codepoints = "02D7 02CF 02CB 0020"
-side = "prefix"
-name = { en = "Opening frame", ja = "前の囲み" }
-intensity = 3
-
-[guh]
-glyph = " ̑̑ ｸﾞｯ"
-codepoints = "0020 0311 0311 0020 FF78 FF9E FF6F"
-side = "suffix"
-name = { en = "Compact guh", ja = "小さくグッ" }
-intensity = 1
-
-[yoshi]
-glyph = " ﾖｼｯ"
-codepoints = "0020 FF96 FF7C FF6F"
-side = "suffix"
-name = { en = "Compact yoshi", ja = "小さくヨシッ" }
-intensity = 2
-
-[pause-spark]
-glyph = " ✧"
-codepoints = "0020 2727"
-side = "suffix"
-name = { en = "Gentle sparkle", ja = "やさしいきらめき" }
-intensity = 1
-
-[pause-left]
-glyph = "˗ "
-codepoints = "02D7 0020"
-side = "prefix"
-name = { en = "Left dash", ja = "左の線" }
-intensity = 2
-
-[pause-right]
-glyph = " ˗"
-codepoints = "0020 02D7"
-side = "suffix"
-name = { en = "Right dash", ja = "右の線" }
-intensity = 2
+"trail" = { "glyph" = "彡", "codepoints" = "5F61", "side" = "suffix", "name" = { "en" = "Motion trail", "ja" = "動きの線" }, "intensity" = 2 }
+"sparkle" = { "glyph" = "✧", "codepoints" = "2727", "side" = "suffix", "name" = { "en" = "Sparkle", "ja" = "きらめき" }, "intensity" = 2 }
+"hit" = { "glyph" = "≡✦", "codepoints" = "2261 2726", "side" = "suffix", "name" = { "en" = "Impact lines", "ja" = "強調線" }, "intensity" = 3 }
+"soft" = { "glyph" = " ̑̑✧", "codepoints" = "0020 0311 0311 2727", "side" = "suffix", "name" = { "en" = "Combining marks and sparkle", "ja" = "結合文字ときらめき" }, "intensity" = 0 }
+"accent" = { "glyph" = " ˎˊ˗", "codepoints" = "0020 02CE 02CA 02D7", "side" = "suffix", "name" = { "en" = "Accent marks", "ja" = "アクセント記号" }, "intensity" = 2 }
+"frame" = { "glyph" = "˗ˏˋ ", "codepoints" = "02D7 02CF 02CB 0020", "side" = "prefix", "name" = { "en" = "Prefix framing marks", "ja" = "前の囲み記号" }, "intensity" = 3 }
+"guh" = { "glyph" = " ̑̑ ｸﾞｯ", "codepoints" = "0020 0311 0311 0020 FF78 FF9E FF6F", "side" = "suffix", "name" = { "en" = "Sound effect: ｸﾞｯ", "ja" = "擬音：ｸﾞｯ" }, "intensity" = 1 }
+"yoshi" = { "glyph" = " ﾖｼｯ", "codepoints" = "0020 FF96 FF7C FF6F", "side" = "suffix", "name" = { "en" = "Sound effect: ﾖｼｯ", "ja" = "擬音：ﾖｼｯ" }, "intensity" = 2 }
+"pause-spark" = { "glyph" = " ✧", "codepoints" = "0020 2727", "side" = "suffix", "name" = { "en" = "Space and sparkle", "ja" = "空白ときらめき" }, "intensity" = 1 }
+"pause-left" = { "glyph" = "˗ ", "codepoints" = "02D7 0020", "side" = "prefix", "name" = { "en" = "Left dash", "ja" = "左の線" }, "intensity" = 2 }
+"pause-right" = { "glyph" = " ˗", "codepoints" = "0020 02D7", "side" = "suffix", "name" = { "en" = "Right dash", "ja" = "右の線" }, "intensity" = 2 }

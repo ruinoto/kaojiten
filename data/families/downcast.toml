@@ -1,0 +1,20 @@
+"id" = "downcast"
+"name" = { "en" = "Downcast face", "ja" = "しょんぼりした顔" }
+"short" = { "en" = "Downcast face", "ja" = "しょんぼりした顔" }
+"note" = { "en" = "Response face.", "ja" = "応答の顔文字。" }
+"base" = "(´・ω・｀)"
+
+[[entry]]
+"id" = "downcast"
+"glyph" = "(´・ω・｀)"
+"codepoints" = "0028 00B4 30FB 03C9 30FB FF40 0029"
+"gesture" = "response"
+"effect" = "plain"
+"name" = { "en" = "Downcast face", "ja" = "しょんぼりした顔" }
+"usage" = { "en" = "In a reply to a statement.", "ja" = "発言への返答に。" }
+"provenance" = { "kind" = "sourced", "source" = "unknown", "note" = { "en" = "Origin unknown.", "ja" = "起源不明。" } }
+
+[[entry.sense]]
+"id" = "sympathy"
+"gloss" = { "en" = "Disappointment or sympathy", "ja" = "落胆・同情" }
+"note" = { "en" = "A possible reading of the constructed reply.", "ja" = "作例の返答から読み取れる解釈。" }

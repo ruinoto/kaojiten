@@ -6,11 +6,18 @@ weight = "100 900"
 family = "Latin"
 weight = "100 900"
 [notosansarabic]
+exclude = ["bizudgothic", "notosansjp", "notosans"]
 family = "Arabic"
 weight = "100 900"
 [notosanssymbols]
+exclude = ["bizudgothic", "notosansjp", "notosans", "notosansarabic"]
 family = "Symbols"
 weight = "400"
 [notosansmono]
+scope = "ascii"
 family = "Mono"
 weight = "100 900"
+[bizudgothic]
+scope = "specimen"
+family = "BIZ"
+weight = "400"

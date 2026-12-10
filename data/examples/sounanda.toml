@@ -1,0 +1,42 @@
+"id" = "sounanda"
+"name" = { "en" = "そうなんだ: face comparison", "ja" = "「そうなんだ」の顔文字比較" }
+"sentence" = { "en" = "そうなんだ", "ja" = "そうなんだ" }
+"sentence_lang" = "ja"
+"translation" = { "en" = "Oh, I see.", "ja" = "そうなんだ。" }
+"kind" = "constructed"
+"separator" = ""
+
+[[row]]
+"entry" = "smile-eyes"
+"sense" = "warm"
+"reading" = { "en" = "Warm acknowledgement", "ja" = "親しみのある相づち" }
+"text" = "そうなんだ(^^)"
+"codepoints" = "305D 3046 306A 3093 3060 0028 005E 005E 0029"
+
+[[row]]
+"entry" = "sweat-smile"
+"sense" = "awkward"
+"reading" = { "en" = "Slight awkwardness", "ja" = "やや気まずい相づち" }
+"text" = "そうなんだ(^_^;)"
+"codepoints" = "305D 3046 306A 3093 3060 0028 005E 005F 005E 003B 0029"
+
+[[row]]
+"entry" = "downcast"
+"sense" = "sympathy"
+"reading" = { "en" = "Disappointment or sympathy", "ja" = "落胆・同情" }
+"text" = "そうなんだ(´・ω・｀)"
+"codepoints" = "305D 3046 306A 3093 3060 0028 00B4 30FB 03C9 30FB FF40 0029"
+
+[[row]]
+"entry" = "caret-smile"
+"sense" = "pointed"
+"reading" = { "en" = "Sincere or pointed acknowledgement", "ja" = "素直にも含みにも読める相づち" }
+"text" = "そうなんだ^_^"
+"codepoints" = "305D 3046 306A 3093 3060 005E 005F 005E"
+
+[[row]]
+"entry" = "closed-eyes"
+"sense" = "deadpan"
+"reading" = { "en" = "Resigned or deadpan acknowledgement", "ja" = "諦め・淡々とした相づち" }
+"text" = "そうなんだ( ˘ω˘ )"
+"codepoints" = "305D 3046 306A 3093 3060 0028 0020 02D8 03C9 02D8 0020 0029"
