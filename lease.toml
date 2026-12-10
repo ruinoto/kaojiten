@@ -7,4 +7,4 @@ expires = "2026-12-11T03:58:30+00:00"
 owned_paths = ["research/lexicon-and-evidence/journal-coverage/"]
 mechanisms = []
 base = "28703c4de59f71417212a0293139f32a94531f3b"
-released = false
+released = true
