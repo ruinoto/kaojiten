@@ -1,0 +1,17 @@
+id = "kaomojiya-cheer-13"
+name = { en = "Raised-arm celebration 13", ja = "万歳 13" }
+short = { en = "Raised-arm celebration 13", ja = "万歳 13" }
+note = { en = "Selected faces from Kaomojiya’s banzai category.", ja = "顔文字屋のbanzai分類から選んだ顔文字。" }
+base = "＼(´∇｀)／"
+
+[[entry]]
+id = "kaomojiya-cheer-13"
+glyph = "＼(´∇｀)／"
+codepoints = "FF3C 0028 00B4 2207 FF40 0029 FF0F"
+gesture = "response"
+effect = "plain"
+name = { en = "Raised-arm celebration 13", ja = "万歳 13" }
+usage = { en = "Listed in the source’s banzai category.", ja = "出典のbanzai分類に掲載。" }
+yomi = ["ばんざい", "うれしい"]
+gloss = { en = "happy", ja = "うれしい" }
+provenance = { kind = "sourced", source = "kaomoji-collection 2ca1b394 / categories/banzai.json / line 14", note = { en = "Attested in the publisher’s category file. Readings and feeling words are editorial search aids; origin unknown.", ja = "公開元の分類ファイルに掲載。読みと気持ちの語は検索用の編集情報。起源不明。" } }

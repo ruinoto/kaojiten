@@ -1,0 +1,17 @@
+id = "kaomojiya-apology-16"
+name = { en = "Apology 16", ja = "あやまり 16" }
+short = { en = "Apology 16", ja = "あやまり 16" }
+note = { en = "Selected faces from Kaomojiya’s ayamaru category.", ja = "顔文字屋のayamaru分類から選んだ顔文字。" }
+base = "┏○)) 申し訳ございません"
+
+[[entry]]
+id = "kaomojiya-apology-16"
+glyph = "┏○)) 申し訳ございません"
+codepoints = "250F 25CB 0029 0029 0020 7533 3057 8A33 3054 3056 3044 307E 305B 3093"
+gesture = "response"
+effect = "plain"
+name = { en = "Apology 16", ja = "あやまり 16" }
+usage = { en = "Listed in the source’s ayamaru category.", ja = "出典のayamaru分類に掲載。" }
+yomi = ["あやまる", "ごめんなさい"]
+gloss = { en = "sorry", ja = "申し訳ない" }
+provenance = { kind = "sourced", source = "kaomoji-collection 2ca1b394 / categories/ayamaru.json / line 17", note = { en = "Attested in the publisher’s category file. Readings and feeling words are editorial search aids; origin unknown.", ja = "公開元の分類ファイルに掲載。読みと気持ちの語は検索用の編集情報。起源不明。" } }

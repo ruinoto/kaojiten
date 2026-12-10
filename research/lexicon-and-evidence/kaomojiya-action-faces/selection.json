@@ -1,0 +1,322 @@
+[
+  {
+    "id": "kaomojiya-apology-7",
+    "glyph": "＿○／|＿ 土下座",
+    "codepoints": "FF3F 25CB FF0F 007C FF3F 0020 571F 4E0B 5EA7",
+    "source": "https://github.com/kaomojiya-collection/kaomoji-collection/blob/2ca1b394345a437bbec9e9b9445d1dd75ae3f7d4/categories/ayamaru.json#L8",
+    "reading_standing": "editorial",
+    "feeling_standing": "editorial"
+  },
+  {
+    "id": "kaomojiya-apology-12",
+    "glyph": "m(;∇;)m",
+    "codepoints": "006D 0028 003B 2207 003B 0029 006D",
+    "source": "https://github.com/kaomojiya-collection/kaomoji-collection/blob/2ca1b394345a437bbec9e9b9445d1dd75ae3f7d4/categories/ayamaru.json#L13",
+    "reading_standing": "editorial",
+    "feeling_standing": "editorial"
+  },
+  {
+    "id": "kaomojiya-apology-13",
+    "glyph": "o(_ _o)・・・",
+    "codepoints": "006F 0028 005F 0020 005F 006F 0029 30FB 30FB 30FB",
+    "source": "https://github.com/kaomojiya-collection/kaomoji-collection/blob/2ca1b394345a437bbec9e9b9445d1dd75ae3f7d4/categories/ayamaru.json#L14",
+    "reading_standing": "editorial",
+    "feeling_standing": "editorial"
+  },
+  {
+    "id": "kaomojiya-apology-16",
+    "glyph": "┏○)) 申し訳ございません",
+    "codepoints": "250F 25CB 0029 0029 0020 7533 3057 8A33 3054 3056 3044 307E 305B 3093",
+    "source": "https://github.com/kaomojiya-collection/kaomoji-collection/blob/2ca1b394345a437bbec9e9b9445d1dd75ae3f7d4/categories/ayamaru.json#L17",
+    "reading_standing": "editorial",
+    "feeling_standing": "editorial"
+  },
+  {
+    "id": "kaomojiya-apology-17",
+    "glyph": "何卒お許しください ＿|￣|○",
+    "codepoints": "4F55 5352 304A 8A31 3057 304F 3060 3055 3044 0020 FF3F 007C FFE3 007C 25CB",
+    "source": "https://github.com/kaomojiya-collection/kaomoji-collection/blob/2ca1b394345a437bbec9e9b9445d1dd75ae3f7d4/categories/ayamaru.json#L18",
+    "reading_standing": "editorial",
+    "feeling_standing": "editorial"
+  },
+  {
+    "id": "kaomojiya-apology-18",
+    "glyph": "○|￣|＿ｲﾔｲﾔ､ｺﾁﾗｺｿ",
+    "codepoints": "25CB 007C FFE3 007C FF3F FF72 FF94 FF72 FF94 FF64 FF7A FF81 FF97 FF7A FF7F",
+    "source": "https://github.com/kaomojiya-collection/kaomoji-collection/blob/2ca1b394345a437bbec9e9b9445d1dd75ae3f7d4/categories/ayamaru.json#L19",
+    "reading_standing": "editorial",
+    "feeling_standing": "editorial"
+  },
+  {
+    "id": "kaomojiya-apology-19",
+    "glyph": "m(＿ ＿；m)三(m；＿ ＿)m",
+    "codepoints": "006D 0028 FF3F 0020 FF3F FF1B 006D 0029 4E09 0028 006D FF1B FF3F 0020 FF3F 0029 006D",
+    "source": "https://github.com/kaomojiya-collection/kaomoji-collection/blob/2ca1b394345a437bbec9e9b9445d1dd75ae3f7d4/categories/ayamaru.json#L20",
+    "reading_standing": "editorial",
+    "feeling_standing": "editorial"
+  },
+  {
+    "id": "kaomojiya-apology-30",
+    "glyph": "(　´･ω･)ﾉ ｺﾞﾒﾝﾈ～",
+    "codepoints": "0028 3000 00B4 FF65 03C9 FF65 0029 FF89 0020 FF7A FF9E FF92 FF9D FF88 FF5E",
+    "source": "https://github.com/kaomojiya-collection/kaomoji-collection/blob/2ca1b394345a437bbec9e9b9445d1dd75ae3f7d4/categories/ayamaru.json#L31",
+    "reading_standing": "editorial",
+    "feeling_standing": "editorial"
+  },
+  {
+    "id": "kaomojiya-cheer-12",
+    "glyph": "＼(^▽^)／",
+    "codepoints": "FF3C 0028 005E 25BD 005E 0029 FF0F",
+    "source": "https://github.com/kaomojiya-collection/kaomoji-collection/blob/2ca1b394345a437bbec9e9b9445d1dd75ae3f7d4/categories/banzai.json#L13",
+    "reading_standing": "editorial",
+    "feeling_standing": "editorial"
+  },
+  {
+    "id": "kaomojiya-cheer-13",
+    "glyph": "＼(´∇｀)／",
+    "codepoints": "FF3C 0028 00B4 2207 FF40 0029 FF0F",
+    "source": "https://github.com/kaomojiya-collection/kaomoji-collection/blob/2ca1b394345a437bbec9e9b9445d1dd75ae3f7d4/categories/banzai.json#L14",
+    "reading_standing": "editorial",
+    "feeling_standing": "editorial"
+  },
+  {
+    "id": "kaomojiya-cheer-14",
+    "glyph": "＼(°▽°)／",
+    "codepoints": "FF3C 0028 00B0 25BD 00B0 0029 FF0F",
+    "source": "https://github.com/kaomojiya-collection/kaomoji-collection/blob/2ca1b394345a437bbec9e9b9445d1dd75ae3f7d4/categories/banzai.json#L15",
+    "reading_standing": "editorial",
+    "feeling_standing": "editorial"
+  },
+  {
+    "id": "kaomojiya-cheer-15",
+    "glyph": "＼(^ω^)／",
+    "codepoints": "FF3C 0028 005E 03C9 005E 0029 FF0F",
+    "source": "https://github.com/kaomojiya-collection/kaomoji-collection/blob/2ca1b394345a437bbec9e9b9445d1dd75ae3f7d4/categories/banzai.json#L16",
+    "reading_standing": "editorial",
+    "feeling_standing": "editorial"
+  },
+  {
+    "id": "kaomojiya-cheer-16",
+    "glyph": "ヽ(・∀・)ノ",
+    "codepoints": "30FD 0028 30FB 2200 30FB 0029 30CE",
+    "source": "https://github.com/kaomojiya-collection/kaomoji-collection/blob/2ca1b394345a437bbec9e9b9445d1dd75ae3f7d4/categories/banzai.json#L17",
+    "reading_standing": "editorial",
+    "feeling_standing": "editorial"
+  },
+  {
+    "id": "kaomojiya-cheer-17",
+    "glyph": "＼(≧∇≦)／",
+    "codepoints": "FF3C 0028 2267 2207 2266 0029 FF0F",
+    "source": "https://github.com/kaomojiya-collection/kaomoji-collection/blob/2ca1b394345a437bbec9e9b9445d1dd75ae3f7d4/categories/banzai.json#L18",
+    "reading_standing": "editorial",
+    "feeling_standing": "editorial"
+  },
+  {
+    "id": "kaomojiya-cheer-18",
+    "glyph": "＼(⌒▽⌒)／",
+    "codepoints": "FF3C 0028 2312 25BD 2312 0029 FF0F",
+    "source": "https://github.com/kaomojiya-collection/kaomoji-collection/blob/2ca1b394345a437bbec9e9b9445d1dd75ae3f7d4/categories/banzai.json#L19",
+    "reading_standing": "editorial",
+    "feeling_standing": "editorial"
+  },
+  {
+    "id": "kaomojiya-cheer-20",
+    "glyph": "＼(T▽T)／",
+    "codepoints": "FF3C 0028 0054 25BD 0054 0029 FF0F",
+    "source": "https://github.com/kaomojiya-collection/kaomoji-collection/blob/2ca1b394345a437bbec9e9b9445d1dd75ae3f7d4/categories/banzai.json#L21",
+    "reading_standing": "editorial",
+    "feeling_standing": "editorial"
+  },
+  {
+    "id": "kaomojiya-farewell-1",
+    "glyph": "(^-^)/",
+    "codepoints": "0028 005E 002D 005E 0029 002F",
+    "source": "https://github.com/kaomojiya-collection/kaomoji-collection/blob/2ca1b394345a437bbec9e9b9445d1dd75ae3f7d4/categories/byebye.json#L2",
+    "reading_standing": "editorial",
+    "feeling_standing": "editorial"
+  },
+  {
+    "id": "kaomojiya-farewell-2",
+    "glyph": "(￣▽￣)ノ",
+    "codepoints": "0028 FFE3 25BD FFE3 0029 30CE",
+    "source": "https://github.com/kaomojiya-collection/kaomoji-collection/blob/2ca1b394345a437bbec9e9b9445d1dd75ae3f7d4/categories/byebye.json#L3",
+    "reading_standing": "editorial",
+    "feeling_standing": "editorial"
+  },
+  {
+    "id": "kaomojiya-farewell-3",
+    "glyph": "(・ω・)ノ",
+    "codepoints": "0028 30FB 03C9 30FB 0029 30CE",
+    "source": "https://github.com/kaomojiya-collection/kaomoji-collection/blob/2ca1b394345a437bbec9e9b9445d1dd75ae3f7d4/categories/byebye.json#L4",
+    "reading_standing": "editorial",
+    "feeling_standing": "editorial"
+  },
+  {
+    "id": "kaomojiya-farewell-4",
+    "glyph": "(＾ω＾)ノ",
+    "codepoints": "0028 FF3E 03C9 FF3E 0029 30CE",
+    "source": "https://github.com/kaomojiya-collection/kaomoji-collection/blob/2ca1b394345a437bbec9e9b9445d1dd75ae3f7d4/categories/byebye.json#L5",
+    "reading_standing": "editorial",
+    "feeling_standing": "editorial"
+  },
+  {
+    "id": "kaomojiya-farewell-5",
+    "glyph": "(°▽°)/",
+    "codepoints": "0028 00B0 25BD 00B0 0029 002F",
+    "source": "https://github.com/kaomojiya-collection/kaomoji-collection/blob/2ca1b394345a437bbec9e9b9445d1dd75ae3f7d4/categories/byebye.json#L6",
+    "reading_standing": "editorial",
+    "feeling_standing": "editorial"
+  },
+  {
+    "id": "kaomojiya-farewell-8",
+    "glyph": "(･_･)ノ",
+    "codepoints": "0028 FF65 005F FF65 0029 30CE",
+    "source": "https://github.com/kaomojiya-collection/kaomoji-collection/blob/2ca1b394345a437bbec9e9b9445d1dd75ae3f7d4/categories/byebye.json#L9",
+    "reading_standing": "editorial",
+    "feeling_standing": "editorial"
+  },
+  {
+    "id": "kaomojiya-farewell-9",
+    "glyph": "(^_^)/",
+    "codepoints": "0028 005E 005F 005E 0029 002F",
+    "source": "https://github.com/kaomojiya-collection/kaomoji-collection/blob/2ca1b394345a437bbec9e9b9445d1dd75ae3f7d4/categories/byebye.json#L10",
+    "reading_standing": "editorial",
+    "feeling_standing": "editorial"
+  },
+  {
+    "id": "kaomojiya-farewell-12",
+    "glyph": "(･∀･)ﾉ",
+    "codepoints": "0028 FF65 2200 FF65 0029 FF89",
+    "source": "https://github.com/kaomojiya-collection/kaomoji-collection/blob/2ca1b394345a437bbec9e9b9445d1dd75ae3f7d4/categories/byebye.json#L13",
+    "reading_standing": "editorial",
+    "feeling_standing": "editorial"
+  },
+  {
+    "id": "kaomojiya-fluster-1",
+    "glyph": "^_^;",
+    "codepoints": "005E 005F 005E 003B",
+    "source": "https://github.com/kaomojiya-collection/kaomoji-collection/blob/2ca1b394345a437bbec9e9b9445d1dd75ae3f7d4/categories/asease.json#L2",
+    "reading_standing": "editorial",
+    "feeling_standing": "editorial"
+  },
+  {
+    "id": "kaomojiya-fluster-4",
+    "glyph": "(；ﾟ∀ﾟ)",
+    "codepoints": "0028 FF1B FF9F 2200 FF9F 0029",
+    "source": "https://github.com/kaomojiya-collection/kaomoji-collection/blob/2ca1b394345a437bbec9e9b9445d1dd75ae3f7d4/categories/asease.json#L5",
+    "reading_standing": "editorial",
+    "feeling_standing": "editorial"
+  },
+  {
+    "id": "kaomojiya-fluster-6",
+    "glyph": "(°-°；)",
+    "codepoints": "0028 00B0 002D 00B0 FF1B 0029",
+    "source": "https://github.com/kaomojiya-collection/kaomoji-collection/blob/2ca1b394345a437bbec9e9b9445d1dd75ae3f7d4/categories/asease.json#L7",
+    "reading_standing": "editorial",
+    "feeling_standing": "editorial"
+  },
+  {
+    "id": "kaomojiya-fluster-9",
+    "glyph": "(´ー｀；)",
+    "codepoints": "0028 00B4 30FC FF40 FF1B 0029",
+    "source": "https://github.com/kaomojiya-collection/kaomoji-collection/blob/2ca1b394345a437bbec9e9b9445d1dd75ae3f7d4/categories/asease.json#L10",
+    "reading_standing": "editorial",
+    "feeling_standing": "editorial"
+  },
+  {
+    "id": "kaomojiya-fluster-10",
+    "glyph": "(；´∀`)",
+    "codepoints": "0028 FF1B 00B4 2200 0060 0029",
+    "source": "https://github.com/kaomojiya-collection/kaomoji-collection/blob/2ca1b394345a437bbec9e9b9445d1dd75ae3f7d4/categories/asease.json#L11",
+    "reading_standing": "editorial",
+    "feeling_standing": "editorial"
+  },
+  {
+    "id": "kaomojiya-fluster-12",
+    "glyph": "(；￣ω￣)",
+    "codepoints": "0028 FF1B FFE3 03C9 FFE3 0029",
+    "source": "https://github.com/kaomojiya-collection/kaomoji-collection/blob/2ca1b394345a437bbec9e9b9445d1dd75ae3f7d4/categories/asease.json#L13",
+    "reading_standing": "editorial",
+    "feeling_standing": "editorial"
+  },
+  {
+    "id": "kaomojiya-fluster-16",
+    "glyph": "(･ω･;)",
+    "codepoints": "0028 FF65 03C9 FF65 003B 0029",
+    "source": "https://github.com/kaomojiya-collection/kaomoji-collection/blob/2ca1b394345a437bbec9e9b9445d1dd75ae3f7d4/categories/asease.json#L17",
+    "reading_standing": "editorial",
+    "feeling_standing": "editorial"
+  },
+  {
+    "id": "kaomojiya-fluster-17",
+    "glyph": "(；ﾟдﾟ)",
+    "codepoints": "0028 FF1B FF9F 0434 FF9F 0029",
+    "source": "https://github.com/kaomojiya-collection/kaomoji-collection/blob/2ca1b394345a437bbec9e9b9445d1dd75ae3f7d4/categories/asease.json#L18",
+    "reading_standing": "editorial",
+    "feeling_standing": "editorial"
+  },
+  {
+    "id": "kaomojiya-yawn-1",
+    "glyph": "(´O｀)",
+    "codepoints": "0028 00B4 004F FF40 0029",
+    "source": "https://github.com/kaomojiya-collection/kaomoji-collection/blob/2ca1b394345a437bbec9e9b9445d1dd75ae3f7d4/categories/akubi.json#L2",
+    "reading_standing": "editorial",
+    "feeling_standing": "editorial"
+  },
+  {
+    "id": "kaomojiya-yawn-2",
+    "glyph": "(´ρ｀)",
+    "codepoints": "0028 00B4 03C1 FF40 0029",
+    "source": "https://github.com/kaomojiya-collection/kaomoji-collection/blob/2ca1b394345a437bbec9e9b9445d1dd75ae3f7d4/categories/akubi.json#L3",
+    "reading_standing": "editorial",
+    "feeling_standing": "editorial"
+  },
+  {
+    "id": "kaomojiya-yawn-3",
+    "glyph": "(~0~)",
+    "codepoints": "0028 007E 0030 007E 0029",
+    "source": "https://github.com/kaomojiya-collection/kaomoji-collection/blob/2ca1b394345a437bbec9e9b9445d1dd75ae3f7d4/categories/akubi.json#L4",
+    "reading_standing": "editorial",
+    "feeling_standing": "editorial"
+  },
+  {
+    "id": "kaomojiya-yawn-4",
+    "glyph": "(｀〇´)",
+    "codepoints": "0028 FF40 3007 00B4 0029",
+    "source": "https://github.com/kaomojiya-collection/kaomoji-collection/blob/2ca1b394345a437bbec9e9b9445d1dd75ae3f7d4/categories/akubi.json#L5",
+    "reading_standing": "editorial",
+    "feeling_standing": "editorial"
+  },
+  {
+    "id": "kaomojiya-yawn-6",
+    "glyph": "(´○`)",
+    "codepoints": "0028 00B4 25CB 0060 0029",
+    "source": "https://github.com/kaomojiya-collection/kaomoji-collection/blob/2ca1b394345a437bbec9e9b9445d1dd75ae3f7d4/categories/akubi.json#L7",
+    "reading_standing": "editorial",
+    "feeling_standing": "editorial"
+  },
+  {
+    "id": "kaomojiya-yawn-9",
+    "glyph": "(´□｀)",
+    "codepoints": "0028 00B4 25A1 FF40 0029",
+    "source": "https://github.com/kaomojiya-collection/kaomoji-collection/blob/2ca1b394345a437bbec9e9b9445d1dd75ae3f7d4/categories/akubi.json#L10",
+    "reading_standing": "editorial",
+    "feeling_standing": "editorial"
+  },
+  {
+    "id": "kaomojiya-yawn-10",
+    "glyph": "(´ｏ｀)",
+    "codepoints": "0028 00B4 FF4F FF40 0029",
+    "source": "https://github.com/kaomojiya-collection/kaomoji-collection/blob/2ca1b394345a437bbec9e9b9445d1dd75ae3f7d4/categories/akubi.json#L11",
+    "reading_standing": "editorial",
+    "feeling_standing": "editorial"
+  },
+  {
+    "id": "kaomojiya-yawn-15",
+    "glyph": "(´〇｀)ﾊｧ",
+    "codepoints": "0028 00B4 3007 FF40 0029 FF8A FF67",
+    "source": "https://github.com/kaomojiya-collection/kaomoji-collection/blob/2ca1b394345a437bbec9e9b9445d1dd75ae3f7d4/categories/akubi.json#L16",
+    "reading_standing": "editorial",
+    "feeling_standing": "editorial"
+  }
+]

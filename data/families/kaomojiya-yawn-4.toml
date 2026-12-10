@@ -1,0 +1,17 @@
+id = "kaomojiya-yawn-4"
+name = { en = "Yawning face 4", ja = "あくび 4" }
+short = { en = "Yawning face 4", ja = "あくび 4" }
+note = { en = "Selected faces from Kaomojiya’s akubi category.", ja = "顔文字屋のakubi分類から選んだ顔文字。" }
+base = "(｀〇´)"
+
+[[entry]]
+id = "kaomojiya-yawn-4"
+glyph = "(｀〇´)"
+codepoints = "0028 FF40 3007 00B4 0029"
+gesture = "response"
+effect = "plain"
+name = { en = "Yawning face 4", ja = "あくび 4" }
+usage = { en = "Listed in the source’s akubi category.", ja = "出典のakubi分類に掲載。" }
+yomi = ["あくび", "ねむい"]
+gloss = { en = "sleepy", ja = "ねむい" }
+provenance = { kind = "sourced", source = "kaomoji-collection 2ca1b394 / categories/akubi.json / line 5", note = { en = "Attested in the publisher’s category file. Readings and feeling words are editorial search aids; origin unknown.", ja = "公開元の分類ファイルに掲載。読みと気持ちの語は検索用の編集情報。起源不明。" } }

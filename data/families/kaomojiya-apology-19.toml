@@ -1,0 +1,17 @@
+id = "kaomojiya-apology-19"
+name = { en = "Apology 19", ja = "あやまり 19" }
+short = { en = "Apology 19", ja = "あやまり 19" }
+note = { en = "Selected faces from Kaomojiya’s ayamaru category.", ja = "顔文字屋のayamaru分類から選んだ顔文字。" }
+base = "m(＿ ＿；m)三(m；＿ ＿)m"
+
+[[entry]]
+id = "kaomojiya-apology-19"
+glyph = "m(＿ ＿；m)三(m；＿ ＿)m"
+codepoints = "006D 0028 FF3F 0020 FF3F FF1B 006D 0029 4E09 0028 006D FF1B FF3F 0020 FF3F 0029 006D"
+gesture = "response"
+effect = "plain"
+name = { en = "Apology 19", ja = "あやまり 19" }
+usage = { en = "Listed in the source’s ayamaru category.", ja = "出典のayamaru分類に掲載。" }
+yomi = ["あやまる", "ごめんなさい"]
+gloss = { en = "sorry", ja = "申し訳ない" }
+provenance = { kind = "sourced", source = "kaomoji-collection 2ca1b394 / categories/ayamaru.json / line 20", note = { en = "Attested in the publisher’s category file. Readings and feeling words are editorial search aids; origin unknown.", ja = "公開元の分類ファイルに掲載。読みと気持ちの語は検索用の編集情報。起源不明。" } }
